@@ -1,4 +1,4 @@
-"""Fast unit tests for the simulation significance implementation."""
+"""Unit tests for simulation-based target-permutation significance estimation."""
 import numpy as np
 import pandas as pd
 import pytest
@@ -12,9 +12,9 @@ def test_strict_greater_than_pvalues_and_fixed_model_seed(monkeypatch):
     fit_targets = []
     seeds = []
     gains = iter([
-        [2.0, 5.0],  # observed
-        [2.0, 6.0],  # tie for signal
-        [3.0, 5.0],  # tie for noise
+        [2.0, 5.0],  # Observed feature importance.
+        [2.0, 6.0],  # Equal importance for the first feature.
+        [3.0, 5.0],  # Equal importance for the second feature.
         [1.0, 4.0],
         [4.0, 7.0],
     ])
