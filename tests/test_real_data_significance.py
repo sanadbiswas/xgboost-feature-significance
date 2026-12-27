@@ -1,4 +1,4 @@
-"""Fast tests for real-data target permutation and feature selection."""
+"""Unit tests for real-data significance estimation and feature selection."""
 import numpy as np
 import pandas as pd
 import pytest
