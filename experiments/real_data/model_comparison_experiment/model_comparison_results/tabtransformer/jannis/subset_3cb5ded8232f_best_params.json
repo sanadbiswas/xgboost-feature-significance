@@ -1,0 +1,17 @@
+{
+  "dataset": "Jannis",
+  "task": "classification",
+  "model": "TabTransformer",
+  "subset_signature": "3cb5ded8232f",
+  "validation_score": 0.8812119652666826,
+  "best_params": {
+    "heads": 2,
+    "dim": 128,
+    "lr": 0.00015601936527945233,
+    "depth": 1,
+    "dropout": 0.034282925757731335,
+    "weight_decay": 0.0028609557820424517,
+    "batch_size": 512
+  },
+  "final_epochs": 46
+}

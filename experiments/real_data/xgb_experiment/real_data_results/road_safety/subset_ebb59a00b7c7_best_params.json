@@ -1,0 +1,58 @@
+{
+  "dataset": "Road Safety",
+  "alphas": [
+    1.0
+  ],
+  "features": [
+    "Vehicle_Reference_df_res",
+    "Vehicle_Type",
+    "Vehicle_Manoeuvre",
+    "Vehicle_Location-Restricted_Lane",
+    "Hit_Object_in_Carriageway",
+    "Hit_Object_off_Carriageway",
+    "Age_of_Driver",
+    "Age_Band_of_Driver",
+    "Engine_Capacity_(CC)",
+    "Propulsion_Code",
+    "Age_of_Vehicle",
+    "Location_Easting_OSGR",
+    "Location_Northing_OSGR",
+    "Longitude",
+    "Latitude",
+    "Police_Force",
+    "Number_of_Vehicles",
+    "Number_of_Casualties",
+    "Local_Authority_(District)",
+    "1st_Road_Number",
+    "2nd_Road_Number",
+    "Vehicle_Reference_df",
+    "Casualty_Reference",
+    "Age_of_Casualty",
+    "Age_Band_of_Casualty",
+    "Pedestrian_Location",
+    "Pedestrian_Movement",
+    "Casualty_Type",
+    "Casualty_IMD_Decile",
+    "Was_Vehicle_Left_Hand_Drive?",
+    "Urban_or_Rural_Area",
+    "Sex_of_Casualty"
+  ],
+  "validation_score": 0.8720709443714592,
+  "test_metrics": {
+    "roc_auc": 0.8755731496299954,
+    "pr_auc": 0.8687789643619703,
+    "accuracy": 0.7846821455733011,
+    "f1": 0.7921399265817318
+  },
+  "best_params": {
+    "learning_rate": 0.09383478634228025,
+    "n_estimators": 450,
+    "max_depth": 5,
+    "subsample": 0.8333159724900713,
+    "colsample_bytree": 0.945757502301444,
+    "min_child_weight": 2.929109896343551,
+    "gamma": 0.4544776969205432,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0
+  }
+}

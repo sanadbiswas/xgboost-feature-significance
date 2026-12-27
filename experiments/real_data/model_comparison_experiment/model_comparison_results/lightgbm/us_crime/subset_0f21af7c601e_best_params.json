@@ -1,0 +1,19 @@
+{
+  "dataset": "US Crime",
+  "task": "regression",
+  "model": "LightGBM",
+  "subset_signature": "0f21af7c601e",
+  "validation_score": 0.6446018738646597,
+  "best_params": {
+    "learning_rate": 0.022133516029789618,
+    "n_estimators": 456,
+    "max_depth": 3,
+    "num_leaves": 28,
+    "subsample": 0.5594752986146895,
+    "colsample_bytree": 0.6195933443007194,
+    "min_child_samples": 13,
+    "reg_alpha": 0.020007516850595437,
+    "reg_lambda": 0.23430467304630914,
+    "subsample_freq": 1
+  }
+}

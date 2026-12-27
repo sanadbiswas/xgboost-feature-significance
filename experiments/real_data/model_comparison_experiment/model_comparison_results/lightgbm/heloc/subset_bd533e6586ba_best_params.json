@@ -1,0 +1,19 @@
+{
+  "dataset": "HELOC",
+  "task": "classification",
+  "model": "LightGBM",
+  "subset_signature": "bd533e6586ba",
+  "validation_score": 0.8003010000000002,
+  "best_params": {
+    "learning_rate": 0.030165325745934488,
+    "n_estimators": 491,
+    "max_depth": 3,
+    "num_leaves": 62,
+    "subsample": 0.5730434710296824,
+    "colsample_bytree": 0.9084542169701316,
+    "min_child_samples": 46,
+    "reg_alpha": 0.00013517429938331724,
+    "reg_lambda": 2.1143636165190176,
+    "subsample_freq": 1
+  }
+}

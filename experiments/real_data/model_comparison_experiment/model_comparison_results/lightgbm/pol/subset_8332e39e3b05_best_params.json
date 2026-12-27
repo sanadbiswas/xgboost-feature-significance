@@ -1,0 +1,19 @@
+{
+  "dataset": "POL",
+  "task": "regression",
+  "model": "LightGBM",
+  "subset_signature": "8332e39e3b05",
+  "validation_score": 0.9810490702822112,
+  "best_params": {
+    "learning_rate": 0.04945588880176053,
+    "n_estimators": 298,
+    "max_depth": 8,
+    "num_leaves": 56,
+    "subsample": 0.6384070607293455,
+    "colsample_bytree": 0.9461037642413657,
+    "min_child_samples": 17,
+    "reg_alpha": 3.9828228049534524,
+    "reg_lambda": 2.25623610176376,
+    "subsample_freq": 1
+  }
+}

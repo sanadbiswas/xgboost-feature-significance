@@ -1,0 +1,15 @@
+{
+  "dataset": "NASA PHM2008",
+  "task": "regression",
+  "model": "CatBoost",
+  "subset_signature": "fdbfad51458a",
+  "validation_score": 0.6461373054574782,
+  "best_params": {
+    "learning_rate": 0.06495742615668758,
+    "iterations": 442,
+    "depth": 7,
+    "l2_leaf_reg": 5.364482278234369,
+    "random_strength": 1.2555805696316777,
+    "border_count": 64
+  }
+}

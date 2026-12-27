@@ -1,0 +1,15 @@
+{
+  "dataset": "POL",
+  "task": "regression",
+  "model": "CatBoost",
+  "subset_signature": "79e9751e97cd",
+  "validation_score": 0.9559245715563341,
+  "best_params": {
+    "learning_rate": 0.048997267652083655,
+    "iterations": 552,
+    "depth": 7,
+    "l2_leaf_reg": 6.5475225541632085,
+    "random_strength": 0.8639054341900785,
+    "border_count": 254
+  }
+}

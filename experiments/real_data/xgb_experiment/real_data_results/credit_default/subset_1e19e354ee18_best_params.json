@@ -1,0 +1,43 @@
+{
+  "dataset": "Credit Default",
+  "alphas": [
+    0.5,
+    0.25
+  ],
+  "features": [
+    "x1",
+    "x5",
+    "x6",
+    "x7",
+    "x8",
+    "x9",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x23",
+    "x2"
+  ],
+  "validation_score": 0.7766763171752571,
+  "test_metrics": {
+    "roc_auc": 0.7800708296637946,
+    "pr_auc": 0.7863370267793232,
+    "accuracy": 0.7167608286252354,
+    "f1": 0.6902800658978583
+  },
+  "best_params": {
+    "learning_rate": 0.016384587788276304,
+    "n_estimators": 358,
+    "max_depth": 5,
+    "subsample": 0.5240667448132341,
+    "colsample_bytree": 0.9584262989293029,
+    "min_child_weight": 3.9820044969873374,
+    "gamma": 0.07521584304491472,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0
+  }
+}

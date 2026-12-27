@@ -1,0 +1,17 @@
+{
+  "dataset": "CPU ACT",
+  "task": "regression",
+  "model": "TabTransformer",
+  "subset_signature": "39a5ba45d86f",
+  "validation_score": 0.9822955131530762,
+  "best_params": {
+    "heads": 2,
+    "dim": 64,
+    "lr": 0.0004120179870031227,
+    "depth": 3,
+    "dropout": 0.0030245563718527685,
+    "weight_decay": 3.0285973128113893e-05,
+    "batch_size": 1024
+  },
+  "final_epochs": 120
+}

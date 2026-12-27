@@ -1,0 +1,15 @@
+{
+  "dataset": "HELOC",
+  "task": "classification",
+  "model": "TabM",
+  "subset_signature": "7cc6c07dbb09",
+  "validation_score": 0.7961779999999999,
+  "best_params": {
+    "n_blocks": 1,
+    "d_block": 960,
+    "lr": 0.0032814370481353437,
+    "weight_decay": 2.499051712608207e-05,
+    "batch_size": 256
+  },
+  "final_epochs": 34
+}

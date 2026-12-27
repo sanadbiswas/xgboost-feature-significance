@@ -1,0 +1,14 @@
+{
+  "dataset": "SAT11 HAND",
+  "task": "regression",
+  "model": "Random Forest",
+  "subset_signature": "269bd813d7ef",
+  "validation_score": 0.7451400156554266,
+  "best_params": {
+    "n_estimators": 214,
+    "max_depth": 24,
+    "min_samples_split": 5,
+    "min_samples_leaf": 2,
+    "max_features": 0.9153129446329724
+  }
+}

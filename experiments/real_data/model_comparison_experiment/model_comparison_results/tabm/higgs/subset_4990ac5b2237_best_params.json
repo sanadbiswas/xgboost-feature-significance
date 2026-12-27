@@ -1,0 +1,15 @@
+{
+  "dataset": "Higgs",
+  "task": "classification",
+  "model": "TabM",
+  "subset_signature": "4990ac5b2237",
+  "validation_score": 0.8364919316011554,
+  "best_params": {
+    "n_blocks": 5,
+    "d_block": 720,
+    "lr": 0.0012624205110254318,
+    "weight_decay": 6.124877434150465e-06,
+    "batch_size": 256
+  },
+  "final_epochs": 106
+}

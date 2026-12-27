@@ -1,0 +1,15 @@
+{
+  "dataset": "Superconduct",
+  "task": "regression",
+  "model": "CatBoost",
+  "subset_signature": "ca324f884e44",
+  "validation_score": 0.9153064684219054,
+  "best_params": {
+    "learning_rate": 0.07700728785865157,
+    "iterations": 584,
+    "depth": 8,
+    "l2_leaf_reg": 1.7034460212575429,
+    "random_strength": 1.080116676880244,
+    "border_count": 64
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "POL",
+  "alphas": [
+    0.25,
+    0.1
+  ],
+  "features": [
+    "f5",
+    "f6",
+    "f7",
+    "f8",
+    "f9",
+    "f19",
+    "f24",
+    "f25",
+    "f29",
+    "f32",
+    "f33"
+  ],
+  "validation_score": 0.9529619812965393,
+  "test_metrics": {
+    "r2": 0.951289713382721,
+    "rmse": 9.10157088250687,
+    "mae": 4.409006595611572
+  },
+  "best_params": {
+    "learning_rate": 0.04481906902010665,
+    "n_estimators": 441,
+    "max_depth": 5,
+    "subsample": 0.768108386542364,
+    "colsample_bytree": 0.9352281518620735,
+    "min_child_weight": 6.765498607213988,
+    "gamma": 0.28527792204010566,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0
+  }
+}

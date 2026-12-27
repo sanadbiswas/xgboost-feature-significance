@@ -1,0 +1,14 @@
+{
+  "dataset": "CPU ACT",
+  "task": "regression",
+  "model": "Random Forest",
+  "subset_signature": "8a57b90a743e",
+  "validation_score": 0.9746735069664891,
+  "best_params": {
+    "n_estimators": 477,
+    "max_depth": 16,
+    "min_samples_split": 5,
+    "min_samples_leaf": 2,
+    "max_features": 0.7811624508238441
+  }
+}

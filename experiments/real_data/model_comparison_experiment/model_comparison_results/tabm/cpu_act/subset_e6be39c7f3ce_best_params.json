@@ -1,0 +1,15 @@
+{
+  "dataset": "CPU ACT",
+  "task": "regression",
+  "model": "TabM",
+  "subset_signature": "e6be39c7f3ce",
+  "validation_score": 0.9784430265426636,
+  "best_params": {
+    "n_blocks": 5,
+    "d_block": 656,
+    "lr": 0.0015913390739426302,
+    "weight_decay": 1.8148708284217301e-06,
+    "batch_size": 256
+  },
+  "final_epochs": 81
+}

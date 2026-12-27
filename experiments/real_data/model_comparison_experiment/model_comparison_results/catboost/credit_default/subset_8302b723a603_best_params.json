@@ -1,0 +1,15 @@
+{
+  "dataset": "Credit Default",
+  "task": "classification",
+  "model": "CatBoost",
+  "subset_signature": "8302b723a603",
+  "validation_score": 0.7758668434098112,
+  "best_params": {
+    "learning_rate": 0.021864246851442514,
+    "iterations": 518,
+    "depth": 8,
+    "l2_leaf_reg": 9.176866800499319,
+    "random_strength": 1.8393763592378387,
+    "border_count": 254
+  }
+}

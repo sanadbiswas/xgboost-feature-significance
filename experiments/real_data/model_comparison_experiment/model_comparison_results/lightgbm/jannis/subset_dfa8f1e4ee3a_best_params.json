@@ -1,0 +1,19 @@
+{
+  "dataset": "Jannis",
+  "task": "classification",
+  "model": "LightGBM",
+  "subset_signature": "dfa8f1e4ee3a",
+  "validation_score": 0.8779389468068408,
+  "best_params": {
+    "learning_rate": 0.05917092730582072,
+    "n_estimators": 486,
+    "max_depth": 7,
+    "num_leaves": 38,
+    "subsample": 0.7311101643074638,
+    "colsample_bytree": 0.6269805308090324,
+    "min_child_samples": 25,
+    "reg_alpha": 0.0007027486725502881,
+    "reg_lambda": 0.04943253245689155,
+    "subsample_freq": 1
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "dataset": "US Crime",
+  "alphas": [
+    0.25
+  ],
+  "features": [
+    "state",
+    "county",
+    "racepctblack",
+    "racePctWhite",
+    "racePctHisp",
+    "numbUrban",
+    "pctWInvInc",
+    "PctPopUnderPov",
+    "PctNotHSGrad",
+    "FemalePctDiv",
+    "TotalPctDiv",
+    "PctFam2Par",
+    "PctKids2Par",
+    "NumIlleg",
+    "PctIlleg",
+    "PctPersDenseHous",
+    "PctHousLess3BR",
+    "MedNumBR",
+    "HousVacant",
+    "NumStreet",
+    "LemasSwFTFieldOps",
+    "PolicReqPerOffic",
+    "PolicPerPop",
+    "PopDens",
+    "LemasGangUnitDeploy"
+  ],
+  "validation_score": 0.6455620527267456,
+  "test_metrics": {
+    "r2": 0.626191258430481,
+    "rmse": 0.1338052600606238,
+    "mae": 0.08598960191011429
+  },
+  "best_params": {
+    "learning_rate": 0.016208838252184537,
+    "n_estimators": 406,
+    "max_depth": 4,
+    "subsample": 0.509444785143796,
+    "colsample_bytree": 0.7135134291131968,
+    "min_child_weight": 5.041972804542588,
+    "gamma": 0.02802696279909914,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0
+  }
+}

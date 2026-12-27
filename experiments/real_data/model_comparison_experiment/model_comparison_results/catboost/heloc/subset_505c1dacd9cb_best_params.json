@@ -1,0 +1,15 @@
+{
+  "dataset": "HELOC",
+  "task": "classification",
+  "model": "CatBoost",
+  "subset_signature": "505c1dacd9cb",
+  "validation_score": 0.800304,
+  "best_params": {
+    "learning_rate": 0.01520507171695562,
+    "iterations": 567,
+    "depth": 7,
+    "l2_leaf_reg": 7.010040166386876,
+    "random_strength": 0.4651746473903053,
+    "border_count": 254
+  }
+}

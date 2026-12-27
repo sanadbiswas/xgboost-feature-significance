@@ -1,0 +1,37 @@
+{
+  "dataset": "HELOC",
+  "alphas": [
+    0.1
+  ],
+  "features": [
+    "ExternalRiskEstimate",
+    "AverageMInFile",
+    "NumSatisfactoryTrades",
+    "PercentTradesNeverDelq",
+    "MaxDelq2PublicRecLast12M",
+    "PercentInstallTrades",
+    "MSinceMostRecentInqexcl7days",
+    "NumInqLast6Mexcl7days",
+    "NetFractionRevolvingBurden",
+    "NumBank2NatlTradesWHighUtilization",
+    "PercentTradesWBalance"
+  ],
+  "validation_score": 0.8002370000000001,
+  "test_metrics": {
+    "roc_auc": 0.7980404999999999,
+    "pr_auc": 0.7957300231238564,
+    "accuracy": 0.72,
+    "f1": 0.7098445595854922
+  },
+  "best_params": {
+    "learning_rate": 0.014353227577401078,
+    "n_estimators": 381,
+    "max_depth": 5,
+    "subsample": 0.5063194571671584,
+    "colsample_bytree": 0.7492345723231414,
+    "min_child_weight": 9.380607516900524,
+    "gamma": 0.01815830285502522,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0
+  }
+}

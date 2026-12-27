@@ -1,6 +1,0 @@
-Scenario,Condition,X1,X2,X3,X4,X5
-S3,continuous_linear_independent,0.0,0.0,0.0,1.0,1.0
-S4,continuous_nonlinear_independent,0.0,0.0,0.0,1.0,1.0
-S5,linear_correlated_X1_X2_X3,0.0,0.0,0.0,1.0,1.0
-S6,linear_X4_correlated_rho_0.60,0.0,0.0,0.0,1.0,1.0
-S7,nonlinear_X4_correlated_rho_0.60,0.0,0.0,0.006,1.0,1.0

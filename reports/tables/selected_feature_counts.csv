@@ -1,0 +1,13 @@
+task,dataset,n_total_features,1.0,0.75,0.5,0.25,0.1
+classification,Covertype,54,54,49,46,46,45
+classification,Credit Default,21,21,19,16,16,13
+classification,HELOC,22,22,17,16,13,11
+classification,Higgs,24,24,14,13,13,13
+classification,Jannis,54,54,25,23,23,21
+classification,Road Safety,32,32,24,22,20,20
+regression,CPU ACT,21,21,12,9,7,6
+regression,NASA PHM2008,21,21,20,20,19,18
+regression,POL,26,26,15,13,11,11
+regression,SAT11 HAND,116,116,104,84,70,55
+regression,Superconduct,79,79,51,46,42,40
+regression,US Crime,126,126,63,35,25,16

@@ -1,0 +1,61 @@
+dataset,task,alpha,n_total_features,n_selected_features,feature_reduction_percent
+Covertype,classification,1.0,54,54,0.0
+Covertype,classification,0.75,54,49,9.259259259259256
+Covertype,classification,0.5,54,46,14.814814814814811
+Covertype,classification,0.25,54,46,14.814814814814811
+Covertype,classification,0.1,54,45,16.666666666666664
+CPU ACT,regression,1.0,21,21,0.0
+CPU ACT,regression,0.75,21,12,42.85714285714286
+CPU ACT,regression,0.5,21,9,57.14285714285714
+CPU ACT,regression,0.25,21,7,66.66666666666667
+CPU ACT,regression,0.1,21,6,71.42857142857143
+Credit Default,classification,1.0,21,21,0.0
+Credit Default,classification,0.75,21,19,9.523809523809524
+Credit Default,classification,0.5,21,16,23.809523809523814
+Credit Default,classification,0.25,21,16,23.809523809523814
+Credit Default,classification,0.1,21,13,38.095238095238095
+HELOC,classification,1.0,22,22,0.0
+HELOC,classification,0.75,22,17,22.72727272727273
+HELOC,classification,0.5,22,16,27.27272727272727
+HELOC,classification,0.25,22,13,40.90909090909091
+HELOC,classification,0.1,22,11,50.0
+Higgs,classification,1.0,24,24,0.0
+Higgs,classification,0.75,24,14,41.66666666666666
+Higgs,classification,0.5,24,13,45.833333333333336
+Higgs,classification,0.25,24,13,45.833333333333336
+Higgs,classification,0.1,24,13,45.833333333333336
+Jannis,classification,1.0,54,54,0.0
+Jannis,classification,0.75,54,25,53.703703703703695
+Jannis,classification,0.5,54,23,57.407407407407405
+Jannis,classification,0.25,54,23,57.407407407407405
+Jannis,classification,0.1,54,21,61.11111111111112
+NASA PHM2008,regression,1.0,21,21,0.0
+NASA PHM2008,regression,0.75,21,20,4.761904761904767
+NASA PHM2008,regression,0.5,21,20,4.761904761904767
+NASA PHM2008,regression,0.25,21,19,9.523809523809524
+NASA PHM2008,regression,0.1,21,18,14.28571428571429
+POL,regression,1.0,26,26,0.0
+POL,regression,0.75,26,15,42.30769230769232
+POL,regression,0.5,26,13,50.0
+POL,regression,0.25,26,11,57.692307692307686
+POL,regression,0.1,26,11,57.692307692307686
+Road Safety,classification,1.0,32,32,0.0
+Road Safety,classification,0.75,32,24,25.0
+Road Safety,classification,0.5,32,22,31.25
+Road Safety,classification,0.25,32,20,37.5
+Road Safety,classification,0.1,32,20,37.5
+SAT11 HAND,regression,1.0,116,116,0.0
+SAT11 HAND,regression,0.75,116,104,10.344827586206897
+SAT11 HAND,regression,0.5,116,84,27.58620689655172
+SAT11 HAND,regression,0.25,116,70,39.6551724137931
+SAT11 HAND,regression,0.1,116,55,52.58620689655172
+Superconduct,regression,1.0,79,79,0.0
+Superconduct,regression,0.75,79,51,35.44303797468354
+Superconduct,regression,0.5,79,46,41.77215189873418
+Superconduct,regression,0.25,79,42,46.83544303797469
+Superconduct,regression,0.1,79,40,49.36708860759494
+US Crime,regression,1.0,126,126,0.0
+US Crime,regression,0.75,126,63,50.0
+US Crime,regression,0.5,126,35,72.22222222222221
+US Crime,regression,0.25,126,25,80.15873015873017
+US Crime,regression,0.1,126,16,87.3015873015873

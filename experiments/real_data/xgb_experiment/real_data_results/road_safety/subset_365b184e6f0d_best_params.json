@@ -1,0 +1,47 @@
+{
+  "dataset": "Road Safety",
+  "alphas": [
+    0.25,
+    0.1
+  ],
+  "features": [
+    "Vehicle_Reference_df_res",
+    "Vehicle_Type",
+    "Vehicle_Manoeuvre",
+    "Hit_Object_off_Carriageway",
+    "Age_of_Driver",
+    "Age_Band_of_Driver",
+    "Engine_Capacity_(CC)",
+    "Propulsion_Code",
+    "Age_of_Vehicle",
+    "Police_Force",
+    "Number_of_Vehicles",
+    "Number_of_Casualties",
+    "Local_Authority_(District)",
+    "Casualty_Reference",
+    "Age_of_Casualty",
+    "Age_Band_of_Casualty",
+    "Pedestrian_Location",
+    "Casualty_Type",
+    "Casualty_IMD_Decile",
+    "Sex_of_Casualty"
+  ],
+  "validation_score": 0.864874369879243,
+  "test_metrics": {
+    "roc_auc": 0.8633844786457823,
+    "pr_auc": 0.853187771398249,
+    "accuracy": 0.7757795374222699,
+    "f1": 0.7840958042560524
+  },
+  "best_params": {
+    "learning_rate": 0.09271273767809628,
+    "n_estimators": 435,
+    "max_depth": 5,
+    "subsample": 0.7396068422313924,
+    "colsample_bytree": 0.9541595766762703,
+    "min_child_weight": 8.58538633409872,
+    "gamma": 0.45033278741103566,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0
+  }
+}

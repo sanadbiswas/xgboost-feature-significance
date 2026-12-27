@@ -1,0 +1,19 @@
+{
+  "dataset": "NASA PHM2008",
+  "task": "regression",
+  "model": "LightGBM",
+  "subset_signature": "fe1766dae636",
+  "validation_score": 0.6401585734276554,
+  "best_params": {
+    "learning_rate": 0.013343024424458994,
+    "n_estimators": 404,
+    "max_depth": 8,
+    "num_leaves": 54,
+    "subsample": 0.6047227065998318,
+    "colsample_bytree": 0.9020285269455889,
+    "min_child_samples": 48,
+    "reg_alpha": 0.295160995284323,
+    "reg_lambda": 1.2701238766444993,
+    "subsample_freq": 1
+  }
+}

@@ -1,0 +1,49 @@
+task,alpha,model,mean,median,min,max,n_within_0p01,n_datasets
+classification,0.75,XGBoost,0.0001,-0.0006,-0.0053,0.0079,6,6
+classification,0.75,LightGBM,0.002,-0.0,-0.002,0.0085,6,6
+classification,0.75,CatBoost,-0.002,-0.0016,-0.0109,0.0079,5,6
+classification,0.75,Random Forest,0.0019,0.0006,-0.0013,0.0096,6,6
+classification,0.75,TabM,-0.0007,0.0009,-0.014,0.005,5,6
+classification,0.75,TabTransformer,-0.001,-0.0028,-0.0136,0.0131,4,6
+classification,0.5,XGBoost,-0.0004,-0.0009,-0.0062,0.0064,6,6
+classification,0.5,LightGBM,-0.0008,0.0,-0.0074,0.0031,6,6
+classification,0.5,CatBoost,0.0003,0.0002,-0.0039,0.0065,6,6
+classification,0.5,Random Forest,0.002,0.0007,-0.0012,0.0088,6,6
+classification,0.5,TabM,-0.0011,0.0002,-0.0156,0.0063,5,6
+classification,0.5,TabTransformer,-0.001,0.0002,-0.0147,0.0078,5,6
+classification,0.25,XGBoost,-0.0012,-0.0009,-0.0122,0.0064,5,6
+classification,0.25,LightGBM,-0.0016,-0.0023,-0.0066,0.0031,6,6
+classification,0.25,CatBoost,-0.0008,0.0003,-0.0092,0.0065,6,6
+classification,0.25,Random Forest,0.0009,0.0007,-0.0075,0.0088,6,6
+classification,0.25,TabM,-0.0022,-0.0011,-0.0156,0.0063,5,6
+classification,0.25,TabTransformer,-0.0006,0.0002,-0.0147,0.0078,5,6
+classification,0.1,XGBoost,-0.0016,-0.0009,-0.0122,0.0064,5,6
+classification,0.1,LightGBM,-0.0012,-0.0018,-0.0066,0.0047,6,6
+classification,0.1,CatBoost,-0.0017,-0.0013,-0.0092,0.0059,6,6
+classification,0.1,Random Forest,0.0006,0.0007,-0.0075,0.0091,6,6
+classification,0.1,TabM,-0.0021,-0.0007,-0.0156,0.0069,5,6
+classification,0.1,TabTransformer,-0.001,-0.0001,-0.0147,0.0096,5,6
+regression,0.75,XGBoost,0.0008,0.0006,-0.0068,0.0096,6,6
+regression,0.75,LightGBM,0.0001,0.0001,-0.0077,0.0088,6,6
+regression,0.75,CatBoost,-0.0001,-0.0033,-0.008,0.0174,5,6
+regression,0.75,Random Forest,-0.0035,-0.0026,-0.0076,-0.0006,6,6
+regression,0.75,TabM,-0.002,-0.0026,-0.0106,0.0134,4,6
+regression,0.75,TabTransformer,0.0108,0.0047,-0.0109,0.0556,3,6
+regression,0.5,XGBoost,-0.0007,0.0002,-0.0112,0.0073,5,6
+regression,0.5,LightGBM,0.0009,0.0004,-0.014,0.0171,4,6
+regression,0.5,CatBoost,-0.005,-0.0046,-0.0151,0.0035,5,6
+regression,0.5,Random Forest,-0.0045,-0.0028,-0.0136,-0.0004,5,6
+regression,0.5,TabM,-0.0038,-0.0035,-0.0197,0.0087,5,6
+regression,0.5,TabTransformer,0.0003,-0.0032,-0.0218,0.0291,4,6
+regression,0.25,XGBoost,-0.0074,-0.0033,-0.0312,0.0034,4,6
+regression,0.25,LightGBM,-0.0043,-0.0003,-0.0331,0.0131,4,6
+regression,0.25,CatBoost,-0.0091,-0.0052,-0.0354,0.003,5,6
+regression,0.25,Random Forest,-0.0114,-0.007,-0.0337,-0.0017,4,6
+regression,0.25,TabM,-0.0112,-0.0075,-0.0431,0.0007,4,6
+regression,0.25,TabTransformer,-0.0051,-0.0041,-0.0434,0.028,4,6
+regression,0.1,XGBoost,-0.0064,-0.0045,-0.0312,0.012,3,6
+regression,0.1,LightGBM,-0.0063,-0.0015,-0.0331,0.0067,4,6
+regression,0.1,CatBoost,-0.0065,-0.0035,-0.0354,0.0069,5,6
+regression,0.1,Random Forest,-0.0097,-0.0061,-0.0337,-0.0018,5,6
+regression,0.1,TabM,-0.0114,-0.0079,-0.0431,0.0014,4,6
+regression,0.1,TabTransformer,-0.0096,-0.0044,-0.0434,0.0046,5,6

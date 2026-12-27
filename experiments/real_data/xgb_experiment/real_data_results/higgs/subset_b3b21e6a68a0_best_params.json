@@ -1,0 +1,50 @@
+{
+  "dataset": "Higgs",
+  "alphas": [
+    1.0
+  ],
+  "features": [
+    "lepton_pT",
+    "lepton_eta",
+    "lepton_phi",
+    "missing_energy_magnitude",
+    "missing_energy_phi",
+    "jet_1_pt",
+    "jet_1_eta",
+    "jet_1_phi",
+    "jet_2_pt",
+    "jet_2_eta",
+    "jet_2_phi",
+    "jet_3_pt",
+    "jet_3_eta",
+    "jet_3_phi",
+    "jet_4_pt",
+    "jet_4_eta",
+    "jet_4_phi",
+    "m_jj",
+    "m_jjj",
+    "m_lv",
+    "m_jlv",
+    "m_bb",
+    "m_wbb",
+    "m_wwbb"
+  ],
+  "validation_score": 0.8158556384541066,
+  "test_metrics": {
+    "roc_auc": 0.8191273988894892,
+    "pr_auc": 0.8175593374857099,
+    "accuracy": 0.7377148570456092,
+    "f1": 0.7400539731399296
+  },
+  "best_params": {
+    "learning_rate": 0.09672394391687818,
+    "n_estimators": 440,
+    "max_depth": 5,
+    "subsample": 0.8827749556786467,
+    "colsample_bytree": 0.8011483518161074,
+    "min_child_weight": 6.57921252323921,
+    "gamma": 0.34026363406526766,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0
+  }
+}

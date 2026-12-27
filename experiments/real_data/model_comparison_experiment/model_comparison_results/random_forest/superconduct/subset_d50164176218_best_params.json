@@ -1,0 +1,14 @@
+{
+  "dataset": "Superconduct",
+  "task": "regression",
+  "model": "Random Forest",
+  "subset_signature": "d50164176218",
+  "validation_score": 0.9161915121096376,
+  "best_params": {
+    "n_estimators": 452,
+    "max_depth": 25,
+    "min_samples_split": 2,
+    "min_samples_leaf": 2,
+    "max_features": 0.76391787298046
+  }
+}

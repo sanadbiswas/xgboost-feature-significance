@@ -1,0 +1,13 @@
+task,dataset,n_total_features,n_selected_features,feature_reduction_percent,XGBoost,LightGBM,CatBoost,Random Forest,TabM,TabTransformer
+classification,Covertype,54,46,14.8148,0.0002,-0.0016,0.0003,-0.0001,0.0001,0.0001
+classification,Credit Default,21,16,23.8095,0.004,0.0031,0.0013,0.0029,0.0063,0.0003
+classification,HELOC,22,16,27.2727,-0.0048,0.0016,0.0001,-0.0001,0.0004,-0.0021
+classification,Higgs,24,13,45.8333,-0.002,-0.003,-0.0039,0.0015,-0.0156,-0.0147
+classification,Jannis,54,23,57.4074,0.0064,0.0026,0.0065,0.0088,0.0033,0.0078
+classification,Road Safety,32,22,31.25,-0.0062,-0.0074,-0.0023,-0.0012,-0.0012,0.0024
+regression,CPU ACT,21,9,57.1429,-0.0075,-0.0073,-0.0063,-0.0044,-0.0061,-0.0071
+regression,NASA PHM2008,21,20,4.7619,-0.0016,0.0006,-0.0018,-0.0008,-0.0009,0.0001
+regression,POL,26,13,50.0,-0.0112,-0.014,-0.0151,-0.0136,-0.0197,-0.0218
+regression,SAT11 HAND,116,84,27.5862,0.007,0.0086,0.0035,-0.0004,0.0087,-0.0065
+regression,Superconduct,79,46,41.7722,0.002,0.0003,-0.003,-0.0011,0.0014,0.0082
+regression,US Crime,126,35,72.2222,0.0073,0.0171,-0.0075,-0.0068,-0.0062,0.0291

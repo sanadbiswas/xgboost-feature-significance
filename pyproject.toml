@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xgb-feature-significance"
+version = "1.0.0"
+description = "Target-permutation p-values for XGBoost and LightGBM feature importance, with a scikit-learn selector and the paper's full experiments."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sanad Biswas" }]
+keywords = ["xgboost", "lightgbm", "feature selection", "feature importance", "permutation test", "p-values"]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+    "xgboost>=2.0",
+]
+
+[project.optional-dependencies]
+lightgbm = ["lightgbm>=4.3"]
+dev = ["pytest>=8", "ruff>=0.5", "lightgbm>=4.3"]
+simulation = ["lightgbm>=4.3", "scipy>=1.11", "statsmodels>=0.14", "matplotlib>=3.8"]
+real-data = ["lightgbm>=4.3", "catboost>=1.2", "optuna>=4.0", "openml>=0.15", "matplotlib>=3.8", "torch>=2.3", "tabm>=0.0.3"]
+
+[project.scripts]
+xgb-significance = "xgb_feature_significance.cli:main"
+
+[project.urls]
+Repository = "https://github.com/sanadbiswas/xgboost-feature-significance"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+include = ["src/**/*.py", "tests/**/*.py", "scripts/**/*.py", "examples/**/*.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

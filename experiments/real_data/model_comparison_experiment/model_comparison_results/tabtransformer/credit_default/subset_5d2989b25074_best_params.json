@@ -1,0 +1,17 @@
+{
+  "dataset": "Credit Default",
+  "task": "classification",
+  "model": "TabTransformer",
+  "subset_signature": "5d2989b25074",
+  "validation_score": 0.7734035236651202,
+  "best_params": {
+    "heads": 4,
+    "dim": 32,
+    "lr": 0.0006462987095080231,
+    "depth": 2,
+    "dropout": 0.0012745569025809046,
+    "weight_decay": 1.58147951757327e-05,
+    "batch_size": 512
+  },
+  "final_epochs": 28
+}

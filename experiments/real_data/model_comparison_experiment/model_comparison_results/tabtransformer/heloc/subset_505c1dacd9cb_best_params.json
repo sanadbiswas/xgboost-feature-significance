@@ -1,0 +1,17 @@
+{
+  "dataset": "HELOC",
+  "task": "classification",
+  "model": "TabTransformer",
+  "subset_signature": "505c1dacd9cb",
+  "validation_score": 0.801737,
+  "best_params": {
+    "heads": 8,
+    "dim": 64,
+    "lr": 0.00551202514135897,
+    "depth": 2,
+    "dropout": 0.28413341144449533,
+    "weight_decay": 2.5368053542386534e-06,
+    "batch_size": 512
+  },
+  "final_epochs": 17
+}

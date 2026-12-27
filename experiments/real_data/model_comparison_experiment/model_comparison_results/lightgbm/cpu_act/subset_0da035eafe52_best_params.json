@@ -1,0 +1,19 @@
+{
+  "dataset": "CPU ACT",
+  "task": "regression",
+  "model": "LightGBM",
+  "subset_signature": "0da035eafe52",
+  "validation_score": 0.9758116274612052,
+  "best_params": {
+    "learning_rate": 0.06641682976996896,
+    "n_estimators": 397,
+    "max_depth": 4,
+    "num_leaves": 22,
+    "subsample": 0.8351008269961062,
+    "colsample_bytree": 0.804173866478129,
+    "min_child_samples": 10,
+    "reg_alpha": 0.34772272488246825,
+    "reg_lambda": 1.8946923668924027,
+    "subsample_freq": 1
+  }
+}
