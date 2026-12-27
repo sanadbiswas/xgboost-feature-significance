@@ -1,0 +1,17 @@
+{
+  "dataset": "Higgs",
+  "task": "classification",
+  "model": "TabTransformer",
+  "subset_signature": "4990ac5b2237",
+  "validation_score": 0.83135487706009,
+  "best_params": {
+    "heads": 4,
+    "dim": 64,
+    "lr": 0.0003009625414714127,
+    "depth": 1,
+    "dropout": 0.0905072265127625,
+    "weight_decay": 0.004030615085617223,
+    "batch_size": 256
+  },
+  "final_epochs": 96
+}

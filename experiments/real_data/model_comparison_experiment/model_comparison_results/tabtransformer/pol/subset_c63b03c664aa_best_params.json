@@ -1,0 +1,17 @@
+{
+  "dataset": "POL",
+  "task": "regression",
+  "model": "TabTransformer",
+  "subset_signature": "c63b03c664aa",
+  "validation_score": 0.9785928130149841,
+  "best_params": {
+    "heads": 2,
+    "dim": 64,
+    "lr": 0.0004057414519222546,
+    "depth": 5,
+    "dropout": 0.04652371919724792,
+    "weight_decay": 0.00012752480685397543,
+    "batch_size": 1024
+  },
+  "final_epochs": 114
+}

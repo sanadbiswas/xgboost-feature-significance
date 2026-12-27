@@ -1,0 +1,17 @@
+{
+  "dataset": "Superconduct",
+  "task": "regression",
+  "model": "TabTransformer",
+  "subset_signature": "d50164176218",
+  "validation_score": 0.903465747833252,
+  "best_params": {
+    "heads": 8,
+    "dim": 64,
+    "lr": 0.0005024236831843188,
+    "depth": 2,
+    "dropout": 0.009417926619388103,
+    "weight_decay": 6.617555074118932e-06,
+    "batch_size": 1024
+  },
+  "final_epochs": 114
+}

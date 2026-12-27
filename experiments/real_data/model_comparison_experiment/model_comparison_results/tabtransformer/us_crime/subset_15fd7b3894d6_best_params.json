@@ -1,0 +1,17 @@
+{
+  "dataset": "US Crime",
+  "task": "regression",
+  "model": "TabTransformer",
+  "subset_signature": "15fd7b3894d6",
+  "validation_score": 0.6381152868270874,
+  "best_params": {
+    "heads": 2,
+    "dim": 64,
+    "lr": 0.0024630950946718812,
+    "depth": 2,
+    "dropout": 0.17859726277519,
+    "weight_decay": 0.0011434960891332023,
+    "batch_size": 1024
+  },
+  "final_epochs": 71
+}

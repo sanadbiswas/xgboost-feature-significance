@@ -1,0 +1,14 @@
+{
+  "dataset": "US Crime",
+  "task": "regression",
+  "model": "Random Forest",
+  "subset_signature": "15fd7b3894d6",
+  "validation_score": 0.6392824688700707,
+  "best_params": {
+    "n_estimators": 333,
+    "max_depth": 18,
+    "min_samples_split": 8,
+    "min_samples_leaf": 3,
+    "max_features": 0.4622630810569362
+  }
+}

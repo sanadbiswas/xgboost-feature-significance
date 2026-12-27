@@ -1,0 +1,15 @@
+{
+  "dataset": "Jannis",
+  "task": "classification",
+  "model": "TabM",
+  "subset_signature": "148591ca740b",
+  "validation_score": 0.8848151041889738,
+  "best_params": {
+    "n_blocks": 5,
+    "d_block": 272,
+    "lr": 0.0028064965430592104,
+    "weight_decay": 0.005160110178642823,
+    "batch_size": 512
+  },
+  "final_epochs": 94
+}

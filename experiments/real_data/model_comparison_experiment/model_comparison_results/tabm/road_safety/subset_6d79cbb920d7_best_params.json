@@ -1,0 +1,15 @@
+{
+  "dataset": "Road Safety",
+  "task": "classification",
+  "model": "TabM",
+  "subset_signature": "6d79cbb920d7",
+  "validation_score": 0.8972286622896019,
+  "best_params": {
+    "n_blocks": 2,
+    "d_block": 448,
+    "lr": 0.004374636211494477,
+    "weight_decay": 0.0021093549804918994,
+    "batch_size": 1024
+  },
+  "final_epochs": 119
+}

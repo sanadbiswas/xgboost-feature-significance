@@ -1,0 +1,15 @@
+{
+  "dataset": "Superconduct",
+  "task": "regression",
+  "model": "TabM",
+  "subset_signature": "ca324f884e44",
+  "validation_score": 0.9128819704055786,
+  "best_params": {
+    "n_blocks": 3,
+    "d_block": 1008,
+    "lr": 0.002948078350597859,
+    "weight_decay": 2.6898990410471533e-05,
+    "batch_size": 256
+  },
+  "final_epochs": 117
+}

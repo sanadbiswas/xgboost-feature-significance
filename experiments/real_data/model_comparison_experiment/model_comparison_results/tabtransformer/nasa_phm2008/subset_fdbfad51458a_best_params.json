@@ -1,0 +1,17 @@
+{
+  "dataset": "NASA PHM2008",
+  "task": "regression",
+  "model": "TabTransformer",
+  "subset_signature": "fdbfad51458a",
+  "validation_score": 0.6475576162338257,
+  "best_params": {
+    "heads": 2,
+    "dim": 64,
+    "lr": 0.00022984533201965258,
+    "depth": 4,
+    "dropout": 0.25982704419457536,
+    "weight_decay": 2.568325971238301e-05,
+    "batch_size": 256
+  },
+  "final_epochs": 47
+}

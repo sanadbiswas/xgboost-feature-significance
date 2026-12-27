@@ -1,0 +1,17 @@
+{
+  "dataset": "SAT11 HAND",
+  "task": "regression",
+  "model": "TabTransformer",
+  "subset_signature": "073afca23d2a",
+  "validation_score": 0.7299450635910034,
+  "best_params": {
+    "heads": 4,
+    "dim": 64,
+    "lr": 0.0012350166880932833,
+    "depth": 1,
+    "dropout": 0.14053253514081282,
+    "weight_decay": 0.002495631713767622,
+    "batch_size": 256
+  },
+  "final_epochs": 76
+}

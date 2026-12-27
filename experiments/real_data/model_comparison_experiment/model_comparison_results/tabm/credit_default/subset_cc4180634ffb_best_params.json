@@ -1,0 +1,15 @@
+{
+  "dataset": "Credit Default",
+  "task": "classification",
+  "model": "TabM",
+  "subset_signature": "cc4180634ffb",
+  "validation_score": 0.7759965067504381,
+  "best_params": {
+    "n_blocks": 1,
+    "d_block": 976,
+    "lr": 0.004217461470509301,
+    "weight_decay": 0.020302045292331837,
+    "batch_size": 1024
+  },
+  "final_epochs": 71
+}

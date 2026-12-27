@@ -1,0 +1,15 @@
+{
+  "dataset": "Covertype",
+  "task": "classification",
+  "model": "TabM",
+  "subset_signature": "466edf77afc0",
+  "validation_score": 0.9989510601621747,
+  "best_params": {
+    "n_blocks": 5,
+    "d_block": 976,
+    "lr": 0.002423965652926355,
+    "weight_decay": 8.019030640628942e-06,
+    "batch_size": 256
+  },
+  "final_epochs": 115
+}

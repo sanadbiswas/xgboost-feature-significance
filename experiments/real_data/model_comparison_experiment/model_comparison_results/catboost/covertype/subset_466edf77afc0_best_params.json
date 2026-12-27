@@ -1,0 +1,15 @@
+{
+  "dataset": "Covertype",
+  "task": "classification",
+  "model": "CatBoost",
+  "subset_signature": "466edf77afc0",
+  "validation_score": 0.9850766497138216,
+  "best_params": {
+    "learning_rate": 0.09958934926265309,
+    "iterations": 469,
+    "depth": 7,
+    "l2_leaf_reg": 2.215578276811207,
+    "random_strength": 0.6239393569103792,
+    "border_count": 254
+  }
+}

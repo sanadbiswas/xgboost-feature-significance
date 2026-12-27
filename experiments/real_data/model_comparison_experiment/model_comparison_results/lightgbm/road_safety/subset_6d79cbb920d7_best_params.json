@@ -1,0 +1,19 @@
+{
+  "dataset": "Road Safety",
+  "task": "classification",
+  "model": "LightGBM",
+  "subset_signature": "6d79cbb920d7",
+  "validation_score": 0.8824673604636888,
+  "best_params": {
+    "learning_rate": 0.08551372557047625,
+    "n_estimators": 459,
+    "max_depth": 8,
+    "num_leaves": 51,
+    "subsample": 0.7438764967566166,
+    "colsample_bytree": 0.733385066628206,
+    "min_child_samples": 13,
+    "reg_alpha": 1.3419789168268833e-06,
+    "reg_lambda": 2.5907139799620096e-06,
+    "subsample_freq": 1
+  }
+}

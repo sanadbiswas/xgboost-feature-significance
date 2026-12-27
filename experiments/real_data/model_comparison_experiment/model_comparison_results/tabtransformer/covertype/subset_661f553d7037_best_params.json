@@ -1,0 +1,17 @@
+{
+  "dataset": "Covertype",
+  "task": "classification",
+  "model": "TabTransformer",
+  "subset_signature": "661f553d7037",
+  "validation_score": 0.9986977286563749,
+  "best_params": {
+    "heads": 4,
+    "dim": 64,
+    "lr": 0.0003495252249352499,
+    "depth": 5,
+    "dropout": 0.020704190475838928,
+    "weight_decay": 0.0007708370863559358,
+    "batch_size": 512
+  },
+  "final_epochs": 118
+}

@@ -1,0 +1,46 @@
+{
+  "dataset": "NASA PHM2008",
+  "alphas": [
+    1.0
+  ],
+  "features": [
+    "sensor_1",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_5",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_10",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_16",
+    "sensor_17",
+    "sensor_18",
+    "sensor_19",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "validation_score": 0.6439950466156006,
+  "test_metrics": {
+    "r2": 0.6451702117919922,
+    "rmse": 40.74484875656446,
+    "mae": 29.957670211791992
+  },
+  "best_params": {
+    "learning_rate": 0.028560946399035125,
+    "n_estimators": 370,
+    "max_depth": 5,
+    "subsample": 0.7585791084610838,
+    "colsample_bytree": 0.9577570076512154,
+    "min_child_weight": 7.163911063910775,
+    "gamma": 0.3400592875346826,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0
+  }
+}

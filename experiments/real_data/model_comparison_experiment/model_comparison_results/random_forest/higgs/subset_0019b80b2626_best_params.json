@@ -1,0 +1,14 @@
+{
+  "dataset": "Higgs",
+  "task": "classification",
+  "model": "Random Forest",
+  "subset_signature": "0019b80b2626",
+  "validation_score": 0.817192851030187,
+  "best_params": {
+    "n_estimators": 566,
+    "max_depth": 29,
+    "min_samples_split": 6,
+    "min_samples_leaf": 3,
+    "max_features": 0.36778988035261706
+  }
+}

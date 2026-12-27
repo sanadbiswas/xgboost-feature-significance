@@ -1,0 +1,19 @@
+{
+  "dataset": "Superconduct",
+  "task": "regression",
+  "model": "LightGBM",
+  "subset_signature": "ab74dcb11f5b",
+  "validation_score": 0.9125427196407396,
+  "best_params": {
+    "learning_rate": 0.09036851045002825,
+    "n_estimators": 229,
+    "max_depth": 8,
+    "num_leaves": 51,
+    "subsample": 0.6492819469679638,
+    "colsample_bytree": 0.9901646854769532,
+    "min_child_samples": 37,
+    "reg_alpha": 2.8213880500847344,
+    "reg_lambda": 5.123835055410638,
+    "subsample_freq": 1
+  }
+}

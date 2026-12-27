@@ -1,0 +1,37 @@
+{
+  "dataset": "CPU ACT",
+  "alphas": [
+    0.75
+  ],
+  "features": [
+    "scall",
+    "sread",
+    "swrite",
+    "fork",
+    "exec",
+    "ppgout",
+    "pgin",
+    "ppgin",
+    "pflt",
+    "vflt",
+    "runqsz",
+    "freemem"
+  ],
+  "validation_score": 0.9802130460739136,
+  "test_metrics": {
+    "r2": 0.9767820835113525,
+    "rmse": 2.637705707211793,
+    "mae": 1.8428541421890259
+  },
+  "best_params": {
+    "learning_rate": 0.05355628936124101,
+    "n_estimators": 475,
+    "max_depth": 5,
+    "subsample": 0.7539098898283262,
+    "colsample_bytree": 0.9435096732100053,
+    "min_child_weight": 4.923242397188714,
+    "gamma": 0.346092710548652,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0
+  }
+}

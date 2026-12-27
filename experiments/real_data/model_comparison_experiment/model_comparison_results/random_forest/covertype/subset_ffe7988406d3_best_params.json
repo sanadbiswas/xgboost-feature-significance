@@ -1,0 +1,14 @@
+{
+  "dataset": "Covertype",
+  "task": "classification",
+  "model": "Random Forest",
+  "subset_signature": "ffe7988406d3",
+  "validation_score": 0.9982708348981008,
+  "best_params": {
+    "n_estimators": 382,
+    "max_depth": 30,
+    "min_samples_split": 4,
+    "min_samples_leaf": 2,
+    "max_features": 0.5239532244653378
+  }
+}

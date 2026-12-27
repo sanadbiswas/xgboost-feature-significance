@@ -1,0 +1,41 @@
+{
+  "dataset": "US Crime",
+  "alphas": [
+    0.1
+  ],
+  "features": [
+    "state",
+    "racepctblack",
+    "racePctWhite",
+    "pctWInvInc",
+    "PctPopUnderPov",
+    "FemalePctDiv",
+    "TotalPctDiv",
+    "PctFam2Par",
+    "PctKids2Par",
+    "NumIlleg",
+    "PctIlleg",
+    "PctPersDenseHous",
+    "PctHousLess3BR",
+    "NumStreet",
+    "PolicPerPop",
+    "PopDens"
+  ],
+  "validation_score": 0.6429998874664307,
+  "test_metrics": {
+    "r2": 0.6173509359359741,
+    "rmse": 0.1353782123900447,
+    "mae": 0.08673768490552902
+  },
+  "best_params": {
+    "learning_rate": 0.06987338316587664,
+    "n_estimators": 398,
+    "max_depth": 4,
+    "subsample": 0.6798250326463204,
+    "colsample_bytree": 0.8342764266138802,
+    "min_child_weight": 7.001341151933104,
+    "gamma": 0.06909066023344836,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "NASA PHM2008",
+  "task": "regression",
+  "model": "TabM",
+  "subset_signature": "fdbfad51458a",
+  "validation_score": 0.6483008861541748,
+  "best_params": {
+    "n_blocks": 5,
+    "d_block": 528,
+    "lr": 0.00020598166555272336,
+    "weight_decay": 2.2582781994685857e-06,
+    "batch_size": 1024
+  },
+  "final_epochs": 90
+}

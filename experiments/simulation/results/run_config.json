@@ -1,0 +1,26 @@
+{
+  "model": "both",
+  "device": "cpu",
+  "gpu_ids": [
+    0,
+    1
+  ],
+  "permutations": 100,
+  "n_runs": 10,
+  "n_samples": 5000,
+  "calibration_reps": 30,
+  "runtime_repeats": 3,
+  "xgb_threads_per_worker": 8,
+  "smoke": false,
+  "models": [
+    "xgboost",
+    "lightgbm"
+  ],
+  "xgb_devices": [
+    "cpu"
+  ],
+  "lgbm_device": "cpu",
+  "base_seed": 42,
+  "alpha": 0.05,
+  "p_value_rule": "count(null > observed) / B"
+}

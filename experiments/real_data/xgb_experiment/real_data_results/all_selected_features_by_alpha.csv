@@ -1,0 +1,1927 @@
+dataset,task,alpha,feature,p_value,observed_total_gain
+Covertype,classification,1.0,Elevation,0.0,5137894.5
+Covertype,classification,1.0,Aspect,0.0,38028.6796875
+Covertype,classification,1.0,Slope,0.0,6974.44384765625
+Covertype,classification,1.0,Horizontal_Distance_To_Hydrology,0.0,227413.828125
+Covertype,classification,1.0,Vertical_Distance_To_Hydrology,0.0,48227.3671875
+Covertype,classification,1.0,Horizontal_Distance_To_Roadways,0.0,198485.046875
+Covertype,classification,1.0,Hillshade_9am,0.0,50772.4296875
+Covertype,classification,1.0,Hillshade_Noon,0.0,103968.3515625
+Covertype,classification,1.0,Hillshade_3pm,0.0,27414.0
+Covertype,classification,1.0,Horizontal_Distance_To_Fire_Points,0.0,81497.234375
+Covertype,classification,1.0,Wilderness_Area1,0.0,281214.53125
+Covertype,classification,1.0,Wilderness_Area2,0.0,11472.98828125
+Covertype,classification,1.0,Wilderness_Area3,0.0,61403.48828125
+Covertype,classification,1.0,Wilderness_Area4,0.0,78970.125
+Covertype,classification,1.0,Soil_Type1,0.93,0.0
+Covertype,classification,1.0,Soil_Type2,0.0,61369.7578125
+Covertype,classification,1.0,Soil_Type3,0.0,21898.369140625
+Covertype,classification,1.0,Soil_Type4,0.0,96316.515625
+Covertype,classification,1.0,Soil_Type5,0.0,1251.6986083984375
+Covertype,classification,1.0,Soil_Type6,0.0,947.2596435546876
+Covertype,classification,1.0,Soil_Type7,0.545,0.0
+Covertype,classification,1.0,Soil_Type8,0.715,0.0
+Covertype,classification,1.0,Soil_Type9,0.0,896.54248046875
+Covertype,classification,1.0,Soil_Type10,0.0,21118.341796875
+Covertype,classification,1.0,Soil_Type11,0.0,4522.82568359375
+Covertype,classification,1.0,Soil_Type12,0.0,48528.1015625
+Covertype,classification,1.0,Soil_Type13,0.0,10782.9033203125
+Covertype,classification,1.0,Soil_Type14,0.0,561.92919921875
+Covertype,classification,1.0,Soil_Type15,0.0,0.0
+Covertype,classification,1.0,Soil_Type16,0.94,0.0
+Covertype,classification,1.0,Soil_Type17,0.0,13454.4228515625
+Covertype,classification,1.0,Soil_Type18,0.14,103.2440185546875
+Covertype,classification,1.0,Soil_Type19,0.94,0.0
+Covertype,classification,1.0,Soil_Type20,0.0,5750.5712890625
+Covertype,classification,1.0,Soil_Type21,0.0,3067.07080078125
+Covertype,classification,1.0,Soil_Type22,0.0,71553.5078125
+Covertype,classification,1.0,Soil_Type23,0.0,48257.64453125
+Covertype,classification,1.0,Soil_Type24,0.0,2958.382080078125
+Covertype,classification,1.0,Soil_Type25,0.84,0.0
+Covertype,classification,1.0,Soil_Type26,0.01,186.40982055664065
+Covertype,classification,1.0,Soil_Type27,0.0,2997.2783203125
+Covertype,classification,1.0,Soil_Type28,0.9,0.0
+Covertype,classification,1.0,Soil_Type29,0.0,2148.65185546875
+Covertype,classification,1.0,Soil_Type30,0.0,20799.234375
+Covertype,classification,1.0,Soil_Type31,0.0,6583.90673828125
+Covertype,classification,1.0,Soil_Type32,0.0,49743.80859375
+Covertype,classification,1.0,Soil_Type33,0.0,19744.626953125
+Covertype,classification,1.0,Soil_Type34,0.0,2758.515625
+Covertype,classification,1.0,Soil_Type35,0.0,809.239013671875
+Covertype,classification,1.0,Soil_Type36,0.54,0.0
+Covertype,classification,1.0,Soil_Type37,0.0,2497.453125
+Covertype,classification,1.0,Soil_Type38,0.0,27344.318359375
+Covertype,classification,1.0,Soil_Type39,0.0,72211.03125
+Covertype,classification,1.0,Soil_Type40,0.0,3277.028076171875
+Covertype,classification,0.75,Elevation,0.0,5137894.5
+Covertype,classification,0.75,Aspect,0.0,38028.6796875
+Covertype,classification,0.75,Slope,0.0,6974.44384765625
+Covertype,classification,0.75,Horizontal_Distance_To_Hydrology,0.0,227413.828125
+Covertype,classification,0.75,Vertical_Distance_To_Hydrology,0.0,48227.3671875
+Covertype,classification,0.75,Horizontal_Distance_To_Roadways,0.0,198485.046875
+Covertype,classification,0.75,Hillshade_9am,0.0,50772.4296875
+Covertype,classification,0.75,Hillshade_Noon,0.0,103968.3515625
+Covertype,classification,0.75,Hillshade_3pm,0.0,27414.0
+Covertype,classification,0.75,Horizontal_Distance_To_Fire_Points,0.0,81497.234375
+Covertype,classification,0.75,Wilderness_Area1,0.0,281214.53125
+Covertype,classification,0.75,Wilderness_Area2,0.0,11472.98828125
+Covertype,classification,0.75,Wilderness_Area3,0.0,61403.48828125
+Covertype,classification,0.75,Wilderness_Area4,0.0,78970.125
+Covertype,classification,0.75,Soil_Type2,0.0,61369.7578125
+Covertype,classification,0.75,Soil_Type3,0.0,21898.369140625
+Covertype,classification,0.75,Soil_Type4,0.0,96316.515625
+Covertype,classification,0.75,Soil_Type5,0.0,1251.6986083984375
+Covertype,classification,0.75,Soil_Type6,0.0,947.2596435546876
+Covertype,classification,0.75,Soil_Type7,0.545,0.0
+Covertype,classification,0.75,Soil_Type8,0.715,0.0
+Covertype,classification,0.75,Soil_Type9,0.0,896.54248046875
+Covertype,classification,0.75,Soil_Type10,0.0,21118.341796875
+Covertype,classification,0.75,Soil_Type11,0.0,4522.82568359375
+Covertype,classification,0.75,Soil_Type12,0.0,48528.1015625
+Covertype,classification,0.75,Soil_Type13,0.0,10782.9033203125
+Covertype,classification,0.75,Soil_Type14,0.0,561.92919921875
+Covertype,classification,0.75,Soil_Type15,0.0,0.0
+Covertype,classification,0.75,Soil_Type17,0.0,13454.4228515625
+Covertype,classification,0.75,Soil_Type18,0.14,103.2440185546875
+Covertype,classification,0.75,Soil_Type20,0.0,5750.5712890625
+Covertype,classification,0.75,Soil_Type21,0.0,3067.07080078125
+Covertype,classification,0.75,Soil_Type22,0.0,71553.5078125
+Covertype,classification,0.75,Soil_Type23,0.0,48257.64453125
+Covertype,classification,0.75,Soil_Type24,0.0,2958.382080078125
+Covertype,classification,0.75,Soil_Type26,0.01,186.40982055664065
+Covertype,classification,0.75,Soil_Type27,0.0,2997.2783203125
+Covertype,classification,0.75,Soil_Type29,0.0,2148.65185546875
+Covertype,classification,0.75,Soil_Type30,0.0,20799.234375
+Covertype,classification,0.75,Soil_Type31,0.0,6583.90673828125
+Covertype,classification,0.75,Soil_Type32,0.0,49743.80859375
+Covertype,classification,0.75,Soil_Type33,0.0,19744.626953125
+Covertype,classification,0.75,Soil_Type34,0.0,2758.515625
+Covertype,classification,0.75,Soil_Type35,0.0,809.239013671875
+Covertype,classification,0.75,Soil_Type36,0.54,0.0
+Covertype,classification,0.75,Soil_Type37,0.0,2497.453125
+Covertype,classification,0.75,Soil_Type38,0.0,27344.318359375
+Covertype,classification,0.75,Soil_Type39,0.0,72211.03125
+Covertype,classification,0.75,Soil_Type40,0.0,3277.028076171875
+Covertype,classification,0.5,Elevation,0.0,5137894.5
+Covertype,classification,0.5,Aspect,0.0,38028.6796875
+Covertype,classification,0.5,Slope,0.0,6974.44384765625
+Covertype,classification,0.5,Horizontal_Distance_To_Hydrology,0.0,227413.828125
+Covertype,classification,0.5,Vertical_Distance_To_Hydrology,0.0,48227.3671875
+Covertype,classification,0.5,Horizontal_Distance_To_Roadways,0.0,198485.046875
+Covertype,classification,0.5,Hillshade_9am,0.0,50772.4296875
+Covertype,classification,0.5,Hillshade_Noon,0.0,103968.3515625
+Covertype,classification,0.5,Hillshade_3pm,0.0,27414.0
+Covertype,classification,0.5,Horizontal_Distance_To_Fire_Points,0.0,81497.234375
+Covertype,classification,0.5,Wilderness_Area1,0.0,281214.53125
+Covertype,classification,0.5,Wilderness_Area2,0.0,11472.98828125
+Covertype,classification,0.5,Wilderness_Area3,0.0,61403.48828125
+Covertype,classification,0.5,Wilderness_Area4,0.0,78970.125
+Covertype,classification,0.5,Soil_Type2,0.0,61369.7578125
+Covertype,classification,0.5,Soil_Type3,0.0,21898.369140625
+Covertype,classification,0.5,Soil_Type4,0.0,96316.515625
+Covertype,classification,0.5,Soil_Type5,0.0,1251.6986083984375
+Covertype,classification,0.5,Soil_Type6,0.0,947.2596435546876
+Covertype,classification,0.5,Soil_Type9,0.0,896.54248046875
+Covertype,classification,0.5,Soil_Type10,0.0,21118.341796875
+Covertype,classification,0.5,Soil_Type11,0.0,4522.82568359375
+Covertype,classification,0.5,Soil_Type12,0.0,48528.1015625
+Covertype,classification,0.5,Soil_Type13,0.0,10782.9033203125
+Covertype,classification,0.5,Soil_Type14,0.0,561.92919921875
+Covertype,classification,0.5,Soil_Type15,0.0,0.0
+Covertype,classification,0.5,Soil_Type17,0.0,13454.4228515625
+Covertype,classification,0.5,Soil_Type18,0.14,103.2440185546875
+Covertype,classification,0.5,Soil_Type20,0.0,5750.5712890625
+Covertype,classification,0.5,Soil_Type21,0.0,3067.07080078125
+Covertype,classification,0.5,Soil_Type22,0.0,71553.5078125
+Covertype,classification,0.5,Soil_Type23,0.0,48257.64453125
+Covertype,classification,0.5,Soil_Type24,0.0,2958.382080078125
+Covertype,classification,0.5,Soil_Type26,0.01,186.40982055664065
+Covertype,classification,0.5,Soil_Type27,0.0,2997.2783203125
+Covertype,classification,0.5,Soil_Type29,0.0,2148.65185546875
+Covertype,classification,0.5,Soil_Type30,0.0,20799.234375
+Covertype,classification,0.5,Soil_Type31,0.0,6583.90673828125
+Covertype,classification,0.5,Soil_Type32,0.0,49743.80859375
+Covertype,classification,0.5,Soil_Type33,0.0,19744.626953125
+Covertype,classification,0.5,Soil_Type34,0.0,2758.515625
+Covertype,classification,0.5,Soil_Type35,0.0,809.239013671875
+Covertype,classification,0.5,Soil_Type37,0.0,2497.453125
+Covertype,classification,0.5,Soil_Type38,0.0,27344.318359375
+Covertype,classification,0.5,Soil_Type39,0.0,72211.03125
+Covertype,classification,0.5,Soil_Type40,0.0,3277.028076171875
+Covertype,classification,0.25,Elevation,0.0,5137894.5
+Covertype,classification,0.25,Aspect,0.0,38028.6796875
+Covertype,classification,0.25,Slope,0.0,6974.44384765625
+Covertype,classification,0.25,Horizontal_Distance_To_Hydrology,0.0,227413.828125
+Covertype,classification,0.25,Vertical_Distance_To_Hydrology,0.0,48227.3671875
+Covertype,classification,0.25,Horizontal_Distance_To_Roadways,0.0,198485.046875
+Covertype,classification,0.25,Hillshade_9am,0.0,50772.4296875
+Covertype,classification,0.25,Hillshade_Noon,0.0,103968.3515625
+Covertype,classification,0.25,Hillshade_3pm,0.0,27414.0
+Covertype,classification,0.25,Horizontal_Distance_To_Fire_Points,0.0,81497.234375
+Covertype,classification,0.25,Wilderness_Area1,0.0,281214.53125
+Covertype,classification,0.25,Wilderness_Area2,0.0,11472.98828125
+Covertype,classification,0.25,Wilderness_Area3,0.0,61403.48828125
+Covertype,classification,0.25,Wilderness_Area4,0.0,78970.125
+Covertype,classification,0.25,Soil_Type2,0.0,61369.7578125
+Covertype,classification,0.25,Soil_Type3,0.0,21898.369140625
+Covertype,classification,0.25,Soil_Type4,0.0,96316.515625
+Covertype,classification,0.25,Soil_Type5,0.0,1251.6986083984375
+Covertype,classification,0.25,Soil_Type6,0.0,947.2596435546876
+Covertype,classification,0.25,Soil_Type9,0.0,896.54248046875
+Covertype,classification,0.25,Soil_Type10,0.0,21118.341796875
+Covertype,classification,0.25,Soil_Type11,0.0,4522.82568359375
+Covertype,classification,0.25,Soil_Type12,0.0,48528.1015625
+Covertype,classification,0.25,Soil_Type13,0.0,10782.9033203125
+Covertype,classification,0.25,Soil_Type14,0.0,561.92919921875
+Covertype,classification,0.25,Soil_Type15,0.0,0.0
+Covertype,classification,0.25,Soil_Type17,0.0,13454.4228515625
+Covertype,classification,0.25,Soil_Type18,0.14,103.2440185546875
+Covertype,classification,0.25,Soil_Type20,0.0,5750.5712890625
+Covertype,classification,0.25,Soil_Type21,0.0,3067.07080078125
+Covertype,classification,0.25,Soil_Type22,0.0,71553.5078125
+Covertype,classification,0.25,Soil_Type23,0.0,48257.64453125
+Covertype,classification,0.25,Soil_Type24,0.0,2958.382080078125
+Covertype,classification,0.25,Soil_Type26,0.01,186.40982055664065
+Covertype,classification,0.25,Soil_Type27,0.0,2997.2783203125
+Covertype,classification,0.25,Soil_Type29,0.0,2148.65185546875
+Covertype,classification,0.25,Soil_Type30,0.0,20799.234375
+Covertype,classification,0.25,Soil_Type31,0.0,6583.90673828125
+Covertype,classification,0.25,Soil_Type32,0.0,49743.80859375
+Covertype,classification,0.25,Soil_Type33,0.0,19744.626953125
+Covertype,classification,0.25,Soil_Type34,0.0,2758.515625
+Covertype,classification,0.25,Soil_Type35,0.0,809.239013671875
+Covertype,classification,0.25,Soil_Type37,0.0,2497.453125
+Covertype,classification,0.25,Soil_Type38,0.0,27344.318359375
+Covertype,classification,0.25,Soil_Type39,0.0,72211.03125
+Covertype,classification,0.25,Soil_Type40,0.0,3277.028076171875
+Covertype,classification,0.1,Elevation,0.0,5137894.5
+Covertype,classification,0.1,Aspect,0.0,38028.6796875
+Covertype,classification,0.1,Slope,0.0,6974.44384765625
+Covertype,classification,0.1,Horizontal_Distance_To_Hydrology,0.0,227413.828125
+Covertype,classification,0.1,Vertical_Distance_To_Hydrology,0.0,48227.3671875
+Covertype,classification,0.1,Horizontal_Distance_To_Roadways,0.0,198485.046875
+Covertype,classification,0.1,Hillshade_9am,0.0,50772.4296875
+Covertype,classification,0.1,Hillshade_Noon,0.0,103968.3515625
+Covertype,classification,0.1,Hillshade_3pm,0.0,27414.0
+Covertype,classification,0.1,Horizontal_Distance_To_Fire_Points,0.0,81497.234375
+Covertype,classification,0.1,Wilderness_Area1,0.0,281214.53125
+Covertype,classification,0.1,Wilderness_Area2,0.0,11472.98828125
+Covertype,classification,0.1,Wilderness_Area3,0.0,61403.48828125
+Covertype,classification,0.1,Wilderness_Area4,0.0,78970.125
+Covertype,classification,0.1,Soil_Type2,0.0,61369.7578125
+Covertype,classification,0.1,Soil_Type3,0.0,21898.369140625
+Covertype,classification,0.1,Soil_Type4,0.0,96316.515625
+Covertype,classification,0.1,Soil_Type5,0.0,1251.6986083984375
+Covertype,classification,0.1,Soil_Type6,0.0,947.2596435546876
+Covertype,classification,0.1,Soil_Type9,0.0,896.54248046875
+Covertype,classification,0.1,Soil_Type10,0.0,21118.341796875
+Covertype,classification,0.1,Soil_Type11,0.0,4522.82568359375
+Covertype,classification,0.1,Soil_Type12,0.0,48528.1015625
+Covertype,classification,0.1,Soil_Type13,0.0,10782.9033203125
+Covertype,classification,0.1,Soil_Type14,0.0,561.92919921875
+Covertype,classification,0.1,Soil_Type15,0.0,0.0
+Covertype,classification,0.1,Soil_Type17,0.0,13454.4228515625
+Covertype,classification,0.1,Soil_Type20,0.0,5750.5712890625
+Covertype,classification,0.1,Soil_Type21,0.0,3067.07080078125
+Covertype,classification,0.1,Soil_Type22,0.0,71553.5078125
+Covertype,classification,0.1,Soil_Type23,0.0,48257.64453125
+Covertype,classification,0.1,Soil_Type24,0.0,2958.382080078125
+Covertype,classification,0.1,Soil_Type26,0.01,186.40982055664065
+Covertype,classification,0.1,Soil_Type27,0.0,2997.2783203125
+Covertype,classification,0.1,Soil_Type29,0.0,2148.65185546875
+Covertype,classification,0.1,Soil_Type30,0.0,20799.234375
+Covertype,classification,0.1,Soil_Type31,0.0,6583.90673828125
+Covertype,classification,0.1,Soil_Type32,0.0,49743.80859375
+Covertype,classification,0.1,Soil_Type33,0.0,19744.626953125
+Covertype,classification,0.1,Soil_Type34,0.0,2758.515625
+Covertype,classification,0.1,Soil_Type35,0.0,809.239013671875
+Covertype,classification,0.1,Soil_Type37,0.0,2497.453125
+Covertype,classification,0.1,Soil_Type38,0.0,27344.318359375
+Covertype,classification,0.1,Soil_Type39,0.0,72211.03125
+Covertype,classification,0.1,Soil_Type40,0.0,3277.028076171875
+CPU ACT,regression,1.0,lread,0.94,34915.22265625
+CPU ACT,regression,1.0,lwrite,1.0,2406.98876953125
+CPU ACT,regression,1.0,scall,0.0,989355.625
+CPU ACT,regression,1.0,sread,0.47,150464.96875
+CPU ACT,regression,1.0,swrite,0.68,118809.21875
+CPU ACT,regression,1.0,fork,0.69,47574.04296875
+CPU ACT,regression,1.0,exec,0.05,179872.125
+CPU ACT,regression,1.0,rchar,0.975,57230.6953125
+CPU ACT,regression,1.0,wchar,0.91,83171.0703125
+CPU ACT,regression,1.0,pgout,0.83,24718.962890625
+CPU ACT,regression,1.0,ppgout,0.685,22820.291015625
+CPU ACT,regression,1.0,pgfree,0.96,2210.809326171875
+CPU ACT,regression,1.0,pgscan,0.99,196.10833740234372
+CPU ACT,regression,1.0,atch,1.0,565.2153930664062
+CPU ACT,regression,1.0,pgin,0.205,123491.1328125
+CPU ACT,regression,1.0,ppgin,0.01,185234.109375
+CPU ACT,regression,1.0,pflt,0.415,129030.3984375
+CPU ACT,regression,1.0,vflt,0.0,3669668.75
+CPU ACT,regression,1.0,runqsz,0.0,24193834.0
+CPU ACT,regression,1.0,freemem,0.045,242120.859375
+CPU ACT,regression,1.0,freeswap,0.9,78112.4296875
+CPU ACT,regression,0.75,scall,0.0,989355.625
+CPU ACT,regression,0.75,sread,0.47,150464.96875
+CPU ACT,regression,0.75,swrite,0.68,118809.21875
+CPU ACT,regression,0.75,fork,0.69,47574.04296875
+CPU ACT,regression,0.75,exec,0.05,179872.125
+CPU ACT,regression,0.75,ppgout,0.685,22820.291015625
+CPU ACT,regression,0.75,pgin,0.205,123491.1328125
+CPU ACT,regression,0.75,ppgin,0.01,185234.109375
+CPU ACT,regression,0.75,pflt,0.415,129030.3984375
+CPU ACT,regression,0.75,vflt,0.0,3669668.75
+CPU ACT,regression,0.75,runqsz,0.0,24193834.0
+CPU ACT,regression,0.75,freemem,0.045,242120.859375
+CPU ACT,regression,0.5,scall,0.0,989355.625
+CPU ACT,regression,0.5,sread,0.47,150464.96875
+CPU ACT,regression,0.5,exec,0.05,179872.125
+CPU ACT,regression,0.5,pgin,0.205,123491.1328125
+CPU ACT,regression,0.5,ppgin,0.01,185234.109375
+CPU ACT,regression,0.5,pflt,0.415,129030.3984375
+CPU ACT,regression,0.5,vflt,0.0,3669668.75
+CPU ACT,regression,0.5,runqsz,0.0,24193834.0
+CPU ACT,regression,0.5,freemem,0.045,242120.859375
+CPU ACT,regression,0.25,scall,0.0,989355.625
+CPU ACT,regression,0.25,exec,0.05,179872.125
+CPU ACT,regression,0.25,pgin,0.205,123491.1328125
+CPU ACT,regression,0.25,ppgin,0.01,185234.109375
+CPU ACT,regression,0.25,vflt,0.0,3669668.75
+CPU ACT,regression,0.25,runqsz,0.0,24193834.0
+CPU ACT,regression,0.25,freemem,0.045,242120.859375
+CPU ACT,regression,0.1,scall,0.0,989355.625
+CPU ACT,regression,0.1,exec,0.05,179872.125
+CPU ACT,regression,0.1,ppgin,0.01,185234.109375
+CPU ACT,regression,0.1,vflt,0.0,3669668.75
+CPU ACT,regression,0.1,runqsz,0.0,24193834.0
+CPU ACT,regression,0.1,freemem,0.045,242120.859375
+Credit Default,classification,1.0,x1,0.0,1765.39453125
+Credit Default,classification,1.0,x5,0.21,473.4535827636719
+Credit Default,classification,1.0,x6,0.0,24345.21484375
+Credit Default,classification,1.0,x7,0.0,2333.562744140625
+Credit Default,classification,1.0,x8,0.0,2014.9166259765625
+Credit Default,classification,1.0,x9,0.0,1409.8927001953125
+Credit Default,classification,1.0,x10,0.875,4.422150611877441
+Credit Default,classification,1.0,x11,0.0,1060.439453125
+Credit Default,classification,1.0,x12,0.0,903.9646606445312
+Credit Default,classification,1.0,x13,0.0,768.2600708007812
+Credit Default,classification,1.0,x14,0.195,388.5750732421875
+Credit Default,classification,1.0,x15,0.985,110.31723022460938
+Credit Default,classification,1.0,x16,0.51,291.4378356933594
+Credit Default,classification,1.0,x17,0.735,255.8456268310547
+Credit Default,classification,1.0,x18,0.0,1396.0308837890625
+Credit Default,classification,1.0,x19,0.0,2187.882080078125
+Credit Default,classification,1.0,x20,0.0,1036.9405517578125
+Credit Default,classification,1.0,x21,0.0,1106.7667236328125
+Credit Default,classification,1.0,x22,0.745,218.3914794921875
+Credit Default,classification,1.0,x23,0.2,406.8489074707031
+Credit Default,classification,1.0,x2,0.0,357.3011169433594
+Credit Default,classification,0.75,x1,0.0,1765.39453125
+Credit Default,classification,0.75,x5,0.21,473.4535827636719
+Credit Default,classification,0.75,x6,0.0,24345.21484375
+Credit Default,classification,0.75,x7,0.0,2333.562744140625
+Credit Default,classification,0.75,x8,0.0,2014.9166259765625
+Credit Default,classification,0.75,x9,0.0,1409.8927001953125
+Credit Default,classification,0.75,x11,0.0,1060.439453125
+Credit Default,classification,0.75,x12,0.0,903.9646606445312
+Credit Default,classification,0.75,x13,0.0,768.2600708007812
+Credit Default,classification,0.75,x14,0.195,388.5750732421875
+Credit Default,classification,0.75,x16,0.51,291.4378356933594
+Credit Default,classification,0.75,x17,0.735,255.8456268310547
+Credit Default,classification,0.75,x18,0.0,1396.0308837890625
+Credit Default,classification,0.75,x19,0.0,2187.882080078125
+Credit Default,classification,0.75,x20,0.0,1036.9405517578125
+Credit Default,classification,0.75,x21,0.0,1106.7667236328125
+Credit Default,classification,0.75,x22,0.745,218.3914794921875
+Credit Default,classification,0.75,x23,0.2,406.8489074707031
+Credit Default,classification,0.75,x2,0.0,357.3011169433594
+Credit Default,classification,0.5,x1,0.0,1765.39453125
+Credit Default,classification,0.5,x5,0.21,473.4535827636719
+Credit Default,classification,0.5,x6,0.0,24345.21484375
+Credit Default,classification,0.5,x7,0.0,2333.562744140625
+Credit Default,classification,0.5,x8,0.0,2014.9166259765625
+Credit Default,classification,0.5,x9,0.0,1409.8927001953125
+Credit Default,classification,0.5,x11,0.0,1060.439453125
+Credit Default,classification,0.5,x12,0.0,903.9646606445312
+Credit Default,classification,0.5,x13,0.0,768.2600708007812
+Credit Default,classification,0.5,x14,0.195,388.5750732421875
+Credit Default,classification,0.5,x18,0.0,1396.0308837890625
+Credit Default,classification,0.5,x19,0.0,2187.882080078125
+Credit Default,classification,0.5,x20,0.0,1036.9405517578125
+Credit Default,classification,0.5,x21,0.0,1106.7667236328125
+Credit Default,classification,0.5,x23,0.2,406.8489074707031
+Credit Default,classification,0.5,x2,0.0,357.3011169433594
+Credit Default,classification,0.25,x1,0.0,1765.39453125
+Credit Default,classification,0.25,x5,0.21,473.4535827636719
+Credit Default,classification,0.25,x6,0.0,24345.21484375
+Credit Default,classification,0.25,x7,0.0,2333.562744140625
+Credit Default,classification,0.25,x8,0.0,2014.9166259765625
+Credit Default,classification,0.25,x9,0.0,1409.8927001953125
+Credit Default,classification,0.25,x11,0.0,1060.439453125
+Credit Default,classification,0.25,x12,0.0,903.9646606445312
+Credit Default,classification,0.25,x13,0.0,768.2600708007812
+Credit Default,classification,0.25,x14,0.195,388.5750732421875
+Credit Default,classification,0.25,x18,0.0,1396.0308837890625
+Credit Default,classification,0.25,x19,0.0,2187.882080078125
+Credit Default,classification,0.25,x20,0.0,1036.9405517578125
+Credit Default,classification,0.25,x21,0.0,1106.7667236328125
+Credit Default,classification,0.25,x23,0.2,406.8489074707031
+Credit Default,classification,0.25,x2,0.0,357.3011169433594
+Credit Default,classification,0.1,x1,0.0,1765.39453125
+Credit Default,classification,0.1,x6,0.0,24345.21484375
+Credit Default,classification,0.1,x7,0.0,2333.562744140625
+Credit Default,classification,0.1,x8,0.0,2014.9166259765625
+Credit Default,classification,0.1,x9,0.0,1409.8927001953125
+Credit Default,classification,0.1,x11,0.0,1060.439453125
+Credit Default,classification,0.1,x12,0.0,903.9646606445312
+Credit Default,classification,0.1,x13,0.0,768.2600708007812
+Credit Default,classification,0.1,x18,0.0,1396.0308837890625
+Credit Default,classification,0.1,x19,0.0,2187.882080078125
+Credit Default,classification,0.1,x20,0.0,1036.9405517578125
+Credit Default,classification,0.1,x21,0.0,1106.7667236328125
+Credit Default,classification,0.1,x2,0.0,357.3011169433594
+HELOC,classification,1.0,ExternalRiskEstimate,0.0,18450.453125
+HELOC,classification,1.0,MSinceOldestTradeOpen,0.48,431.23284912109375
+HELOC,classification,1.0,MSinceMostRecentTradeOpen,0.985,91.4286880493164
+HELOC,classification,1.0,AverageMInFile,0.0,2389.52294921875
+HELOC,classification,1.0,NumSatisfactoryTrades,0.0,1456.6641845703125
+HELOC,classification,1.0,NumTrades60Ever2DerogPubRec,0.975,0.0
+HELOC,classification,1.0,NumTrades90Ever2DerogPubRec,0.965,0.0
+HELOC,classification,1.0,PercentTradesNeverDelq,0.0,1602.03076171875
+HELOC,classification,1.0,MSinceMostRecentDelq,0.485,264.8044128417969
+HELOC,classification,1.0,MaxDelq2PublicRecLast12M,0.0,264.6875305175781
+HELOC,classification,1.0,NumTotalTrades,0.915,151.8277130126953
+HELOC,classification,1.0,NumTradesOpeninLast12M,0.21,153.30918884277344
+HELOC,classification,1.0,PercentInstallTrades,0.0,986.9783935546876
+HELOC,classification,1.0,MSinceMostRecentInqexcl7days,0.0,4317.84521484375
+HELOC,classification,1.0,NumInqLast6M,0.31,115.89706420898438
+HELOC,classification,1.0,NumInqLast6Mexcl7days,0.025,215.49696350097656
+HELOC,classification,1.0,NetFractionRevolvingBurden,0.0,2425.477294921875
+HELOC,classification,1.0,NetFractionInstallBurden,0.835,153.88267517089844
+HELOC,classification,1.0,NumRevolvingTradesWBalance,0.585,139.66346740722656
+HELOC,classification,1.0,NumInstallTradesWBalance,0.2,186.84176635742188
+HELOC,classification,1.0,NumBank2NatlTradesWHighUtilization,0.075,204.7890167236328
+HELOC,classification,1.0,PercentTradesWBalance,0.05,416.5814208984375
+HELOC,classification,0.75,ExternalRiskEstimate,0.0,18450.453125
+HELOC,classification,0.75,MSinceOldestTradeOpen,0.48,431.23284912109375
+HELOC,classification,0.75,AverageMInFile,0.0,2389.52294921875
+HELOC,classification,0.75,NumSatisfactoryTrades,0.0,1456.6641845703125
+HELOC,classification,0.75,PercentTradesNeverDelq,0.0,1602.03076171875
+HELOC,classification,0.75,MSinceMostRecentDelq,0.485,264.8044128417969
+HELOC,classification,0.75,MaxDelq2PublicRecLast12M,0.0,264.6875305175781
+HELOC,classification,0.75,NumTradesOpeninLast12M,0.21,153.30918884277344
+HELOC,classification,0.75,PercentInstallTrades,0.0,986.9783935546876
+HELOC,classification,0.75,MSinceMostRecentInqexcl7days,0.0,4317.84521484375
+HELOC,classification,0.75,NumInqLast6M,0.31,115.89706420898438
+HELOC,classification,0.75,NumInqLast6Mexcl7days,0.025,215.49696350097656
+HELOC,classification,0.75,NetFractionRevolvingBurden,0.0,2425.477294921875
+HELOC,classification,0.75,NumRevolvingTradesWBalance,0.585,139.66346740722656
+HELOC,classification,0.75,NumInstallTradesWBalance,0.2,186.84176635742188
+HELOC,classification,0.75,NumBank2NatlTradesWHighUtilization,0.075,204.7890167236328
+HELOC,classification,0.75,PercentTradesWBalance,0.05,416.5814208984375
+HELOC,classification,0.5,ExternalRiskEstimate,0.0,18450.453125
+HELOC,classification,0.5,MSinceOldestTradeOpen,0.48,431.23284912109375
+HELOC,classification,0.5,AverageMInFile,0.0,2389.52294921875
+HELOC,classification,0.5,NumSatisfactoryTrades,0.0,1456.6641845703125
+HELOC,classification,0.5,PercentTradesNeverDelq,0.0,1602.03076171875
+HELOC,classification,0.5,MSinceMostRecentDelq,0.485,264.8044128417969
+HELOC,classification,0.5,MaxDelq2PublicRecLast12M,0.0,264.6875305175781
+HELOC,classification,0.5,NumTradesOpeninLast12M,0.21,153.30918884277344
+HELOC,classification,0.5,PercentInstallTrades,0.0,986.9783935546876
+HELOC,classification,0.5,MSinceMostRecentInqexcl7days,0.0,4317.84521484375
+HELOC,classification,0.5,NumInqLast6M,0.31,115.89706420898438
+HELOC,classification,0.5,NumInqLast6Mexcl7days,0.025,215.49696350097656
+HELOC,classification,0.5,NetFractionRevolvingBurden,0.0,2425.477294921875
+HELOC,classification,0.5,NumInstallTradesWBalance,0.2,186.84176635742188
+HELOC,classification,0.5,NumBank2NatlTradesWHighUtilization,0.075,204.7890167236328
+HELOC,classification,0.5,PercentTradesWBalance,0.05,416.5814208984375
+HELOC,classification,0.25,ExternalRiskEstimate,0.0,18450.453125
+HELOC,classification,0.25,AverageMInFile,0.0,2389.52294921875
+HELOC,classification,0.25,NumSatisfactoryTrades,0.0,1456.6641845703125
+HELOC,classification,0.25,PercentTradesNeverDelq,0.0,1602.03076171875
+HELOC,classification,0.25,MaxDelq2PublicRecLast12M,0.0,264.6875305175781
+HELOC,classification,0.25,NumTradesOpeninLast12M,0.21,153.30918884277344
+HELOC,classification,0.25,PercentInstallTrades,0.0,986.9783935546876
+HELOC,classification,0.25,MSinceMostRecentInqexcl7days,0.0,4317.84521484375
+HELOC,classification,0.25,NumInqLast6Mexcl7days,0.025,215.49696350097656
+HELOC,classification,0.25,NetFractionRevolvingBurden,0.0,2425.477294921875
+HELOC,classification,0.25,NumInstallTradesWBalance,0.2,186.84176635742188
+HELOC,classification,0.25,NumBank2NatlTradesWHighUtilization,0.075,204.7890167236328
+HELOC,classification,0.25,PercentTradesWBalance,0.05,416.5814208984375
+HELOC,classification,0.1,ExternalRiskEstimate,0.0,18450.453125
+HELOC,classification,0.1,AverageMInFile,0.0,2389.52294921875
+HELOC,classification,0.1,NumSatisfactoryTrades,0.0,1456.6641845703125
+HELOC,classification,0.1,PercentTradesNeverDelq,0.0,1602.03076171875
+HELOC,classification,0.1,MaxDelq2PublicRecLast12M,0.0,264.6875305175781
+HELOC,classification,0.1,PercentInstallTrades,0.0,986.9783935546876
+HELOC,classification,0.1,MSinceMostRecentInqexcl7days,0.0,4317.84521484375
+HELOC,classification,0.1,NumInqLast6Mexcl7days,0.025,215.49696350097656
+HELOC,classification,0.1,NetFractionRevolvingBurden,0.0,2425.477294921875
+HELOC,classification,0.1,NumBank2NatlTradesWHighUtilization,0.075,204.7890167236328
+HELOC,classification,0.1,PercentTradesWBalance,0.05,416.5814208984375
+Higgs,classification,1.0,lepton_pT,0.0,77221.484375
+Higgs,classification,1.0,lepton_eta,1.0,0.0
+Higgs,classification,1.0,lepton_phi,1.0,0.0
+Higgs,classification,1.0,missing_energy_magnitude,0.0,77633.359375
+Higgs,classification,1.0,missing_energy_phi,1.0,0.0
+Higgs,classification,1.0,jet_1_pt,0.0,243935.125
+Higgs,classification,1.0,jet_1_eta,0.525,325.0357666015625
+Higgs,classification,1.0,jet_1_phi,1.0,0.0
+Higgs,classification,1.0,jet_2_pt,0.0,33216.19921875
+Higgs,classification,1.0,jet_2_eta,1.0,0.0
+Higgs,classification,1.0,jet_2_phi,1.0,0.0
+Higgs,classification,1.0,jet_3_pt,0.0,11631.4013671875
+Higgs,classification,1.0,jet_3_eta,1.0,0.0
+Higgs,classification,1.0,jet_3_phi,1.0,0.0
+Higgs,classification,1.0,jet_4_pt,0.0,11743.302734375
+Higgs,classification,1.0,jet_4_eta,1.0,0.0
+Higgs,classification,1.0,jet_4_phi,1.0,0.0
+Higgs,classification,1.0,m_jj,0.0,17166.763671875
+Higgs,classification,1.0,m_jjj,0.0,266600.1875
+Higgs,classification,1.0,m_lv,0.0,13923.517578125
+Higgs,classification,1.0,m_jlv,0.0,212463.59375
+Higgs,classification,1.0,m_bb,0.0,840696.3125
+Higgs,classification,1.0,m_wbb,0.0,318839.375
+Higgs,classification,1.0,m_wwbb,0.0,274679.8125
+Higgs,classification,0.75,lepton_pT,0.0,77221.484375
+Higgs,classification,0.75,missing_energy_magnitude,0.0,77633.359375
+Higgs,classification,0.75,jet_1_pt,0.0,243935.125
+Higgs,classification,0.75,jet_1_eta,0.525,325.0357666015625
+Higgs,classification,0.75,jet_2_pt,0.0,33216.19921875
+Higgs,classification,0.75,jet_3_pt,0.0,11631.4013671875
+Higgs,classification,0.75,jet_4_pt,0.0,11743.302734375
+Higgs,classification,0.75,m_jj,0.0,17166.763671875
+Higgs,classification,0.75,m_jjj,0.0,266600.1875
+Higgs,classification,0.75,m_lv,0.0,13923.517578125
+Higgs,classification,0.75,m_jlv,0.0,212463.59375
+Higgs,classification,0.75,m_bb,0.0,840696.3125
+Higgs,classification,0.75,m_wbb,0.0,318839.375
+Higgs,classification,0.75,m_wwbb,0.0,274679.8125
+Higgs,classification,0.5,lepton_pT,0.0,77221.484375
+Higgs,classification,0.5,missing_energy_magnitude,0.0,77633.359375
+Higgs,classification,0.5,jet_1_pt,0.0,243935.125
+Higgs,classification,0.5,jet_2_pt,0.0,33216.19921875
+Higgs,classification,0.5,jet_3_pt,0.0,11631.4013671875
+Higgs,classification,0.5,jet_4_pt,0.0,11743.302734375
+Higgs,classification,0.5,m_jj,0.0,17166.763671875
+Higgs,classification,0.5,m_jjj,0.0,266600.1875
+Higgs,classification,0.5,m_lv,0.0,13923.517578125
+Higgs,classification,0.5,m_jlv,0.0,212463.59375
+Higgs,classification,0.5,m_bb,0.0,840696.3125
+Higgs,classification,0.5,m_wbb,0.0,318839.375
+Higgs,classification,0.5,m_wwbb,0.0,274679.8125
+Higgs,classification,0.25,lepton_pT,0.0,77221.484375
+Higgs,classification,0.25,missing_energy_magnitude,0.0,77633.359375
+Higgs,classification,0.25,jet_1_pt,0.0,243935.125
+Higgs,classification,0.25,jet_2_pt,0.0,33216.19921875
+Higgs,classification,0.25,jet_3_pt,0.0,11631.4013671875
+Higgs,classification,0.25,jet_4_pt,0.0,11743.302734375
+Higgs,classification,0.25,m_jj,0.0,17166.763671875
+Higgs,classification,0.25,m_jjj,0.0,266600.1875
+Higgs,classification,0.25,m_lv,0.0,13923.517578125
+Higgs,classification,0.25,m_jlv,0.0,212463.59375
+Higgs,classification,0.25,m_bb,0.0,840696.3125
+Higgs,classification,0.25,m_wbb,0.0,318839.375
+Higgs,classification,0.25,m_wwbb,0.0,274679.8125
+Higgs,classification,0.1,lepton_pT,0.0,77221.484375
+Higgs,classification,0.1,missing_energy_magnitude,0.0,77633.359375
+Higgs,classification,0.1,jet_1_pt,0.0,243935.125
+Higgs,classification,0.1,jet_2_pt,0.0,33216.19921875
+Higgs,classification,0.1,jet_3_pt,0.0,11631.4013671875
+Higgs,classification,0.1,jet_4_pt,0.0,11743.302734375
+Higgs,classification,0.1,m_jj,0.0,17166.763671875
+Higgs,classification,0.1,m_jjj,0.0,266600.1875
+Higgs,classification,0.1,m_lv,0.0,13923.517578125
+Higgs,classification,0.1,m_jlv,0.0,212463.59375
+Higgs,classification,0.1,m_bb,0.0,840696.3125
+Higgs,classification,0.1,m_wbb,0.0,318839.375
+Higgs,classification,0.1,m_wwbb,0.0,274679.8125
+Jannis,classification,1.0,V1,0.91,39.36148071289063
+Jannis,classification,1.0,V2,0.0,53442.453125
+Jannis,classification,1.0,V3,0.03,314.2417907714844
+Jannis,classification,1.0,V4,0.0,1238.2720947265625
+Jannis,classification,1.0,V5,0.0,4116.21142578125
+Jannis,classification,1.0,V6,0.0,2170.321044921875
+Jannis,classification,1.0,V7,0.69,74.7900390625
+Jannis,classification,1.0,V8,0.0,988.03955078125
+Jannis,classification,1.0,V9,0.0,6457.88134765625
+Jannis,classification,1.0,V10,0.13,208.63717651367188
+Jannis,classification,1.0,V11,0.0,620.1875
+Jannis,classification,1.0,V12,0.0,8714.0654296875
+Jannis,classification,1.0,V13,0.005,499.7767639160156
+Jannis,classification,1.0,V14,0.0,964.18115234375
+Jannis,classification,1.0,V15,0.0,15007.3720703125
+Jannis,classification,1.0,V16,0.0,539.8483276367188
+Jannis,classification,1.0,V17,0.85,32.54194259643555
+Jannis,classification,1.0,V18,0.595,99.6904754638672
+Jannis,classification,1.0,V19,0.125,177.11265563964844
+Jannis,classification,1.0,V20,0.0,50166.4765625
+Jannis,classification,1.0,V21,0.0,32870.66015625
+Jannis,classification,1.0,V22,0.0,38791.45703125
+Jannis,classification,1.0,V23,0.0,11600.2001953125
+Jannis,classification,1.0,V24,0.0,2173.846435546875
+Jannis,classification,1.0,V25,0.015,333.267822265625
+Jannis,classification,1.0,V26,0.0,8863.203125
+Jannis,classification,1.0,V27,0.0,1512.480224609375
+Jannis,classification,1.0,V28,1.0,0.0
+Jannis,classification,1.0,V29,1.0,0.0
+Jannis,classification,1.0,V30,0.995,8.002747535705566
+Jannis,classification,1.0,V31,0.99,40.98067474365234
+Jannis,classification,1.0,V32,1.0,0.0
+Jannis,classification,1.0,V33,1.0,0.0
+Jannis,classification,1.0,V34,1.0,0.0
+Jannis,classification,1.0,V35,1.0,0.0
+Jannis,classification,1.0,V36,1.0,0.0
+Jannis,classification,1.0,V37,1.0,0.0
+Jannis,classification,1.0,V38,1.0,0.0
+Jannis,classification,1.0,V39,0.985,45.344017028808594
+Jannis,classification,1.0,V40,1.0,0.0
+Jannis,classification,1.0,V41,1.0,0.0
+Jannis,classification,1.0,V42,0.985,44.53325653076172
+Jannis,classification,1.0,V43,1.0,0.0
+Jannis,classification,1.0,V44,0.995,0.0
+Jannis,classification,1.0,V45,1.0,18.536487579345703
+Jannis,classification,1.0,V46,1.0,0.0
+Jannis,classification,1.0,V47,0.995,0.0
+Jannis,classification,1.0,V48,1.0,0.0
+Jannis,classification,1.0,V49,1.0,0.0
+Jannis,classification,1.0,V50,1.0,10.922042846679688
+Jannis,classification,1.0,V51,1.0,0.0
+Jannis,classification,1.0,V52,1.0,0.0
+Jannis,classification,1.0,V53,1.0,0.0
+Jannis,classification,1.0,V54,1.0,5.963496208190918
+Jannis,classification,0.75,V2,0.0,53442.453125
+Jannis,classification,0.75,V3,0.03,314.2417907714844
+Jannis,classification,0.75,V4,0.0,1238.2720947265625
+Jannis,classification,0.75,V5,0.0,4116.21142578125
+Jannis,classification,0.75,V6,0.0,2170.321044921875
+Jannis,classification,0.75,V7,0.69,74.7900390625
+Jannis,classification,0.75,V8,0.0,988.03955078125
+Jannis,classification,0.75,V9,0.0,6457.88134765625
+Jannis,classification,0.75,V10,0.13,208.63717651367188
+Jannis,classification,0.75,V11,0.0,620.1875
+Jannis,classification,0.75,V12,0.0,8714.0654296875
+Jannis,classification,0.75,V13,0.005,499.7767639160156
+Jannis,classification,0.75,V14,0.0,964.18115234375
+Jannis,classification,0.75,V15,0.0,15007.3720703125
+Jannis,classification,0.75,V16,0.0,539.8483276367188
+Jannis,classification,0.75,V18,0.595,99.6904754638672
+Jannis,classification,0.75,V19,0.125,177.11265563964844
+Jannis,classification,0.75,V20,0.0,50166.4765625
+Jannis,classification,0.75,V21,0.0,32870.66015625
+Jannis,classification,0.75,V22,0.0,38791.45703125
+Jannis,classification,0.75,V23,0.0,11600.2001953125
+Jannis,classification,0.75,V24,0.0,2173.846435546875
+Jannis,classification,0.75,V25,0.015,333.267822265625
+Jannis,classification,0.75,V26,0.0,8863.203125
+Jannis,classification,0.75,V27,0.0,1512.480224609375
+Jannis,classification,0.5,V2,0.0,53442.453125
+Jannis,classification,0.5,V3,0.03,314.2417907714844
+Jannis,classification,0.5,V4,0.0,1238.2720947265625
+Jannis,classification,0.5,V5,0.0,4116.21142578125
+Jannis,classification,0.5,V6,0.0,2170.321044921875
+Jannis,classification,0.5,V8,0.0,988.03955078125
+Jannis,classification,0.5,V9,0.0,6457.88134765625
+Jannis,classification,0.5,V10,0.13,208.63717651367188
+Jannis,classification,0.5,V11,0.0,620.1875
+Jannis,classification,0.5,V12,0.0,8714.0654296875
+Jannis,classification,0.5,V13,0.005,499.7767639160156
+Jannis,classification,0.5,V14,0.0,964.18115234375
+Jannis,classification,0.5,V15,0.0,15007.3720703125
+Jannis,classification,0.5,V16,0.0,539.8483276367188
+Jannis,classification,0.5,V19,0.125,177.11265563964844
+Jannis,classification,0.5,V20,0.0,50166.4765625
+Jannis,classification,0.5,V21,0.0,32870.66015625
+Jannis,classification,0.5,V22,0.0,38791.45703125
+Jannis,classification,0.5,V23,0.0,11600.2001953125
+Jannis,classification,0.5,V24,0.0,2173.846435546875
+Jannis,classification,0.5,V25,0.015,333.267822265625
+Jannis,classification,0.5,V26,0.0,8863.203125
+Jannis,classification,0.5,V27,0.0,1512.480224609375
+Jannis,classification,0.25,V2,0.0,53442.453125
+Jannis,classification,0.25,V3,0.03,314.2417907714844
+Jannis,classification,0.25,V4,0.0,1238.2720947265625
+Jannis,classification,0.25,V5,0.0,4116.21142578125
+Jannis,classification,0.25,V6,0.0,2170.321044921875
+Jannis,classification,0.25,V8,0.0,988.03955078125
+Jannis,classification,0.25,V9,0.0,6457.88134765625
+Jannis,classification,0.25,V10,0.13,208.63717651367188
+Jannis,classification,0.25,V11,0.0,620.1875
+Jannis,classification,0.25,V12,0.0,8714.0654296875
+Jannis,classification,0.25,V13,0.005,499.7767639160156
+Jannis,classification,0.25,V14,0.0,964.18115234375
+Jannis,classification,0.25,V15,0.0,15007.3720703125
+Jannis,classification,0.25,V16,0.0,539.8483276367188
+Jannis,classification,0.25,V19,0.125,177.11265563964844
+Jannis,classification,0.25,V20,0.0,50166.4765625
+Jannis,classification,0.25,V21,0.0,32870.66015625
+Jannis,classification,0.25,V22,0.0,38791.45703125
+Jannis,classification,0.25,V23,0.0,11600.2001953125
+Jannis,classification,0.25,V24,0.0,2173.846435546875
+Jannis,classification,0.25,V25,0.015,333.267822265625
+Jannis,classification,0.25,V26,0.0,8863.203125
+Jannis,classification,0.25,V27,0.0,1512.480224609375
+Jannis,classification,0.1,V2,0.0,53442.453125
+Jannis,classification,0.1,V3,0.03,314.2417907714844
+Jannis,classification,0.1,V4,0.0,1238.2720947265625
+Jannis,classification,0.1,V5,0.0,4116.21142578125
+Jannis,classification,0.1,V6,0.0,2170.321044921875
+Jannis,classification,0.1,V8,0.0,988.03955078125
+Jannis,classification,0.1,V9,0.0,6457.88134765625
+Jannis,classification,0.1,V11,0.0,620.1875
+Jannis,classification,0.1,V12,0.0,8714.0654296875
+Jannis,classification,0.1,V13,0.005,499.7767639160156
+Jannis,classification,0.1,V14,0.0,964.18115234375
+Jannis,classification,0.1,V15,0.0,15007.3720703125
+Jannis,classification,0.1,V16,0.0,539.8483276367188
+Jannis,classification,0.1,V20,0.0,50166.4765625
+Jannis,classification,0.1,V21,0.0,32870.66015625
+Jannis,classification,0.1,V22,0.0,38791.45703125
+Jannis,classification,0.1,V23,0.0,11600.2001953125
+Jannis,classification,0.1,V24,0.0,2173.846435546875
+Jannis,classification,0.1,V25,0.015,333.267822265625
+Jannis,classification,0.1,V26,0.0,8863.203125
+Jannis,classification,0.1,V27,0.0,1512.480224609375
+NASA PHM2008,regression,1.0,sensor_1,0.0,0.0
+NASA PHM2008,regression,1.0,sensor_2,0.0,43095048.0
+NASA PHM2008,regression,1.0,sensor_3,0.0,43023780.0
+NASA PHM2008,regression,1.0,sensor_4,0.0,236982032.0
+NASA PHM2008,regression,1.0,sensor_5,0.0,0.0
+NASA PHM2008,regression,1.0,sensor_6,0.0,2571347.5
+NASA PHM2008,regression,1.0,sensor_7,0.0,7424349.5
+NASA PHM2008,regression,1.0,sensor_8,0.995,593021.3125
+NASA PHM2008,regression,1.0,sensor_9,0.0,104037792.0
+NASA PHM2008,regression,1.0,sensor_10,0.075,251416.4375
+NASA PHM2008,regression,1.0,sensor_11,0.0,671728448.0
+NASA PHM2008,regression,1.0,sensor_12,0.0,10856796.0
+NASA PHM2008,regression,1.0,sensor_13,0.41,1846067.375
+NASA PHM2008,regression,1.0,sensor_14,0.0,54829264.0
+NASA PHM2008,regression,1.0,sensor_15,0.0,153556896.0
+NASA PHM2008,regression,1.0,sensor_16,0.2,131185.953125
+NASA PHM2008,regression,1.0,sensor_17,0.0,47192836.0
+NASA PHM2008,regression,1.0,sensor_18,0.0,0.0
+NASA PHM2008,regression,1.0,sensor_19,0.0,0.0
+NASA PHM2008,regression,1.0,sensor_20,0.0,7159466.5
+NASA PHM2008,regression,1.0,sensor_21,0.01,4487368.5
+NASA PHM2008,regression,0.75,sensor_1,0.0,0.0
+NASA PHM2008,regression,0.75,sensor_2,0.0,43095048.0
+NASA PHM2008,regression,0.75,sensor_3,0.0,43023780.0
+NASA PHM2008,regression,0.75,sensor_4,0.0,236982032.0
+NASA PHM2008,regression,0.75,sensor_5,0.0,0.0
+NASA PHM2008,regression,0.75,sensor_6,0.0,2571347.5
+NASA PHM2008,regression,0.75,sensor_7,0.0,7424349.5
+NASA PHM2008,regression,0.75,sensor_9,0.0,104037792.0
+NASA PHM2008,regression,0.75,sensor_10,0.075,251416.4375
+NASA PHM2008,regression,0.75,sensor_11,0.0,671728448.0
+NASA PHM2008,regression,0.75,sensor_12,0.0,10856796.0
+NASA PHM2008,regression,0.75,sensor_13,0.41,1846067.375
+NASA PHM2008,regression,0.75,sensor_14,0.0,54829264.0
+NASA PHM2008,regression,0.75,sensor_15,0.0,153556896.0
+NASA PHM2008,regression,0.75,sensor_16,0.2,131185.953125
+NASA PHM2008,regression,0.75,sensor_17,0.0,47192836.0
+NASA PHM2008,regression,0.75,sensor_18,0.0,0.0
+NASA PHM2008,regression,0.75,sensor_19,0.0,0.0
+NASA PHM2008,regression,0.75,sensor_20,0.0,7159466.5
+NASA PHM2008,regression,0.75,sensor_21,0.01,4487368.5
+NASA PHM2008,regression,0.5,sensor_1,0.0,0.0
+NASA PHM2008,regression,0.5,sensor_2,0.0,43095048.0
+NASA PHM2008,regression,0.5,sensor_3,0.0,43023780.0
+NASA PHM2008,regression,0.5,sensor_4,0.0,236982032.0
+NASA PHM2008,regression,0.5,sensor_5,0.0,0.0
+NASA PHM2008,regression,0.5,sensor_6,0.0,2571347.5
+NASA PHM2008,regression,0.5,sensor_7,0.0,7424349.5
+NASA PHM2008,regression,0.5,sensor_9,0.0,104037792.0
+NASA PHM2008,regression,0.5,sensor_10,0.075,251416.4375
+NASA PHM2008,regression,0.5,sensor_11,0.0,671728448.0
+NASA PHM2008,regression,0.5,sensor_12,0.0,10856796.0
+NASA PHM2008,regression,0.5,sensor_13,0.41,1846067.375
+NASA PHM2008,regression,0.5,sensor_14,0.0,54829264.0
+NASA PHM2008,regression,0.5,sensor_15,0.0,153556896.0
+NASA PHM2008,regression,0.5,sensor_16,0.2,131185.953125
+NASA PHM2008,regression,0.5,sensor_17,0.0,47192836.0
+NASA PHM2008,regression,0.5,sensor_18,0.0,0.0
+NASA PHM2008,regression,0.5,sensor_19,0.0,0.0
+NASA PHM2008,regression,0.5,sensor_20,0.0,7159466.5
+NASA PHM2008,regression,0.5,sensor_21,0.01,4487368.5
+NASA PHM2008,regression,0.25,sensor_1,0.0,0.0
+NASA PHM2008,regression,0.25,sensor_2,0.0,43095048.0
+NASA PHM2008,regression,0.25,sensor_3,0.0,43023780.0
+NASA PHM2008,regression,0.25,sensor_4,0.0,236982032.0
+NASA PHM2008,regression,0.25,sensor_5,0.0,0.0
+NASA PHM2008,regression,0.25,sensor_6,0.0,2571347.5
+NASA PHM2008,regression,0.25,sensor_7,0.0,7424349.5
+NASA PHM2008,regression,0.25,sensor_9,0.0,104037792.0
+NASA PHM2008,regression,0.25,sensor_10,0.075,251416.4375
+NASA PHM2008,regression,0.25,sensor_11,0.0,671728448.0
+NASA PHM2008,regression,0.25,sensor_12,0.0,10856796.0
+NASA PHM2008,regression,0.25,sensor_14,0.0,54829264.0
+NASA PHM2008,regression,0.25,sensor_15,0.0,153556896.0
+NASA PHM2008,regression,0.25,sensor_16,0.2,131185.953125
+NASA PHM2008,regression,0.25,sensor_17,0.0,47192836.0
+NASA PHM2008,regression,0.25,sensor_18,0.0,0.0
+NASA PHM2008,regression,0.25,sensor_19,0.0,0.0
+NASA PHM2008,regression,0.25,sensor_20,0.0,7159466.5
+NASA PHM2008,regression,0.25,sensor_21,0.01,4487368.5
+NASA PHM2008,regression,0.1,sensor_1,0.0,0.0
+NASA PHM2008,regression,0.1,sensor_2,0.0,43095048.0
+NASA PHM2008,regression,0.1,sensor_3,0.0,43023780.0
+NASA PHM2008,regression,0.1,sensor_4,0.0,236982032.0
+NASA PHM2008,regression,0.1,sensor_5,0.0,0.0
+NASA PHM2008,regression,0.1,sensor_6,0.0,2571347.5
+NASA PHM2008,regression,0.1,sensor_7,0.0,7424349.5
+NASA PHM2008,regression,0.1,sensor_9,0.0,104037792.0
+NASA PHM2008,regression,0.1,sensor_10,0.075,251416.4375
+NASA PHM2008,regression,0.1,sensor_11,0.0,671728448.0
+NASA PHM2008,regression,0.1,sensor_12,0.0,10856796.0
+NASA PHM2008,regression,0.1,sensor_14,0.0,54829264.0
+NASA PHM2008,regression,0.1,sensor_15,0.0,153556896.0
+NASA PHM2008,regression,0.1,sensor_17,0.0,47192836.0
+NASA PHM2008,regression,0.1,sensor_18,0.0,0.0
+NASA PHM2008,regression,0.1,sensor_19,0.0,0.0
+NASA PHM2008,regression,0.1,sensor_20,0.0,7159466.5
+NASA PHM2008,regression,0.1,sensor_21,0.01,4487368.5
+POL,regression,1.0,f5,0.0,103922408.0
+POL,regression,1.0,f6,0.0,83502704.0
+POL,regression,1.0,f7,0.0,17943972.0
+POL,regression,1.0,f8,0.0,13174912.0
+POL,regression,1.0,f9,0.0,8276016.0
+POL,regression,1.0,f13,0.96,102142.3984375
+POL,regression,1.0,f14,0.275,552811.8125
+POL,regression,1.0,f15,1.0,113639.5
+POL,regression,1.0,f16,0.945,202054.765625
+POL,regression,1.0,f17,0.74,369432.0625
+POL,regression,1.0,f18,0.925,257869.8125
+POL,regression,1.0,f19,0.1,628014.4375
+POL,regression,1.0,f20,0.945,106075.515625
+POL,regression,1.0,f21,0.615,214684.765625
+POL,regression,1.0,f22,0.985,41006.7734375
+POL,regression,1.0,f23,0.995,33668.5390625
+POL,regression,1.0,f24,0.075,435751.6875
+POL,regression,1.0,f25,0.0,753606.875
+POL,regression,1.0,f26,0.995,0.0
+POL,regression,1.0,f27,0.97,31937.4296875
+POL,regression,1.0,f28,0.275,257632.40625
+POL,regression,1.0,f29,0.01,630804.0625
+POL,regression,1.0,f30,0.985,2449.6875
+POL,regression,1.0,f31,0.995,0.0
+POL,regression,1.0,f32,0.075,316440.5
+POL,regression,1.0,f33,0.05,270473.78125
+POL,regression,0.75,f5,0.0,103922408.0
+POL,regression,0.75,f6,0.0,83502704.0
+POL,regression,0.75,f7,0.0,17943972.0
+POL,regression,0.75,f8,0.0,13174912.0
+POL,regression,0.75,f9,0.0,8276016.0
+POL,regression,0.75,f14,0.275,552811.8125
+POL,regression,0.75,f17,0.74,369432.0625
+POL,regression,0.75,f19,0.1,628014.4375
+POL,regression,0.75,f21,0.615,214684.765625
+POL,regression,0.75,f24,0.075,435751.6875
+POL,regression,0.75,f25,0.0,753606.875
+POL,regression,0.75,f28,0.275,257632.40625
+POL,regression,0.75,f29,0.01,630804.0625
+POL,regression,0.75,f32,0.075,316440.5
+POL,regression,0.75,f33,0.05,270473.78125
+POL,regression,0.5,f5,0.0,103922408.0
+POL,regression,0.5,f6,0.0,83502704.0
+POL,regression,0.5,f7,0.0,17943972.0
+POL,regression,0.5,f8,0.0,13174912.0
+POL,regression,0.5,f9,0.0,8276016.0
+POL,regression,0.5,f14,0.275,552811.8125
+POL,regression,0.5,f19,0.1,628014.4375
+POL,regression,0.5,f24,0.075,435751.6875
+POL,regression,0.5,f25,0.0,753606.875
+POL,regression,0.5,f28,0.275,257632.40625
+POL,regression,0.5,f29,0.01,630804.0625
+POL,regression,0.5,f32,0.075,316440.5
+POL,regression,0.5,f33,0.05,270473.78125
+POL,regression,0.25,f5,0.0,103922408.0
+POL,regression,0.25,f6,0.0,83502704.0
+POL,regression,0.25,f7,0.0,17943972.0
+POL,regression,0.25,f8,0.0,13174912.0
+POL,regression,0.25,f9,0.0,8276016.0
+POL,regression,0.25,f19,0.1,628014.4375
+POL,regression,0.25,f24,0.075,435751.6875
+POL,regression,0.25,f25,0.0,753606.875
+POL,regression,0.25,f29,0.01,630804.0625
+POL,regression,0.25,f32,0.075,316440.5
+POL,regression,0.25,f33,0.05,270473.78125
+POL,regression,0.1,f5,0.0,103922408.0
+POL,regression,0.1,f6,0.0,83502704.0
+POL,regression,0.1,f7,0.0,17943972.0
+POL,regression,0.1,f8,0.0,13174912.0
+POL,regression,0.1,f9,0.0,8276016.0
+POL,regression,0.1,f19,0.1,628014.4375
+POL,regression,0.1,f24,0.075,435751.6875
+POL,regression,0.1,f25,0.0,753606.875
+POL,regression,0.1,f29,0.01,630804.0625
+POL,regression,0.1,f32,0.075,316440.5
+POL,regression,0.1,f33,0.05,270473.78125
+Road Safety,classification,1.0,Vehicle_Reference_df_res,0.0,3693.31689453125
+Road Safety,classification,1.0,Vehicle_Type,0.0,128843.0078125
+Road Safety,classification,1.0,Vehicle_Manoeuvre,0.0,2804.537353515625
+Road Safety,classification,1.0,Vehicle_Location-Restricted_Lane,0.94,0.0
+Road Safety,classification,1.0,Hit_Object_in_Carriageway,0.975,0.0
+Road Safety,classification,1.0,Hit_Object_off_Carriageway,0.0,346.14678955078125
+Road Safety,classification,1.0,Age_of_Driver,0.0,14993.39453125
+Road Safety,classification,1.0,Age_Band_of_Driver,0.0,0.0
+Road Safety,classification,1.0,Engine_Capacity_(CC),0.0,59844.1484375
+Road Safety,classification,1.0,Propulsion_Code,0.0,5190.70751953125
+Road Safety,classification,1.0,Age_of_Vehicle,0.0,6458.69189453125
+Road Safety,classification,1.0,Location_Easting_OSGR,1.0,36.78117370605469
+Road Safety,classification,1.0,Location_Northing_OSGR,1.0,0.0
+Road Safety,classification,1.0,Longitude,1.0,16.53148651123047
+Road Safety,classification,1.0,Latitude,0.605,179.1784210205078
+Road Safety,classification,1.0,Police_Force,0.0,2315.075439453125
+Road Safety,classification,1.0,Number_of_Vehicles,0.0,668.6209106445312
+Road Safety,classification,1.0,Number_of_Casualties,0.0,480.8882141113281
+Road Safety,classification,1.0,Local_Authority_(District),0.0,823.6454467773438
+Road Safety,classification,1.0,1st_Road_Number,1.0,50.83511734008789
+Road Safety,classification,1.0,2nd_Road_Number,1.0,0.0
+Road Safety,classification,1.0,Vehicle_Reference_df,0.46,112.6270523071289
+Road Safety,classification,1.0,Casualty_Reference,0.0,3824.3447265625
+Road Safety,classification,1.0,Age_of_Casualty,0.0,5668.65625
+Road Safety,classification,1.0,Age_Band_of_Casualty,0.0,0.0
+Road Safety,classification,1.0,Pedestrian_Location,0.0,216.50596618652344
+Road Safety,classification,1.0,Pedestrian_Movement,0.905,0.0
+Road Safety,classification,1.0,Casualty_Type,0.0,6750.93359375
+Road Safety,classification,1.0,Casualty_IMD_Decile,0.0,1316.48779296875
+Road Safety,classification,1.0,Was_Vehicle_Left_Hand_Drive?,0.43,0.0
+Road Safety,classification,1.0,Urban_or_Rural_Area,0.645,0.0
+Road Safety,classification,1.0,Sex_of_Casualty,0.0,168513.34375
+Road Safety,classification,0.75,Vehicle_Reference_df_res,0.0,3693.31689453125
+Road Safety,classification,0.75,Vehicle_Type,0.0,128843.0078125
+Road Safety,classification,0.75,Vehicle_Manoeuvre,0.0,2804.537353515625
+Road Safety,classification,0.75,Hit_Object_off_Carriageway,0.0,346.14678955078125
+Road Safety,classification,0.75,Age_of_Driver,0.0,14993.39453125
+Road Safety,classification,0.75,Age_Band_of_Driver,0.0,0.0
+Road Safety,classification,0.75,Engine_Capacity_(CC),0.0,59844.1484375
+Road Safety,classification,0.75,Propulsion_Code,0.0,5190.70751953125
+Road Safety,classification,0.75,Age_of_Vehicle,0.0,6458.69189453125
+Road Safety,classification,0.75,Latitude,0.605,179.1784210205078
+Road Safety,classification,0.75,Police_Force,0.0,2315.075439453125
+Road Safety,classification,0.75,Number_of_Vehicles,0.0,668.6209106445312
+Road Safety,classification,0.75,Number_of_Casualties,0.0,480.8882141113281
+Road Safety,classification,0.75,Local_Authority_(District),0.0,823.6454467773438
+Road Safety,classification,0.75,Vehicle_Reference_df,0.46,112.6270523071289
+Road Safety,classification,0.75,Casualty_Reference,0.0,3824.3447265625
+Road Safety,classification,0.75,Age_of_Casualty,0.0,5668.65625
+Road Safety,classification,0.75,Age_Band_of_Casualty,0.0,0.0
+Road Safety,classification,0.75,Pedestrian_Location,0.0,216.50596618652344
+Road Safety,classification,0.75,Casualty_Type,0.0,6750.93359375
+Road Safety,classification,0.75,Casualty_IMD_Decile,0.0,1316.48779296875
+Road Safety,classification,0.75,Was_Vehicle_Left_Hand_Drive?,0.43,0.0
+Road Safety,classification,0.75,Urban_or_Rural_Area,0.645,0.0
+Road Safety,classification,0.75,Sex_of_Casualty,0.0,168513.34375
+Road Safety,classification,0.5,Vehicle_Reference_df_res,0.0,3693.31689453125
+Road Safety,classification,0.5,Vehicle_Type,0.0,128843.0078125
+Road Safety,classification,0.5,Vehicle_Manoeuvre,0.0,2804.537353515625
+Road Safety,classification,0.5,Hit_Object_off_Carriageway,0.0,346.14678955078125
+Road Safety,classification,0.5,Age_of_Driver,0.0,14993.39453125
+Road Safety,classification,0.5,Age_Band_of_Driver,0.0,0.0
+Road Safety,classification,0.5,Engine_Capacity_(CC),0.0,59844.1484375
+Road Safety,classification,0.5,Propulsion_Code,0.0,5190.70751953125
+Road Safety,classification,0.5,Age_of_Vehicle,0.0,6458.69189453125
+Road Safety,classification,0.5,Police_Force,0.0,2315.075439453125
+Road Safety,classification,0.5,Number_of_Vehicles,0.0,668.6209106445312
+Road Safety,classification,0.5,Number_of_Casualties,0.0,480.8882141113281
+Road Safety,classification,0.5,Local_Authority_(District),0.0,823.6454467773438
+Road Safety,classification,0.5,Vehicle_Reference_df,0.46,112.6270523071289
+Road Safety,classification,0.5,Casualty_Reference,0.0,3824.3447265625
+Road Safety,classification,0.5,Age_of_Casualty,0.0,5668.65625
+Road Safety,classification,0.5,Age_Band_of_Casualty,0.0,0.0
+Road Safety,classification,0.5,Pedestrian_Location,0.0,216.50596618652344
+Road Safety,classification,0.5,Casualty_Type,0.0,6750.93359375
+Road Safety,classification,0.5,Casualty_IMD_Decile,0.0,1316.48779296875
+Road Safety,classification,0.5,Was_Vehicle_Left_Hand_Drive?,0.43,0.0
+Road Safety,classification,0.5,Sex_of_Casualty,0.0,168513.34375
+Road Safety,classification,0.25,Vehicle_Reference_df_res,0.0,3693.31689453125
+Road Safety,classification,0.25,Vehicle_Type,0.0,128843.0078125
+Road Safety,classification,0.25,Vehicle_Manoeuvre,0.0,2804.537353515625
+Road Safety,classification,0.25,Hit_Object_off_Carriageway,0.0,346.14678955078125
+Road Safety,classification,0.25,Age_of_Driver,0.0,14993.39453125
+Road Safety,classification,0.25,Age_Band_of_Driver,0.0,0.0
+Road Safety,classification,0.25,Engine_Capacity_(CC),0.0,59844.1484375
+Road Safety,classification,0.25,Propulsion_Code,0.0,5190.70751953125
+Road Safety,classification,0.25,Age_of_Vehicle,0.0,6458.69189453125
+Road Safety,classification,0.25,Police_Force,0.0,2315.075439453125
+Road Safety,classification,0.25,Number_of_Vehicles,0.0,668.6209106445312
+Road Safety,classification,0.25,Number_of_Casualties,0.0,480.8882141113281
+Road Safety,classification,0.25,Local_Authority_(District),0.0,823.6454467773438
+Road Safety,classification,0.25,Casualty_Reference,0.0,3824.3447265625
+Road Safety,classification,0.25,Age_of_Casualty,0.0,5668.65625
+Road Safety,classification,0.25,Age_Band_of_Casualty,0.0,0.0
+Road Safety,classification,0.25,Pedestrian_Location,0.0,216.50596618652344
+Road Safety,classification,0.25,Casualty_Type,0.0,6750.93359375
+Road Safety,classification,0.25,Casualty_IMD_Decile,0.0,1316.48779296875
+Road Safety,classification,0.25,Sex_of_Casualty,0.0,168513.34375
+Road Safety,classification,0.1,Vehicle_Reference_df_res,0.0,3693.31689453125
+Road Safety,classification,0.1,Vehicle_Type,0.0,128843.0078125
+Road Safety,classification,0.1,Vehicle_Manoeuvre,0.0,2804.537353515625
+Road Safety,classification,0.1,Hit_Object_off_Carriageway,0.0,346.14678955078125
+Road Safety,classification,0.1,Age_of_Driver,0.0,14993.39453125
+Road Safety,classification,0.1,Age_Band_of_Driver,0.0,0.0
+Road Safety,classification,0.1,Engine_Capacity_(CC),0.0,59844.1484375
+Road Safety,classification,0.1,Propulsion_Code,0.0,5190.70751953125
+Road Safety,classification,0.1,Age_of_Vehicle,0.0,6458.69189453125
+Road Safety,classification,0.1,Police_Force,0.0,2315.075439453125
+Road Safety,classification,0.1,Number_of_Vehicles,0.0,668.6209106445312
+Road Safety,classification,0.1,Number_of_Casualties,0.0,480.8882141113281
+Road Safety,classification,0.1,Local_Authority_(District),0.0,823.6454467773438
+Road Safety,classification,0.1,Casualty_Reference,0.0,3824.3447265625
+Road Safety,classification,0.1,Age_of_Casualty,0.0,5668.65625
+Road Safety,classification,0.1,Age_Band_of_Casualty,0.0,0.0
+Road Safety,classification,0.1,Pedestrian_Location,0.0,216.50596618652344
+Road Safety,classification,0.1,Casualty_Type,0.0,6750.93359375
+Road Safety,classification,0.1,Casualty_IMD_Decile,0.0,1316.48779296875
+Road Safety,classification,0.1,Sex_of_Casualty,0.0,168513.34375
+SAT11 HAND,regression,1.0,nvarsOrig,0.005,860761792.0
+SAT11 HAND,regression,1.0,nclausesOrig,0.025,961991552.0
+SAT11 HAND,regression,1.0,nvars,0.58,16948710.0
+SAT11 HAND,regression,1.0,nclauses,0.0,5528811520.0
+SAT11 HAND,regression,1.0,reducedVars,0.0,1125090304.0
+SAT11 HAND,regression,1.0,reducedClauses,0.0,3503687680.0
+SAT11 HAND,regression,1.0,vars_clauses_ratio,0.925,0.0
+SAT11 HAND,regression,1.0,POSNEG_RATIO_CLAUSE_mean,0.005,1126684416.0
+SAT11 HAND,regression,1.0,POSNEG_RATIO_CLAUSE_coeff_variation,0.0,3187654912.0
+SAT11 HAND,regression,1.0,POSNEG_RATIO_CLAUSE_min,0.25,10675579.0
+SAT11 HAND,regression,1.0,POSNEG_RATIO_CLAUSE_max,0.0,0.0
+SAT11 HAND,regression,1.0,POSNEG_RATIO_CLAUSE_entropy,0.23,215009280.0
+SAT11 HAND,regression,1.0,VCG_CLAUSE_mean,0.61,0.0
+SAT11 HAND,regression,1.0,VCG_CLAUSE_coeff_variation,0.65,22195836.0
+SAT11 HAND,regression,1.0,VCG_CLAUSE_min,0.475,0.0
+SAT11 HAND,regression,1.0,VCG_CLAUSE_max,0.0,3444354816.0
+SAT11 HAND,regression,1.0,VCG_CLAUSE_entropy,0.0,2229782272.0
+SAT11 HAND,regression,1.0,UNARY,0.0,0.0
+SAT11 HAND,regression,1.0,BINARYp,0.015,860785024.0
+SAT11 HAND,regression,1.0,TRINARYp,0.65,0.0
+SAT11 HAND,regression,1.0,VCG_VAR_mean,0.0,0.0
+SAT11 HAND,regression,1.0,VCG_VAR_coeff_variation,0.07,487166080.0
+SAT11 HAND,regression,1.0,VCG_VAR_min,0.11,173136064.0
+SAT11 HAND,regression,1.0,VCG_VAR_max,0.0,2303070976.0
+SAT11 HAND,regression,1.0,VCG_VAR_entropy,0.0,1248092928.0
+SAT11 HAND,regression,1.0,POSNEG_RATIO_VAR_mean,0.005,1296100096.0
+SAT11 HAND,regression,1.0,POSNEG_RATIO_VAR_stdev,0.005,1383295744.0
+SAT11 HAND,regression,1.0,POSNEG_RATIO_VAR_min,0.095,337230848.0
+SAT11 HAND,regression,1.0,POSNEG_RATIO_VAR_max,0.52,26030196.0
+SAT11 HAND,regression,1.0,POSNEG_RATIO_VAR_entropy,0.0,3875645184.0
+SAT11 HAND,regression,1.0,HORNY_VAR_mean,0.055,359613120.0
+SAT11 HAND,regression,1.0,HORNY_VAR_coeff_variation,0.4,133634784.0
+SAT11 HAND,regression,1.0,HORNY_VAR_min,0.06,384293760.0
+SAT11 HAND,regression,1.0,HORNY_VAR_max,0.0,11166468096.0
+SAT11 HAND,regression,1.0,HORNY_VAR_entropy,0.665,36108552.0
+SAT11 HAND,regression,1.0,horn_clauses_fraction,0.0,2719709184.0
+SAT11 HAND,regression,1.0,VG_mean,0.005,1077683584.0
+SAT11 HAND,regression,1.0,VG_coeff_variation,0.0,4322903040.0
+SAT11 HAND,regression,1.0,VG_min,0.035,404577472.0
+SAT11 HAND,regression,1.0,VG_max,0.0,7045397504.0
+SAT11 HAND,regression,1.0,CG_mean,0.365,106161248.0
+SAT11 HAND,regression,1.0,CG_coeff_variation,0.71,20378256.0
+SAT11 HAND,regression,1.0,CG_min,0.59,0.0
+SAT11 HAND,regression,1.0,CG_max,0.72,29166760.0
+SAT11 HAND,regression,1.0,CG_entropy,0.06,700195136.0
+SAT11 HAND,regression,1.0,cluster_coeff_mean,0.23,259614192.0
+SAT11 HAND,regression,1.0,cluster_coeff_coeff_variation,0.0,7306636288.0
+SAT11 HAND,regression,1.0,cluster_coeff_min,0.21,173270928.0
+SAT11 HAND,regression,1.0,cluster_coeff_max,0.275,176884416.0
+SAT11 HAND,regression,1.0,cluster_coeff_entropy,0.0,3108007936.0
+SAT11 HAND,regression,1.0,DIAMETER_mean,0.655,0.0
+SAT11 HAND,regression,1.0,DIAMETER_coeff_variation,0.94,0.0
+SAT11 HAND,regression,1.0,DIAMETER_min,0.03,0.0
+SAT11 HAND,regression,1.0,DIAMETER_max,0.055,0.0
+SAT11 HAND,regression,1.0,DIAMETER_entropy,0.785,0.0
+SAT11 HAND,regression,1.0,cl_num_mean,0.075,557283968.0
+SAT11 HAND,regression,1.0,cl_num_coeff_variation,0.61,226810976.0
+SAT11 HAND,regression,1.0,cl_num_min,0.6,60459256.0
+SAT11 HAND,regression,1.0,cl_num_max,0.0,2438770432.0
+SAT11 HAND,regression,1.0,cl_num_q90,0.0,1101664128.0
+SAT11 HAND,regression,1.0,cl_num_q10,0.07,233319328.0
+SAT11 HAND,regression,1.0,cl_num_q75,0.045,584584000.0
+SAT11 HAND,regression,1.0,cl_num_q25,0.125,277816096.0
+SAT11 HAND,regression,1.0,cl_num_q50,0.41,136576544.0
+SAT11 HAND,regression,1.0,cl_size_mean,0.0,994895808.0
+SAT11 HAND,regression,1.0,cl_size_coeff_variation,0.63,233276192.0
+SAT11 HAND,regression,1.0,cl_size_min,0.11,293482656.0
+SAT11 HAND,regression,1.0,cl_size_max,0.39,148796208.0
+SAT11 HAND,regression,1.0,cl_size_q90,0.03,531545312.0
+SAT11 HAND,regression,1.0,cl_size_q10,0.155,139337424.0
+SAT11 HAND,regression,1.0,cl_size_q75,0.76,0.0
+SAT11 HAND,regression,1.0,cl_size_q25,0.0,6182656000.0
+SAT11 HAND,regression,1.0,cl_size_q50,0.695,0.0
+SAT11 HAND,regression,1.0,SP_bias_mean,0.075,237937456.0
+SAT11 HAND,regression,1.0,SP_bias_coeff_variation,0.0,3984070144.0
+SAT11 HAND,regression,1.0,SP_bias_min,0.85,0.0
+SAT11 HAND,regression,1.0,SP_bias_max,0.47,60199592.0
+SAT11 HAND,regression,1.0,SP_bias_q90,0.05,409138368.0
+SAT11 HAND,regression,1.0,SP_bias_q10,0.16,202960992.0
+SAT11 HAND,regression,1.0,SP_bias_q75,0.21,145276896.0
+SAT11 HAND,regression,1.0,SP_bias_q25,0.0,2826167552.0
+SAT11 HAND,regression,1.0,SP_bias_q50,0.015,616898112.0
+SAT11 HAND,regression,1.0,SP_unconstraint_mean,0.12,157713376.0
+SAT11 HAND,regression,1.0,SP_unconstraint_coeff_variation,0.955,44997884.0
+SAT11 HAND,regression,1.0,SP_unconstraint_min,0.37,0.0
+SAT11 HAND,regression,1.0,SP_unconstraint_max,0.11,244667968.0
+SAT11 HAND,regression,1.0,SP_unconstraint_q90,0.48,0.0
+SAT11 HAND,regression,1.0,SP_unconstraint_q10,0.06,204768848.0
+SAT11 HAND,regression,1.0,SP_unconstraint_q75,0.19,0.0
+SAT11 HAND,regression,1.0,SP_unconstraint_q25,0.445,0.0
+SAT11 HAND,regression,1.0,SP_unconstraint_q50,0.07,136347040.0
+SAT11 HAND,regression,1.0,saps_BestSolution_Mean,0.0,32175734784.0
+SAT11 HAND,regression,1.0,saps_BestSolution_CoeffVariance,0.0,3520375808.0
+SAT11 HAND,regression,1.0,saps_FirstLocalMinStep_Mean,0.52,0.0
+SAT11 HAND,regression,1.0,saps_FirstLocalMinStep_CoeffVariance,0.745,94376448.0
+SAT11 HAND,regression,1.0,saps_FirstLocalMinStep_Median,0.295,0.0
+SAT11 HAND,regression,1.0,saps_FirstLocalMinStep_Q10,0.58,0.0
+SAT11 HAND,regression,1.0,saps_FirstLocalMinStep_Q90,0.215,0.0
+SAT11 HAND,regression,1.0,saps_BestAvgImprovement_Mean,0.055,395754272.0
+SAT11 HAND,regression,1.0,saps_BestAvgImprovement_CoeffVariance,0.95,0.0
+SAT11 HAND,regression,1.0,saps_FirstLocalMinRatio_Mean,0.01,976190784.0
+SAT11 HAND,regression,1.0,saps_FirstLocalMinRatio_CoeffVariance,0.98,0.0
+SAT11 HAND,regression,1.0,gsat_BestSolution_Mean,0.0,9339564032.0
+SAT11 HAND,regression,1.0,gsat_BestSolution_CoeffVariance,0.735,190721088.0
+SAT11 HAND,regression,1.0,gsat_FirstLocalMinStep_Mean,0.34,19783458.0
+SAT11 HAND,regression,1.0,gsat_FirstLocalMinStep_CoeffVariance,0.93,0.0
+SAT11 HAND,regression,1.0,gsat_FirstLocalMinStep_Median,0.14,15489502.0
+SAT11 HAND,regression,1.0,gsat_FirstLocalMinStep_Q10,0.58,0.0
+SAT11 HAND,regression,1.0,gsat_FirstLocalMinStep_Q90,0.37,0.0
+SAT11 HAND,regression,1.0,gsat_BestAvgImprovement_Mean,0.84,0.0
+SAT11 HAND,regression,1.0,gsat_BestAvgImprovement_CoeffVariance,0.955,24026568.0
+SAT11 HAND,regression,1.0,gsat_FirstLocalMinRatio_Mean,0.52,128210720.0
+SAT11 HAND,regression,1.0,gsat_FirstLocalMinRatio_CoeffVariance,0.945,0.0
+SAT11 HAND,regression,1.0,lobjois_mean_depth_over_vars,0.0,1954992512.0
+SAT11 HAND,regression,1.0,lobjois_log_num_nodes_over_vars,0.48,163373360.0
+SAT11 HAND,regression,1.0,algorithm,0.0,7928929792.0
+SAT11 HAND,regression,0.75,nvarsOrig,0.005,860761792.0
+SAT11 HAND,regression,0.75,nclausesOrig,0.025,961991552.0
+SAT11 HAND,regression,0.75,nvars,0.58,16948710.0
+SAT11 HAND,regression,0.75,nclauses,0.0,5528811520.0
+SAT11 HAND,regression,0.75,reducedVars,0.0,1125090304.0
+SAT11 HAND,regression,0.75,reducedClauses,0.0,3503687680.0
+SAT11 HAND,regression,0.75,POSNEG_RATIO_CLAUSE_mean,0.005,1126684416.0
+SAT11 HAND,regression,0.75,POSNEG_RATIO_CLAUSE_coeff_variation,0.0,3187654912.0
+SAT11 HAND,regression,0.75,POSNEG_RATIO_CLAUSE_min,0.25,10675579.0
+SAT11 HAND,regression,0.75,POSNEG_RATIO_CLAUSE_max,0.0,0.0
+SAT11 HAND,regression,0.75,POSNEG_RATIO_CLAUSE_entropy,0.23,215009280.0
+SAT11 HAND,regression,0.75,VCG_CLAUSE_mean,0.61,0.0
+SAT11 HAND,regression,0.75,VCG_CLAUSE_coeff_variation,0.65,22195836.0
+SAT11 HAND,regression,0.75,VCG_CLAUSE_min,0.475,0.0
+SAT11 HAND,regression,0.75,VCG_CLAUSE_max,0.0,3444354816.0
+SAT11 HAND,regression,0.75,VCG_CLAUSE_entropy,0.0,2229782272.0
+SAT11 HAND,regression,0.75,UNARY,0.0,0.0
+SAT11 HAND,regression,0.75,BINARYp,0.015,860785024.0
+SAT11 HAND,regression,0.75,TRINARYp,0.65,0.0
+SAT11 HAND,regression,0.75,VCG_VAR_mean,0.0,0.0
+SAT11 HAND,regression,0.75,VCG_VAR_coeff_variation,0.07,487166080.0
+SAT11 HAND,regression,0.75,VCG_VAR_min,0.11,173136064.0
+SAT11 HAND,regression,0.75,VCG_VAR_max,0.0,2303070976.0
+SAT11 HAND,regression,0.75,VCG_VAR_entropy,0.0,1248092928.0
+SAT11 HAND,regression,0.75,POSNEG_RATIO_VAR_mean,0.005,1296100096.0
+SAT11 HAND,regression,0.75,POSNEG_RATIO_VAR_stdev,0.005,1383295744.0
+SAT11 HAND,regression,0.75,POSNEG_RATIO_VAR_min,0.095,337230848.0
+SAT11 HAND,regression,0.75,POSNEG_RATIO_VAR_max,0.52,26030196.0
+SAT11 HAND,regression,0.75,POSNEG_RATIO_VAR_entropy,0.0,3875645184.0
+SAT11 HAND,regression,0.75,HORNY_VAR_mean,0.055,359613120.0
+SAT11 HAND,regression,0.75,HORNY_VAR_coeff_variation,0.4,133634784.0
+SAT11 HAND,regression,0.75,HORNY_VAR_min,0.06,384293760.0
+SAT11 HAND,regression,0.75,HORNY_VAR_max,0.0,11166468096.0
+SAT11 HAND,regression,0.75,HORNY_VAR_entropy,0.665,36108552.0
+SAT11 HAND,regression,0.75,horn_clauses_fraction,0.0,2719709184.0
+SAT11 HAND,regression,0.75,VG_mean,0.005,1077683584.0
+SAT11 HAND,regression,0.75,VG_coeff_variation,0.0,4322903040.0
+SAT11 HAND,regression,0.75,VG_min,0.035,404577472.0
+SAT11 HAND,regression,0.75,VG_max,0.0,7045397504.0
+SAT11 HAND,regression,0.75,CG_mean,0.365,106161248.0
+SAT11 HAND,regression,0.75,CG_coeff_variation,0.71,20378256.0
+SAT11 HAND,regression,0.75,CG_min,0.59,0.0
+SAT11 HAND,regression,0.75,CG_max,0.72,29166760.0
+SAT11 HAND,regression,0.75,CG_entropy,0.06,700195136.0
+SAT11 HAND,regression,0.75,cluster_coeff_mean,0.23,259614192.0
+SAT11 HAND,regression,0.75,cluster_coeff_coeff_variation,0.0,7306636288.0
+SAT11 HAND,regression,0.75,cluster_coeff_min,0.21,173270928.0
+SAT11 HAND,regression,0.75,cluster_coeff_max,0.275,176884416.0
+SAT11 HAND,regression,0.75,cluster_coeff_entropy,0.0,3108007936.0
+SAT11 HAND,regression,0.75,DIAMETER_mean,0.655,0.0
+SAT11 HAND,regression,0.75,DIAMETER_min,0.03,0.0
+SAT11 HAND,regression,0.75,DIAMETER_max,0.055,0.0
+SAT11 HAND,regression,0.75,cl_num_mean,0.075,557283968.0
+SAT11 HAND,regression,0.75,cl_num_coeff_variation,0.61,226810976.0
+SAT11 HAND,regression,0.75,cl_num_min,0.6,60459256.0
+SAT11 HAND,regression,0.75,cl_num_max,0.0,2438770432.0
+SAT11 HAND,regression,0.75,cl_num_q90,0.0,1101664128.0
+SAT11 HAND,regression,0.75,cl_num_q10,0.07,233319328.0
+SAT11 HAND,regression,0.75,cl_num_q75,0.045,584584000.0
+SAT11 HAND,regression,0.75,cl_num_q25,0.125,277816096.0
+SAT11 HAND,regression,0.75,cl_num_q50,0.41,136576544.0
+SAT11 HAND,regression,0.75,cl_size_mean,0.0,994895808.0
+SAT11 HAND,regression,0.75,cl_size_coeff_variation,0.63,233276192.0
+SAT11 HAND,regression,0.75,cl_size_min,0.11,293482656.0
+SAT11 HAND,regression,0.75,cl_size_max,0.39,148796208.0
+SAT11 HAND,regression,0.75,cl_size_q90,0.03,531545312.0
+SAT11 HAND,regression,0.75,cl_size_q10,0.155,139337424.0
+SAT11 HAND,regression,0.75,cl_size_q25,0.0,6182656000.0
+SAT11 HAND,regression,0.75,cl_size_q50,0.695,0.0
+SAT11 HAND,regression,0.75,SP_bias_mean,0.075,237937456.0
+SAT11 HAND,regression,0.75,SP_bias_coeff_variation,0.0,3984070144.0
+SAT11 HAND,regression,0.75,SP_bias_max,0.47,60199592.0
+SAT11 HAND,regression,0.75,SP_bias_q90,0.05,409138368.0
+SAT11 HAND,regression,0.75,SP_bias_q10,0.16,202960992.0
+SAT11 HAND,regression,0.75,SP_bias_q75,0.21,145276896.0
+SAT11 HAND,regression,0.75,SP_bias_q25,0.0,2826167552.0
+SAT11 HAND,regression,0.75,SP_bias_q50,0.015,616898112.0
+SAT11 HAND,regression,0.75,SP_unconstraint_mean,0.12,157713376.0
+SAT11 HAND,regression,0.75,SP_unconstraint_min,0.37,0.0
+SAT11 HAND,regression,0.75,SP_unconstraint_max,0.11,244667968.0
+SAT11 HAND,regression,0.75,SP_unconstraint_q90,0.48,0.0
+SAT11 HAND,regression,0.75,SP_unconstraint_q10,0.06,204768848.0
+SAT11 HAND,regression,0.75,SP_unconstraint_q75,0.19,0.0
+SAT11 HAND,regression,0.75,SP_unconstraint_q25,0.445,0.0
+SAT11 HAND,regression,0.75,SP_unconstraint_q50,0.07,136347040.0
+SAT11 HAND,regression,0.75,saps_BestSolution_Mean,0.0,32175734784.0
+SAT11 HAND,regression,0.75,saps_BestSolution_CoeffVariance,0.0,3520375808.0
+SAT11 HAND,regression,0.75,saps_FirstLocalMinStep_Mean,0.52,0.0
+SAT11 HAND,regression,0.75,saps_FirstLocalMinStep_CoeffVariance,0.745,94376448.0
+SAT11 HAND,regression,0.75,saps_FirstLocalMinStep_Median,0.295,0.0
+SAT11 HAND,regression,0.75,saps_FirstLocalMinStep_Q10,0.58,0.0
+SAT11 HAND,regression,0.75,saps_FirstLocalMinStep_Q90,0.215,0.0
+SAT11 HAND,regression,0.75,saps_BestAvgImprovement_Mean,0.055,395754272.0
+SAT11 HAND,regression,0.75,saps_FirstLocalMinRatio_Mean,0.01,976190784.0
+SAT11 HAND,regression,0.75,gsat_BestSolution_Mean,0.0,9339564032.0
+SAT11 HAND,regression,0.75,gsat_BestSolution_CoeffVariance,0.735,190721088.0
+SAT11 HAND,regression,0.75,gsat_FirstLocalMinStep_Mean,0.34,19783458.0
+SAT11 HAND,regression,0.75,gsat_FirstLocalMinStep_Median,0.14,15489502.0
+SAT11 HAND,regression,0.75,gsat_FirstLocalMinStep_Q10,0.58,0.0
+SAT11 HAND,regression,0.75,gsat_FirstLocalMinStep_Q90,0.37,0.0
+SAT11 HAND,regression,0.75,gsat_FirstLocalMinRatio_Mean,0.52,128210720.0
+SAT11 HAND,regression,0.75,lobjois_mean_depth_over_vars,0.0,1954992512.0
+SAT11 HAND,regression,0.75,lobjois_log_num_nodes_over_vars,0.48,163373360.0
+SAT11 HAND,regression,0.75,algorithm,0.0,7928929792.0
+SAT11 HAND,regression,0.5,nvarsOrig,0.005,860761792.0
+SAT11 HAND,regression,0.5,nclausesOrig,0.025,961991552.0
+SAT11 HAND,regression,0.5,nclauses,0.0,5528811520.0
+SAT11 HAND,regression,0.5,reducedVars,0.0,1125090304.0
+SAT11 HAND,regression,0.5,reducedClauses,0.0,3503687680.0
+SAT11 HAND,regression,0.5,POSNEG_RATIO_CLAUSE_mean,0.005,1126684416.0
+SAT11 HAND,regression,0.5,POSNEG_RATIO_CLAUSE_coeff_variation,0.0,3187654912.0
+SAT11 HAND,regression,0.5,POSNEG_RATIO_CLAUSE_min,0.25,10675579.0
+SAT11 HAND,regression,0.5,POSNEG_RATIO_CLAUSE_max,0.0,0.0
+SAT11 HAND,regression,0.5,POSNEG_RATIO_CLAUSE_entropy,0.23,215009280.0
+SAT11 HAND,regression,0.5,VCG_CLAUSE_min,0.475,0.0
+SAT11 HAND,regression,0.5,VCG_CLAUSE_max,0.0,3444354816.0
+SAT11 HAND,regression,0.5,VCG_CLAUSE_entropy,0.0,2229782272.0
+SAT11 HAND,regression,0.5,UNARY,0.0,0.0
+SAT11 HAND,regression,0.5,BINARYp,0.015,860785024.0
+SAT11 HAND,regression,0.5,VCG_VAR_mean,0.0,0.0
+SAT11 HAND,regression,0.5,VCG_VAR_coeff_variation,0.07,487166080.0
+SAT11 HAND,regression,0.5,VCG_VAR_min,0.11,173136064.0
+SAT11 HAND,regression,0.5,VCG_VAR_max,0.0,2303070976.0
+SAT11 HAND,regression,0.5,VCG_VAR_entropy,0.0,1248092928.0
+SAT11 HAND,regression,0.5,POSNEG_RATIO_VAR_mean,0.005,1296100096.0
+SAT11 HAND,regression,0.5,POSNEG_RATIO_VAR_stdev,0.005,1383295744.0
+SAT11 HAND,regression,0.5,POSNEG_RATIO_VAR_min,0.095,337230848.0
+SAT11 HAND,regression,0.5,POSNEG_RATIO_VAR_entropy,0.0,3875645184.0
+SAT11 HAND,regression,0.5,HORNY_VAR_mean,0.055,359613120.0
+SAT11 HAND,regression,0.5,HORNY_VAR_coeff_variation,0.4,133634784.0
+SAT11 HAND,regression,0.5,HORNY_VAR_min,0.06,384293760.0
+SAT11 HAND,regression,0.5,HORNY_VAR_max,0.0,11166468096.0
+SAT11 HAND,regression,0.5,horn_clauses_fraction,0.0,2719709184.0
+SAT11 HAND,regression,0.5,VG_mean,0.005,1077683584.0
+SAT11 HAND,regression,0.5,VG_coeff_variation,0.0,4322903040.0
+SAT11 HAND,regression,0.5,VG_min,0.035,404577472.0
+SAT11 HAND,regression,0.5,VG_max,0.0,7045397504.0
+SAT11 HAND,regression,0.5,CG_mean,0.365,106161248.0
+SAT11 HAND,regression,0.5,CG_entropy,0.06,700195136.0
+SAT11 HAND,regression,0.5,cluster_coeff_mean,0.23,259614192.0
+SAT11 HAND,regression,0.5,cluster_coeff_coeff_variation,0.0,7306636288.0
+SAT11 HAND,regression,0.5,cluster_coeff_min,0.21,173270928.0
+SAT11 HAND,regression,0.5,cluster_coeff_max,0.275,176884416.0
+SAT11 HAND,regression,0.5,cluster_coeff_entropy,0.0,3108007936.0
+SAT11 HAND,regression,0.5,DIAMETER_min,0.03,0.0
+SAT11 HAND,regression,0.5,DIAMETER_max,0.055,0.0
+SAT11 HAND,regression,0.5,cl_num_mean,0.075,557283968.0
+SAT11 HAND,regression,0.5,cl_num_max,0.0,2438770432.0
+SAT11 HAND,regression,0.5,cl_num_q90,0.0,1101664128.0
+SAT11 HAND,regression,0.5,cl_num_q10,0.07,233319328.0
+SAT11 HAND,regression,0.5,cl_num_q75,0.045,584584000.0
+SAT11 HAND,regression,0.5,cl_num_q25,0.125,277816096.0
+SAT11 HAND,regression,0.5,cl_num_q50,0.41,136576544.0
+SAT11 HAND,regression,0.5,cl_size_mean,0.0,994895808.0
+SAT11 HAND,regression,0.5,cl_size_min,0.11,293482656.0
+SAT11 HAND,regression,0.5,cl_size_max,0.39,148796208.0
+SAT11 HAND,regression,0.5,cl_size_q90,0.03,531545312.0
+SAT11 HAND,regression,0.5,cl_size_q10,0.155,139337424.0
+SAT11 HAND,regression,0.5,cl_size_q25,0.0,6182656000.0
+SAT11 HAND,regression,0.5,SP_bias_mean,0.075,237937456.0
+SAT11 HAND,regression,0.5,SP_bias_coeff_variation,0.0,3984070144.0
+SAT11 HAND,regression,0.5,SP_bias_max,0.47,60199592.0
+SAT11 HAND,regression,0.5,SP_bias_q90,0.05,409138368.0
+SAT11 HAND,regression,0.5,SP_bias_q10,0.16,202960992.0
+SAT11 HAND,regression,0.5,SP_bias_q75,0.21,145276896.0
+SAT11 HAND,regression,0.5,SP_bias_q25,0.0,2826167552.0
+SAT11 HAND,regression,0.5,SP_bias_q50,0.015,616898112.0
+SAT11 HAND,regression,0.5,SP_unconstraint_mean,0.12,157713376.0
+SAT11 HAND,regression,0.5,SP_unconstraint_min,0.37,0.0
+SAT11 HAND,regression,0.5,SP_unconstraint_max,0.11,244667968.0
+SAT11 HAND,regression,0.5,SP_unconstraint_q90,0.48,0.0
+SAT11 HAND,regression,0.5,SP_unconstraint_q10,0.06,204768848.0
+SAT11 HAND,regression,0.5,SP_unconstraint_q75,0.19,0.0
+SAT11 HAND,regression,0.5,SP_unconstraint_q25,0.445,0.0
+SAT11 HAND,regression,0.5,SP_unconstraint_q50,0.07,136347040.0
+SAT11 HAND,regression,0.5,saps_BestSolution_Mean,0.0,32175734784.0
+SAT11 HAND,regression,0.5,saps_BestSolution_CoeffVariance,0.0,3520375808.0
+SAT11 HAND,regression,0.5,saps_FirstLocalMinStep_Median,0.295,0.0
+SAT11 HAND,regression,0.5,saps_FirstLocalMinStep_Q90,0.215,0.0
+SAT11 HAND,regression,0.5,saps_BestAvgImprovement_Mean,0.055,395754272.0
+SAT11 HAND,regression,0.5,saps_FirstLocalMinRatio_Mean,0.01,976190784.0
+SAT11 HAND,regression,0.5,gsat_BestSolution_Mean,0.0,9339564032.0
+SAT11 HAND,regression,0.5,gsat_FirstLocalMinStep_Mean,0.34,19783458.0
+SAT11 HAND,regression,0.5,gsat_FirstLocalMinStep_Median,0.14,15489502.0
+SAT11 HAND,regression,0.5,gsat_FirstLocalMinStep_Q90,0.37,0.0
+SAT11 HAND,regression,0.5,lobjois_mean_depth_over_vars,0.0,1954992512.0
+SAT11 HAND,regression,0.5,lobjois_log_num_nodes_over_vars,0.48,163373360.0
+SAT11 HAND,regression,0.5,algorithm,0.0,7928929792.0
+SAT11 HAND,regression,0.25,nvarsOrig,0.005,860761792.0
+SAT11 HAND,regression,0.25,nclausesOrig,0.025,961991552.0
+SAT11 HAND,regression,0.25,nclauses,0.0,5528811520.0
+SAT11 HAND,regression,0.25,reducedVars,0.0,1125090304.0
+SAT11 HAND,regression,0.25,reducedClauses,0.0,3503687680.0
+SAT11 HAND,regression,0.25,POSNEG_RATIO_CLAUSE_mean,0.005,1126684416.0
+SAT11 HAND,regression,0.25,POSNEG_RATIO_CLAUSE_coeff_variation,0.0,3187654912.0
+SAT11 HAND,regression,0.25,POSNEG_RATIO_CLAUSE_min,0.25,10675579.0
+SAT11 HAND,regression,0.25,POSNEG_RATIO_CLAUSE_max,0.0,0.0
+SAT11 HAND,regression,0.25,POSNEG_RATIO_CLAUSE_entropy,0.23,215009280.0
+SAT11 HAND,regression,0.25,VCG_CLAUSE_max,0.0,3444354816.0
+SAT11 HAND,regression,0.25,VCG_CLAUSE_entropy,0.0,2229782272.0
+SAT11 HAND,regression,0.25,UNARY,0.0,0.0
+SAT11 HAND,regression,0.25,BINARYp,0.015,860785024.0
+SAT11 HAND,regression,0.25,VCG_VAR_mean,0.0,0.0
+SAT11 HAND,regression,0.25,VCG_VAR_coeff_variation,0.07,487166080.0
+SAT11 HAND,regression,0.25,VCG_VAR_min,0.11,173136064.0
+SAT11 HAND,regression,0.25,VCG_VAR_max,0.0,2303070976.0
+SAT11 HAND,regression,0.25,VCG_VAR_entropy,0.0,1248092928.0
+SAT11 HAND,regression,0.25,POSNEG_RATIO_VAR_mean,0.005,1296100096.0
+SAT11 HAND,regression,0.25,POSNEG_RATIO_VAR_stdev,0.005,1383295744.0
+SAT11 HAND,regression,0.25,POSNEG_RATIO_VAR_min,0.095,337230848.0
+SAT11 HAND,regression,0.25,POSNEG_RATIO_VAR_entropy,0.0,3875645184.0
+SAT11 HAND,regression,0.25,HORNY_VAR_mean,0.055,359613120.0
+SAT11 HAND,regression,0.25,HORNY_VAR_min,0.06,384293760.0
+SAT11 HAND,regression,0.25,HORNY_VAR_max,0.0,11166468096.0
+SAT11 HAND,regression,0.25,horn_clauses_fraction,0.0,2719709184.0
+SAT11 HAND,regression,0.25,VG_mean,0.005,1077683584.0
+SAT11 HAND,regression,0.25,VG_coeff_variation,0.0,4322903040.0
+SAT11 HAND,regression,0.25,VG_min,0.035,404577472.0
+SAT11 HAND,regression,0.25,VG_max,0.0,7045397504.0
+SAT11 HAND,regression,0.25,CG_entropy,0.06,700195136.0
+SAT11 HAND,regression,0.25,cluster_coeff_mean,0.23,259614192.0
+SAT11 HAND,regression,0.25,cluster_coeff_coeff_variation,0.0,7306636288.0
+SAT11 HAND,regression,0.25,cluster_coeff_min,0.21,173270928.0
+SAT11 HAND,regression,0.25,cluster_coeff_entropy,0.0,3108007936.0
+SAT11 HAND,regression,0.25,DIAMETER_min,0.03,0.0
+SAT11 HAND,regression,0.25,DIAMETER_max,0.055,0.0
+SAT11 HAND,regression,0.25,cl_num_mean,0.075,557283968.0
+SAT11 HAND,regression,0.25,cl_num_max,0.0,2438770432.0
+SAT11 HAND,regression,0.25,cl_num_q90,0.0,1101664128.0
+SAT11 HAND,regression,0.25,cl_num_q10,0.07,233319328.0
+SAT11 HAND,regression,0.25,cl_num_q75,0.045,584584000.0
+SAT11 HAND,regression,0.25,cl_num_q25,0.125,277816096.0
+SAT11 HAND,regression,0.25,cl_size_mean,0.0,994895808.0
+SAT11 HAND,regression,0.25,cl_size_min,0.11,293482656.0
+SAT11 HAND,regression,0.25,cl_size_q90,0.03,531545312.0
+SAT11 HAND,regression,0.25,cl_size_q10,0.155,139337424.0
+SAT11 HAND,regression,0.25,cl_size_q25,0.0,6182656000.0
+SAT11 HAND,regression,0.25,SP_bias_mean,0.075,237937456.0
+SAT11 HAND,regression,0.25,SP_bias_coeff_variation,0.0,3984070144.0
+SAT11 HAND,regression,0.25,SP_bias_q90,0.05,409138368.0
+SAT11 HAND,regression,0.25,SP_bias_q10,0.16,202960992.0
+SAT11 HAND,regression,0.25,SP_bias_q75,0.21,145276896.0
+SAT11 HAND,regression,0.25,SP_bias_q25,0.0,2826167552.0
+SAT11 HAND,regression,0.25,SP_bias_q50,0.015,616898112.0
+SAT11 HAND,regression,0.25,SP_unconstraint_mean,0.12,157713376.0
+SAT11 HAND,regression,0.25,SP_unconstraint_max,0.11,244667968.0
+SAT11 HAND,regression,0.25,SP_unconstraint_q10,0.06,204768848.0
+SAT11 HAND,regression,0.25,SP_unconstraint_q75,0.19,0.0
+SAT11 HAND,regression,0.25,SP_unconstraint_q50,0.07,136347040.0
+SAT11 HAND,regression,0.25,saps_BestSolution_Mean,0.0,32175734784.0
+SAT11 HAND,regression,0.25,saps_BestSolution_CoeffVariance,0.0,3520375808.0
+SAT11 HAND,regression,0.25,saps_FirstLocalMinStep_Q90,0.215,0.0
+SAT11 HAND,regression,0.25,saps_BestAvgImprovement_Mean,0.055,395754272.0
+SAT11 HAND,regression,0.25,saps_FirstLocalMinRatio_Mean,0.01,976190784.0
+SAT11 HAND,regression,0.25,gsat_BestSolution_Mean,0.0,9339564032.0
+SAT11 HAND,regression,0.25,gsat_FirstLocalMinStep_Median,0.14,15489502.0
+SAT11 HAND,regression,0.25,lobjois_mean_depth_over_vars,0.0,1954992512.0
+SAT11 HAND,regression,0.25,algorithm,0.0,7928929792.0
+SAT11 HAND,regression,0.1,nvarsOrig,0.005,860761792.0
+SAT11 HAND,regression,0.1,nclausesOrig,0.025,961991552.0
+SAT11 HAND,regression,0.1,nclauses,0.0,5528811520.0
+SAT11 HAND,regression,0.1,reducedVars,0.0,1125090304.0
+SAT11 HAND,regression,0.1,reducedClauses,0.0,3503687680.0
+SAT11 HAND,regression,0.1,POSNEG_RATIO_CLAUSE_mean,0.005,1126684416.0
+SAT11 HAND,regression,0.1,POSNEG_RATIO_CLAUSE_coeff_variation,0.0,3187654912.0
+SAT11 HAND,regression,0.1,POSNEG_RATIO_CLAUSE_max,0.0,0.0
+SAT11 HAND,regression,0.1,VCG_CLAUSE_max,0.0,3444354816.0
+SAT11 HAND,regression,0.1,VCG_CLAUSE_entropy,0.0,2229782272.0
+SAT11 HAND,regression,0.1,UNARY,0.0,0.0
+SAT11 HAND,regression,0.1,BINARYp,0.015,860785024.0
+SAT11 HAND,regression,0.1,VCG_VAR_mean,0.0,0.0
+SAT11 HAND,regression,0.1,VCG_VAR_coeff_variation,0.07,487166080.0
+SAT11 HAND,regression,0.1,VCG_VAR_max,0.0,2303070976.0
+SAT11 HAND,regression,0.1,VCG_VAR_entropy,0.0,1248092928.0
+SAT11 HAND,regression,0.1,POSNEG_RATIO_VAR_mean,0.005,1296100096.0
+SAT11 HAND,regression,0.1,POSNEG_RATIO_VAR_stdev,0.005,1383295744.0
+SAT11 HAND,regression,0.1,POSNEG_RATIO_VAR_min,0.095,337230848.0
+SAT11 HAND,regression,0.1,POSNEG_RATIO_VAR_entropy,0.0,3875645184.0
+SAT11 HAND,regression,0.1,HORNY_VAR_mean,0.055,359613120.0
+SAT11 HAND,regression,0.1,HORNY_VAR_min,0.06,384293760.0
+SAT11 HAND,regression,0.1,HORNY_VAR_max,0.0,11166468096.0
+SAT11 HAND,regression,0.1,horn_clauses_fraction,0.0,2719709184.0
+SAT11 HAND,regression,0.1,VG_mean,0.005,1077683584.0
+SAT11 HAND,regression,0.1,VG_coeff_variation,0.0,4322903040.0
+SAT11 HAND,regression,0.1,VG_min,0.035,404577472.0
+SAT11 HAND,regression,0.1,VG_max,0.0,7045397504.0
+SAT11 HAND,regression,0.1,CG_entropy,0.06,700195136.0
+SAT11 HAND,regression,0.1,cluster_coeff_coeff_variation,0.0,7306636288.0
+SAT11 HAND,regression,0.1,cluster_coeff_entropy,0.0,3108007936.0
+SAT11 HAND,regression,0.1,DIAMETER_min,0.03,0.0
+SAT11 HAND,regression,0.1,DIAMETER_max,0.055,0.0
+SAT11 HAND,regression,0.1,cl_num_mean,0.075,557283968.0
+SAT11 HAND,regression,0.1,cl_num_max,0.0,2438770432.0
+SAT11 HAND,regression,0.1,cl_num_q90,0.0,1101664128.0
+SAT11 HAND,regression,0.1,cl_num_q10,0.07,233319328.0
+SAT11 HAND,regression,0.1,cl_num_q75,0.045,584584000.0
+SAT11 HAND,regression,0.1,cl_size_mean,0.0,994895808.0
+SAT11 HAND,regression,0.1,cl_size_q90,0.03,531545312.0
+SAT11 HAND,regression,0.1,cl_size_q25,0.0,6182656000.0
+SAT11 HAND,regression,0.1,SP_bias_mean,0.075,237937456.0
+SAT11 HAND,regression,0.1,SP_bias_coeff_variation,0.0,3984070144.0
+SAT11 HAND,regression,0.1,SP_bias_q90,0.05,409138368.0
+SAT11 HAND,regression,0.1,SP_bias_q25,0.0,2826167552.0
+SAT11 HAND,regression,0.1,SP_bias_q50,0.015,616898112.0
+SAT11 HAND,regression,0.1,SP_unconstraint_q10,0.06,204768848.0
+SAT11 HAND,regression,0.1,SP_unconstraint_q50,0.07,136347040.0
+SAT11 HAND,regression,0.1,saps_BestSolution_Mean,0.0,32175734784.0
+SAT11 HAND,regression,0.1,saps_BestSolution_CoeffVariance,0.0,3520375808.0
+SAT11 HAND,regression,0.1,saps_BestAvgImprovement_Mean,0.055,395754272.0
+SAT11 HAND,regression,0.1,saps_FirstLocalMinRatio_Mean,0.01,976190784.0
+SAT11 HAND,regression,0.1,gsat_BestSolution_Mean,0.0,9339564032.0
+SAT11 HAND,regression,0.1,lobjois_mean_depth_over_vars,0.0,1954992512.0
+SAT11 HAND,regression,0.1,algorithm,0.0,7928929792.0
+Superconduct,regression,1.0,mean_atomic_mass,0.915,16962.11328125
+Superconduct,regression,1.0,wtd_mean_atomic_mass,0.0,1054895.0
+Superconduct,regression,1.0,gmean_atomic_mass,0.97,0.0
+Superconduct,regression,1.0,wtd_gmean_atomic_mass,0.965,0.0
+Superconduct,regression,1.0,entropy_atomic_mass,0.44,80959.640625
+Superconduct,regression,1.0,wtd_entropy_atomic_mass,0.0,3695931.0
+Superconduct,regression,1.0,range_atomic_mass,0.0,1055028.875
+Superconduct,regression,1.0,wtd_range_atomic_mass,0.575,147008.234375
+Superconduct,regression,1.0,std_atomic_mass,0.0,5676046.5
+Superconduct,regression,1.0,wtd_std_atomic_mass,0.0,636472.375
+Superconduct,regression,1.0,mean_fie,0.975,0.0
+Superconduct,regression,1.0,wtd_mean_fie,0.975,0.0
+Superconduct,regression,1.0,gmean_fie,0.915,22851.03125
+Superconduct,regression,1.0,wtd_gmean_fie,0.975,0.0
+Superconduct,regression,1.0,entropy_fie,0.0,496479.15625
+Superconduct,regression,1.0,wtd_entropy_fie,0.01,399665.875
+Superconduct,regression,1.0,range_fie,0.905,0.0
+Superconduct,regression,1.0,wtd_range_fie,0.01,396013.65625
+Superconduct,regression,1.0,std_fie,0.925,0.0
+Superconduct,regression,1.0,wtd_std_fie,0.445,124471.890625
+Superconduct,regression,1.0,mean_atomic_radius,0.995,0.0
+Superconduct,regression,1.0,wtd_mean_atomic_radius,0.56,91966.90625
+Superconduct,regression,1.0,gmean_atomic_radius,0.975,0.0
+Superconduct,regression,1.0,wtd_gmean_atomic_radius,0.845,22954.541015625
+Superconduct,regression,1.0,entropy_atomic_radius,0.0,331661.46875
+Superconduct,regression,1.0,wtd_entropy_atomic_radius,0.025,316947.875
+Superconduct,regression,1.0,range_atomic_radius,0.0,15778903.0
+Superconduct,regression,1.0,wtd_range_atomic_radius,0.995,0.0
+Superconduct,regression,1.0,std_atomic_radius,0.565,70338.140625
+Superconduct,regression,1.0,wtd_std_atomic_radius,0.13,253852.25
+Superconduct,regression,1.0,mean_Density,0.0,1012467.6875
+Superconduct,regression,1.0,wtd_mean_Density,0.0,660811.875
+Superconduct,regression,1.0,gmean_Density,0.0,1202179.75
+Superconduct,regression,1.0,wtd_gmean_Density,0.105,164553.578125
+Superconduct,regression,1.0,entropy_Density,0.0,1154628.75
+Superconduct,regression,1.0,wtd_entropy_Density,0.01,481521.90625
+Superconduct,regression,1.0,range_Density,0.915,0.0
+Superconduct,regression,1.0,wtd_range_Density,0.75,72843.5078125
+Superconduct,regression,1.0,std_Density,0.0,682897.5
+Superconduct,regression,1.0,wtd_std_Density,0.9,45064.83203125
+Superconduct,regression,1.0,mean_ElectronAffinity,0.875,26074.56640625
+Superconduct,regression,1.0,wtd_mean_ElectronAffinity,0.005,426799.34375
+Superconduct,regression,1.0,gmean_ElectronAffinity,0.0,481649.3125
+Superconduct,regression,1.0,wtd_gmean_ElectronAffinity,0.0,2255769.5
+Superconduct,regression,1.0,entropy_ElectronAffinity,0.43,121905.3359375
+Superconduct,regression,1.0,wtd_entropy_ElectronAffinity,0.775,83483.7578125
+Superconduct,regression,1.0,range_ElectronAffinity,0.91,0.0
+Superconduct,regression,1.0,wtd_range_ElectronAffinity,0.985,0.0
+Superconduct,regression,1.0,std_ElectronAffinity,0.0,2508736.0
+Superconduct,regression,1.0,wtd_std_ElectronAffinity,0.0,6817665.0
+Superconduct,regression,1.0,mean_FusionHeat,0.98,0.0
+Superconduct,regression,1.0,wtd_mean_FusionHeat,0.965,0.0
+Superconduct,regression,1.0,gmean_FusionHeat,0.965,3274.82958984375
+Superconduct,regression,1.0,wtd_gmean_FusionHeat,0.975,0.0
+Superconduct,regression,1.0,entropy_FusionHeat,0.0,3072063.0
+Superconduct,regression,1.0,wtd_entropy_FusionHeat,0.0,3890459.75
+Superconduct,regression,1.0,range_FusionHeat,0.51,61285.375
+Superconduct,regression,1.0,wtd_range_FusionHeat,0.465,108567.15625
+Superconduct,regression,1.0,std_FusionHeat,0.0,491387.0
+Superconduct,regression,1.0,wtd_std_FusionHeat,1.0,0.0
+Superconduct,regression,1.0,mean_ThermalConductivity,0.0,1117918.375
+Superconduct,regression,1.0,wtd_mean_ThermalConductivity,0.0,3841103.0
+Superconduct,regression,1.0,gmean_ThermalConductivity,0.99,0.0
+Superconduct,regression,1.0,wtd_gmean_ThermalConductivity,0.0,17425772.0
+Superconduct,regression,1.0,entropy_ThermalConductivity,0.035,309290.15625
+Superconduct,regression,1.0,wtd_entropy_ThermalConductivity,0.0,2403473.5
+Superconduct,regression,1.0,range_ThermalConductivity,0.0,96728880.0
+Superconduct,regression,1.0,wtd_range_ThermalConductivity,0.925,31002.71875
+Superconduct,regression,1.0,std_ThermalConductivity,0.0,467037.5625
+Superconduct,regression,1.0,wtd_std_ThermalConductivity,0.0,10672389.0
+Superconduct,regression,1.0,mean_Valence,0.05,128887.859375
+Superconduct,regression,1.0,wtd_mean_Valence,0.0,8450985.0
+Superconduct,regression,1.0,gmean_Valence,0.0,4242168.5
+Superconduct,regression,1.0,wtd_gmean_Valence,0.0,5389596.5
+Superconduct,regression,1.0,entropy_Valence,0.875,0.0
+Superconduct,regression,1.0,wtd_entropy_Valence,0.0,5093112.5
+Superconduct,regression,1.0,wtd_range_Valence,0.0,503857.15625
+Superconduct,regression,1.0,std_Valence,0.945,0.0
+Superconduct,regression,1.0,wtd_std_Valence,0.0,430535.59375
+Superconduct,regression,0.75,wtd_mean_atomic_mass,0.0,1054895.0
+Superconduct,regression,0.75,entropy_atomic_mass,0.44,80959.640625
+Superconduct,regression,0.75,wtd_entropy_atomic_mass,0.0,3695931.0
+Superconduct,regression,0.75,range_atomic_mass,0.0,1055028.875
+Superconduct,regression,0.75,wtd_range_atomic_mass,0.575,147008.234375
+Superconduct,regression,0.75,std_atomic_mass,0.0,5676046.5
+Superconduct,regression,0.75,wtd_std_atomic_mass,0.0,636472.375
+Superconduct,regression,0.75,entropy_fie,0.0,496479.15625
+Superconduct,regression,0.75,wtd_entropy_fie,0.01,399665.875
+Superconduct,regression,0.75,wtd_range_fie,0.01,396013.65625
+Superconduct,regression,0.75,wtd_std_fie,0.445,124471.890625
+Superconduct,regression,0.75,wtd_mean_atomic_radius,0.56,91966.90625
+Superconduct,regression,0.75,entropy_atomic_radius,0.0,331661.46875
+Superconduct,regression,0.75,wtd_entropy_atomic_radius,0.025,316947.875
+Superconduct,regression,0.75,range_atomic_radius,0.0,15778903.0
+Superconduct,regression,0.75,std_atomic_radius,0.565,70338.140625
+Superconduct,regression,0.75,wtd_std_atomic_radius,0.13,253852.25
+Superconduct,regression,0.75,mean_Density,0.0,1012467.6875
+Superconduct,regression,0.75,wtd_mean_Density,0.0,660811.875
+Superconduct,regression,0.75,gmean_Density,0.0,1202179.75
+Superconduct,regression,0.75,wtd_gmean_Density,0.105,164553.578125
+Superconduct,regression,0.75,entropy_Density,0.0,1154628.75
+Superconduct,regression,0.75,wtd_entropy_Density,0.01,481521.90625
+Superconduct,regression,0.75,wtd_range_Density,0.75,72843.5078125
+Superconduct,regression,0.75,std_Density,0.0,682897.5
+Superconduct,regression,0.75,wtd_mean_ElectronAffinity,0.005,426799.34375
+Superconduct,regression,0.75,gmean_ElectronAffinity,0.0,481649.3125
+Superconduct,regression,0.75,wtd_gmean_ElectronAffinity,0.0,2255769.5
+Superconduct,regression,0.75,entropy_ElectronAffinity,0.43,121905.3359375
+Superconduct,regression,0.75,std_ElectronAffinity,0.0,2508736.0
+Superconduct,regression,0.75,wtd_std_ElectronAffinity,0.0,6817665.0
+Superconduct,regression,0.75,entropy_FusionHeat,0.0,3072063.0
+Superconduct,regression,0.75,wtd_entropy_FusionHeat,0.0,3890459.75
+Superconduct,regression,0.75,range_FusionHeat,0.51,61285.375
+Superconduct,regression,0.75,wtd_range_FusionHeat,0.465,108567.15625
+Superconduct,regression,0.75,std_FusionHeat,0.0,491387.0
+Superconduct,regression,0.75,mean_ThermalConductivity,0.0,1117918.375
+Superconduct,regression,0.75,wtd_mean_ThermalConductivity,0.0,3841103.0
+Superconduct,regression,0.75,wtd_gmean_ThermalConductivity,0.0,17425772.0
+Superconduct,regression,0.75,entropy_ThermalConductivity,0.035,309290.15625
+Superconduct,regression,0.75,wtd_entropy_ThermalConductivity,0.0,2403473.5
+Superconduct,regression,0.75,range_ThermalConductivity,0.0,96728880.0
+Superconduct,regression,0.75,std_ThermalConductivity,0.0,467037.5625
+Superconduct,regression,0.75,wtd_std_ThermalConductivity,0.0,10672389.0
+Superconduct,regression,0.75,mean_Valence,0.05,128887.859375
+Superconduct,regression,0.75,wtd_mean_Valence,0.0,8450985.0
+Superconduct,regression,0.75,gmean_Valence,0.0,4242168.5
+Superconduct,regression,0.75,wtd_gmean_Valence,0.0,5389596.5
+Superconduct,regression,0.75,wtd_entropy_Valence,0.0,5093112.5
+Superconduct,regression,0.75,wtd_range_Valence,0.0,503857.15625
+Superconduct,regression,0.75,wtd_std_Valence,0.0,430535.59375
+Superconduct,regression,0.5,wtd_mean_atomic_mass,0.0,1054895.0
+Superconduct,regression,0.5,entropy_atomic_mass,0.44,80959.640625
+Superconduct,regression,0.5,wtd_entropy_atomic_mass,0.0,3695931.0
+Superconduct,regression,0.5,range_atomic_mass,0.0,1055028.875
+Superconduct,regression,0.5,std_atomic_mass,0.0,5676046.5
+Superconduct,regression,0.5,wtd_std_atomic_mass,0.0,636472.375
+Superconduct,regression,0.5,entropy_fie,0.0,496479.15625
+Superconduct,regression,0.5,wtd_entropy_fie,0.01,399665.875
+Superconduct,regression,0.5,wtd_range_fie,0.01,396013.65625
+Superconduct,regression,0.5,wtd_std_fie,0.445,124471.890625
+Superconduct,regression,0.5,entropy_atomic_radius,0.0,331661.46875
+Superconduct,regression,0.5,wtd_entropy_atomic_radius,0.025,316947.875
+Superconduct,regression,0.5,range_atomic_radius,0.0,15778903.0
+Superconduct,regression,0.5,wtd_std_atomic_radius,0.13,253852.25
+Superconduct,regression,0.5,mean_Density,0.0,1012467.6875
+Superconduct,regression,0.5,wtd_mean_Density,0.0,660811.875
+Superconduct,regression,0.5,gmean_Density,0.0,1202179.75
+Superconduct,regression,0.5,wtd_gmean_Density,0.105,164553.578125
+Superconduct,regression,0.5,entropy_Density,0.0,1154628.75
+Superconduct,regression,0.5,wtd_entropy_Density,0.01,481521.90625
+Superconduct,regression,0.5,std_Density,0.0,682897.5
+Superconduct,regression,0.5,wtd_mean_ElectronAffinity,0.005,426799.34375
+Superconduct,regression,0.5,gmean_ElectronAffinity,0.0,481649.3125
+Superconduct,regression,0.5,wtd_gmean_ElectronAffinity,0.0,2255769.5
+Superconduct,regression,0.5,entropy_ElectronAffinity,0.43,121905.3359375
+Superconduct,regression,0.5,std_ElectronAffinity,0.0,2508736.0
+Superconduct,regression,0.5,wtd_std_ElectronAffinity,0.0,6817665.0
+Superconduct,regression,0.5,entropy_FusionHeat,0.0,3072063.0
+Superconduct,regression,0.5,wtd_entropy_FusionHeat,0.0,3890459.75
+Superconduct,regression,0.5,wtd_range_FusionHeat,0.465,108567.15625
+Superconduct,regression,0.5,std_FusionHeat,0.0,491387.0
+Superconduct,regression,0.5,mean_ThermalConductivity,0.0,1117918.375
+Superconduct,regression,0.5,wtd_mean_ThermalConductivity,0.0,3841103.0
+Superconduct,regression,0.5,wtd_gmean_ThermalConductivity,0.0,17425772.0
+Superconduct,regression,0.5,entropy_ThermalConductivity,0.035,309290.15625
+Superconduct,regression,0.5,wtd_entropy_ThermalConductivity,0.0,2403473.5
+Superconduct,regression,0.5,range_ThermalConductivity,0.0,96728880.0
+Superconduct,regression,0.5,std_ThermalConductivity,0.0,467037.5625
+Superconduct,regression,0.5,wtd_std_ThermalConductivity,0.0,10672389.0
+Superconduct,regression,0.5,mean_Valence,0.05,128887.859375
+Superconduct,regression,0.5,wtd_mean_Valence,0.0,8450985.0
+Superconduct,regression,0.5,gmean_Valence,0.0,4242168.5
+Superconduct,regression,0.5,wtd_gmean_Valence,0.0,5389596.5
+Superconduct,regression,0.5,wtd_entropy_Valence,0.0,5093112.5
+Superconduct,regression,0.5,wtd_range_Valence,0.0,503857.15625
+Superconduct,regression,0.5,wtd_std_Valence,0.0,430535.59375
+Superconduct,regression,0.25,wtd_mean_atomic_mass,0.0,1054895.0
+Superconduct,regression,0.25,wtd_entropy_atomic_mass,0.0,3695931.0
+Superconduct,regression,0.25,range_atomic_mass,0.0,1055028.875
+Superconduct,regression,0.25,std_atomic_mass,0.0,5676046.5
+Superconduct,regression,0.25,wtd_std_atomic_mass,0.0,636472.375
+Superconduct,regression,0.25,entropy_fie,0.0,496479.15625
+Superconduct,regression,0.25,wtd_entropy_fie,0.01,399665.875
+Superconduct,regression,0.25,wtd_range_fie,0.01,396013.65625
+Superconduct,regression,0.25,entropy_atomic_radius,0.0,331661.46875
+Superconduct,regression,0.25,wtd_entropy_atomic_radius,0.025,316947.875
+Superconduct,regression,0.25,range_atomic_radius,0.0,15778903.0
+Superconduct,regression,0.25,wtd_std_atomic_radius,0.13,253852.25
+Superconduct,regression,0.25,mean_Density,0.0,1012467.6875
+Superconduct,regression,0.25,wtd_mean_Density,0.0,660811.875
+Superconduct,regression,0.25,gmean_Density,0.0,1202179.75
+Superconduct,regression,0.25,wtd_gmean_Density,0.105,164553.578125
+Superconduct,regression,0.25,entropy_Density,0.0,1154628.75
+Superconduct,regression,0.25,wtd_entropy_Density,0.01,481521.90625
+Superconduct,regression,0.25,std_Density,0.0,682897.5
+Superconduct,regression,0.25,wtd_mean_ElectronAffinity,0.005,426799.34375
+Superconduct,regression,0.25,gmean_ElectronAffinity,0.0,481649.3125
+Superconduct,regression,0.25,wtd_gmean_ElectronAffinity,0.0,2255769.5
+Superconduct,regression,0.25,std_ElectronAffinity,0.0,2508736.0
+Superconduct,regression,0.25,wtd_std_ElectronAffinity,0.0,6817665.0
+Superconduct,regression,0.25,entropy_FusionHeat,0.0,3072063.0
+Superconduct,regression,0.25,wtd_entropy_FusionHeat,0.0,3890459.75
+Superconduct,regression,0.25,std_FusionHeat,0.0,491387.0
+Superconduct,regression,0.25,mean_ThermalConductivity,0.0,1117918.375
+Superconduct,regression,0.25,wtd_mean_ThermalConductivity,0.0,3841103.0
+Superconduct,regression,0.25,wtd_gmean_ThermalConductivity,0.0,17425772.0
+Superconduct,regression,0.25,entropy_ThermalConductivity,0.035,309290.15625
+Superconduct,regression,0.25,wtd_entropy_ThermalConductivity,0.0,2403473.5
+Superconduct,regression,0.25,range_ThermalConductivity,0.0,96728880.0
+Superconduct,regression,0.25,std_ThermalConductivity,0.0,467037.5625
+Superconduct,regression,0.25,wtd_std_ThermalConductivity,0.0,10672389.0
+Superconduct,regression,0.25,mean_Valence,0.05,128887.859375
+Superconduct,regression,0.25,wtd_mean_Valence,0.0,8450985.0
+Superconduct,regression,0.25,gmean_Valence,0.0,4242168.5
+Superconduct,regression,0.25,wtd_gmean_Valence,0.0,5389596.5
+Superconduct,regression,0.25,wtd_entropy_Valence,0.0,5093112.5
+Superconduct,regression,0.25,wtd_range_Valence,0.0,503857.15625
+Superconduct,regression,0.25,wtd_std_Valence,0.0,430535.59375
+Superconduct,regression,0.1,wtd_mean_atomic_mass,0.0,1054895.0
+Superconduct,regression,0.1,wtd_entropy_atomic_mass,0.0,3695931.0
+Superconduct,regression,0.1,range_atomic_mass,0.0,1055028.875
+Superconduct,regression,0.1,std_atomic_mass,0.0,5676046.5
+Superconduct,regression,0.1,wtd_std_atomic_mass,0.0,636472.375
+Superconduct,regression,0.1,entropy_fie,0.0,496479.15625
+Superconduct,regression,0.1,wtd_entropy_fie,0.01,399665.875
+Superconduct,regression,0.1,wtd_range_fie,0.01,396013.65625
+Superconduct,regression,0.1,entropy_atomic_radius,0.0,331661.46875
+Superconduct,regression,0.1,wtd_entropy_atomic_radius,0.025,316947.875
+Superconduct,regression,0.1,range_atomic_radius,0.0,15778903.0
+Superconduct,regression,0.1,mean_Density,0.0,1012467.6875
+Superconduct,regression,0.1,wtd_mean_Density,0.0,660811.875
+Superconduct,regression,0.1,gmean_Density,0.0,1202179.75
+Superconduct,regression,0.1,entropy_Density,0.0,1154628.75
+Superconduct,regression,0.1,wtd_entropy_Density,0.01,481521.90625
+Superconduct,regression,0.1,std_Density,0.0,682897.5
+Superconduct,regression,0.1,wtd_mean_ElectronAffinity,0.005,426799.34375
+Superconduct,regression,0.1,gmean_ElectronAffinity,0.0,481649.3125
+Superconduct,regression,0.1,wtd_gmean_ElectronAffinity,0.0,2255769.5
+Superconduct,regression,0.1,std_ElectronAffinity,0.0,2508736.0
+Superconduct,regression,0.1,wtd_std_ElectronAffinity,0.0,6817665.0
+Superconduct,regression,0.1,entropy_FusionHeat,0.0,3072063.0
+Superconduct,regression,0.1,wtd_entropy_FusionHeat,0.0,3890459.75
+Superconduct,regression,0.1,std_FusionHeat,0.0,491387.0
+Superconduct,regression,0.1,mean_ThermalConductivity,0.0,1117918.375
+Superconduct,regression,0.1,wtd_mean_ThermalConductivity,0.0,3841103.0
+Superconduct,regression,0.1,wtd_gmean_ThermalConductivity,0.0,17425772.0
+Superconduct,regression,0.1,entropy_ThermalConductivity,0.035,309290.15625
+Superconduct,regression,0.1,wtd_entropy_ThermalConductivity,0.0,2403473.5
+Superconduct,regression,0.1,range_ThermalConductivity,0.0,96728880.0
+Superconduct,regression,0.1,std_ThermalConductivity,0.0,467037.5625
+Superconduct,regression,0.1,wtd_std_ThermalConductivity,0.0,10672389.0
+Superconduct,regression,0.1,mean_Valence,0.05,128887.859375
+Superconduct,regression,0.1,wtd_mean_Valence,0.0,8450985.0
+Superconduct,regression,0.1,gmean_Valence,0.0,4242168.5
+Superconduct,regression,0.1,wtd_gmean_Valence,0.0,5389596.5
+Superconduct,regression,0.1,wtd_entropy_Valence,0.0,5093112.5
+Superconduct,regression,0.1,wtd_range_Valence,0.0,503857.15625
+Superconduct,regression,0.1,wtd_std_Valence,0.0,430535.59375
+US Crime,regression,1.0,state,0.02,11.393877983093262
+US Crime,regression,1.0,county,0.22,6.009767055511475
+US Crime,regression,1.0,community,0.585,3.756970167160034
+US Crime,regression,1.0,fold,0.94,0.0
+US Crime,regression,1.0,population,0.785,0.0
+US Crime,regression,1.0,householdsize,0.865,0.2052101641893386
+US Crime,regression,1.0,racepctblack,0.0,31.404541015625
+US Crime,regression,1.0,racePctWhite,0.0,42.93627548217773
+US Crime,regression,1.0,racePctAsian,0.78,0.3557595312595367
+US Crime,regression,1.0,racePctHisp,0.235,3.2037289142608643
+US Crime,regression,1.0,agePct12t21,0.915,0.1076771467924118
+US Crime,regression,1.0,agePct12t29,0.85,0.2154866904020309
+US Crime,regression,1.0,agePct16t24,0.93,0.0553905107080936
+US Crime,regression,1.0,agePct65up,0.935,0.0508909970521926
+US Crime,regression,1.0,numbUrban,0.145,1.7180109024047852
+US Crime,regression,1.0,pctUrban,0.36,0.0
+US Crime,regression,1.0,medIncome,0.82,0.0
+US Crime,regression,1.0,pctWWage,0.72,1.0044021606445312
+US Crime,regression,1.0,pctWFarmSelf,0.995,0.0
+US Crime,regression,1.0,pctWInvInc,0.005,15.947360038757324
+US Crime,regression,1.0,pctWSocSec,0.8,0.4280089437961578
+US Crime,regression,1.0,pctWPubAsst,0.915,0.0
+US Crime,regression,1.0,pctWRetire,0.98,0.0
+US Crime,regression,1.0,medFamInc,0.82,0.0
+US Crime,regression,1.0,perCapInc,0.82,0.0
+US Crime,regression,1.0,whitePerCap,0.44,2.1342320442199707
+US Crime,regression,1.0,blackPerCap,0.89,1.0101571083068848
+US Crime,regression,1.0,indianPerCap,0.985,0.0
+US Crime,regression,1.0,AsianPerCap,0.995,0.0
+US Crime,regression,1.0,OtherPerCap,0.965,0.1706757247447967
+US Crime,regression,1.0,HispPerCap,0.975,0.0633881017565727
+US Crime,regression,1.0,NumUnderPov,0.605,0.1188903450965881
+US Crime,regression,1.0,PctPopUnderPov,0.05,7.363987445831299
+US Crime,regression,1.0,PctLess9thGrade,0.905,0.0
+US Crime,regression,1.0,PctNotHSGrad,0.235,3.83368730545044
+US Crime,regression,1.0,PctBSorMore,0.81,0.4761099815368652
+US Crime,regression,1.0,PctUnemployed,0.92,0.1513928472995758
+US Crime,regression,1.0,PctEmploy,0.905,0.3334682881832123
+US Crime,regression,1.0,PctEmplManu,0.86,1.7130628824234009
+US Crime,regression,1.0,PctEmplProfServ,0.9,1.133313775062561
+US Crime,regression,1.0,PctOccupManu,0.545,2.067354679107666
+US Crime,regression,1.0,PctOccupMgmtProf,0.935,0.0
+US Crime,regression,1.0,MalePctDivorce,0.82,0.9057685732841492
+US Crime,regression,1.0,MalePctNevMarr,0.945,0.0
+US Crime,regression,1.0,FemalePctDiv,0.0,24.233871459960938
+US Crime,regression,1.0,TotalPctDiv,0.0,27.44188690185547
+US Crime,regression,1.0,PersPerFam,0.84,0.0
+US Crime,regression,1.0,PctFam2Par,0.0,19.7436466217041
+US Crime,regression,1.0,PctKids2Par,0.0,239.9512939453125
+US Crime,regression,1.0,PctYoungKids2Par,0.92,0.3987638354301452
+US Crime,regression,1.0,PctTeen2Par,0.95,0.0
+US Crime,regression,1.0,PctWorkMomYoungKids,0.655,3.612067937850952
+US Crime,regression,1.0,PctWorkMom,0.985,0.1019104197621345
+US Crime,regression,1.0,NumIlleg,0.0,81.1219482421875
+US Crime,regression,1.0,PctIlleg,0.0,266.3781433105469
+US Crime,regression,1.0,NumImmig,0.615,0.0
+US Crime,regression,1.0,PctImmigRecent,0.935,0.3860706686973572
+US Crime,regression,1.0,PctImmigRec5,0.895,0.4804293513298034
+US Crime,regression,1.0,PctImmigRec8,0.76,1.2236213684082031
+US Crime,regression,1.0,PctImmigRec10,0.825,1.0147680044174194
+US Crime,regression,1.0,PctRecentImmig,0.755,0.0
+US Crime,regression,1.0,PctRecImmig5,0.685,0.0
+US Crime,regression,1.0,PctRecImmig8,0.6,0.0
+US Crime,regression,1.0,PctRecImmig10,0.705,0.0
+US Crime,regression,1.0,PctSpeakEnglOnly,0.795,0.2331321090459823
+US Crime,regression,1.0,PctNotSpeakEnglWell,0.765,0.1388718038797378
+US Crime,regression,1.0,PctLargHouseFam,0.875,0.0
+US Crime,regression,1.0,PctLargHouseOccup,0.845,0.0
+US Crime,regression,1.0,PersPerOccupHous,0.655,0.4743506610393524
+US Crime,regression,1.0,PersPerOwnOccHous,0.74,0.8183517456054688
+US Crime,regression,1.0,PersPerRentOccHous,0.94,0.0528726801276207
+US Crime,regression,1.0,PctPersOwnOccup,0.9,0.0
+US Crime,regression,1.0,PctPersDenseHous,0.0,18.644079208374023
+US Crime,regression,1.0,PctHousLess3BR,0.08,10.183262825012209
+US Crime,regression,1.0,MedNumBR,0.11,0.0
+US Crime,regression,1.0,HousVacant,0.12,5.295219421386719
+US Crime,regression,1.0,PctHousOccup,0.5,3.5748581886291504
+US Crime,regression,1.0,PctHousOwnOcc,0.905,0.0
+US Crime,regression,1.0,PctVacantBoarded,0.765,1.5515916347503662
+US Crime,regression,1.0,PctVacMore6Mos,0.985,0.0
+US Crime,regression,1.0,MedYrHousBuilt,0.955,0.0
+US Crime,regression,1.0,PctHousNoPhone,0.63,1.5586163997650146
+US Crime,regression,1.0,PctWOFullPlumb,0.88,1.2909877300262451
+US Crime,regression,1.0,OwnOccLowQuart,0.85,0.0815386399626731
+US Crime,regression,1.0,OwnOccMedVal,0.635,0.0
+US Crime,regression,1.0,OwnOccHiQuart,0.81,0.0
+US Crime,regression,1.0,RentLowQ,0.895,0.0
+US Crime,regression,1.0,RentMedian,0.685,0.4753486514091491
+US Crime,regression,1.0,RentHighQ,0.695,0.3449693322181701
+US Crime,regression,1.0,MedRent,0.905,0.0
+US Crime,regression,1.0,MedRentPctHousInc,0.955,0.3657269775867462
+US Crime,regression,1.0,MedOwnCostPctInc,0.9,1.0083305835723877
+US Crime,regression,1.0,MedOwnCostPctIncNoMtg,0.975,0.0918001905083656
+US Crime,regression,1.0,NumInShelters,0.665,0.0
+US Crime,regression,1.0,NumStreet,0.0,21.017108917236328
+US Crime,regression,1.0,PctForeignBorn,0.83,0.0
+US Crime,regression,1.0,PctBornSameState,0.575,3.3515896797180176
+US Crime,regression,1.0,PctSameHouse85,0.955,0.0
+US Crime,regression,1.0,PctSameCity85,0.975,0.0
+US Crime,regression,1.0,PctSameState85,0.955,0.3097558617591858
+US Crime,regression,1.0,LemasSwornFT,0.28,0.0
+US Crime,regression,1.0,LemasSwFTPerPop,0.355,0.650087296962738
+US Crime,regression,1.0,LemasSwFTFieldOps,0.235,0.0
+US Crime,regression,1.0,LemasSwFTFieldPerPop,0.535,0.1299842596054077
+US Crime,regression,1.0,LemasTotalReq,0.46,0.0
+US Crime,regression,1.0,LemasTotReqPerPop,0.48,0.99432373046875
+US Crime,regression,1.0,PolicReqPerOffic,0.245,3.445285558700561
+US Crime,regression,1.0,PolicPerPop,0.0,0.0
+US Crime,regression,1.0,RacialMatchCommPol,0.5,0.9962252974510192
+US Crime,regression,1.0,PctPolicWhite,0.71,0.0
+US Crime,regression,1.0,PctPolicBlack,0.525,0.6822229623794556
+US Crime,regression,1.0,PctPolicHisp,0.56,0.0
+US Crime,regression,1.0,PctPolicAsian,0.595,0.0
+US Crime,regression,1.0,PctPolicMinor,0.61,0.0
+US Crime,regression,1.0,OfficAssgnDrugUnits,0.565,0.0
+US Crime,regression,1.0,NumKindsDrugsSeiz,0.69,0.0
+US Crime,regression,1.0,PolicAveOTWorked,0.72,0.590294599533081
+US Crime,regression,1.0,LandArea,0.93,0.0
+US Crime,regression,1.0,PopDens,0.04,15.437313079833984
+US Crime,regression,1.0,PctUsePubTrans,0.895,0.2711021304130554
+US Crime,regression,1.0,PolicCars,0.6,0.0
+US Crime,regression,1.0,PolicOperBudg,0.43,0.0
+US Crime,regression,1.0,LemasPctPolicOnPatr,0.785,0.0
+US Crime,regression,1.0,LemasGangUnitDeploy,0.215,0.0
+US Crime,regression,1.0,LemasPctOfficDrugUn,0.365,0.6169915199279785
+US Crime,regression,1.0,PolicBudgPerPop,0.61,0.0
+US Crime,regression,0.75,state,0.02,11.393877983093262
+US Crime,regression,0.75,county,0.22,6.009767055511475
+US Crime,regression,0.75,community,0.585,3.756970167160034
+US Crime,regression,0.75,racepctblack,0.0,31.404541015625
+US Crime,regression,0.75,racePctWhite,0.0,42.93627548217773
+US Crime,regression,0.75,racePctHisp,0.235,3.2037289142608643
+US Crime,regression,0.75,numbUrban,0.145,1.7180109024047852
+US Crime,regression,0.75,pctUrban,0.36,0.0
+US Crime,regression,0.75,pctWWage,0.72,1.0044021606445312
+US Crime,regression,0.75,pctWInvInc,0.005,15.947360038757324
+US Crime,regression,0.75,whitePerCap,0.44,2.1342320442199707
+US Crime,regression,0.75,NumUnderPov,0.605,0.1188903450965881
+US Crime,regression,0.75,PctPopUnderPov,0.05,7.363987445831299
+US Crime,regression,0.75,PctNotHSGrad,0.235,3.83368730545044
+US Crime,regression,0.75,PctOccupManu,0.545,2.067354679107666
+US Crime,regression,0.75,FemalePctDiv,0.0,24.233871459960938
+US Crime,regression,0.75,TotalPctDiv,0.0,27.44188690185547
+US Crime,regression,0.75,PctFam2Par,0.0,19.7436466217041
+US Crime,regression,0.75,PctKids2Par,0.0,239.9512939453125
+US Crime,regression,0.75,PctWorkMomYoungKids,0.655,3.612067937850952
+US Crime,regression,0.75,NumIlleg,0.0,81.1219482421875
+US Crime,regression,0.75,PctIlleg,0.0,266.3781433105469
+US Crime,regression,0.75,NumImmig,0.615,0.0
+US Crime,regression,0.75,PctRecImmig5,0.685,0.0
+US Crime,regression,0.75,PctRecImmig8,0.6,0.0
+US Crime,regression,0.75,PctRecImmig10,0.705,0.0
+US Crime,regression,0.75,PersPerOccupHous,0.655,0.4743506610393524
+US Crime,regression,0.75,PersPerOwnOccHous,0.74,0.8183517456054688
+US Crime,regression,0.75,PctPersDenseHous,0.0,18.644079208374023
+US Crime,regression,0.75,PctHousLess3BR,0.08,10.183262825012209
+US Crime,regression,0.75,MedNumBR,0.11,0.0
+US Crime,regression,0.75,HousVacant,0.12,5.295219421386719
+US Crime,regression,0.75,PctHousOccup,0.5,3.5748581886291504
+US Crime,regression,0.75,PctHousNoPhone,0.63,1.5586163997650146
+US Crime,regression,0.75,OwnOccMedVal,0.635,0.0
+US Crime,regression,0.75,RentMedian,0.685,0.4753486514091491
+US Crime,regression,0.75,RentHighQ,0.695,0.3449693322181701
+US Crime,regression,0.75,NumInShelters,0.665,0.0
+US Crime,regression,0.75,NumStreet,0.0,21.017108917236328
+US Crime,regression,0.75,PctBornSameState,0.575,3.3515896797180176
+US Crime,regression,0.75,LemasSwornFT,0.28,0.0
+US Crime,regression,0.75,LemasSwFTPerPop,0.355,0.650087296962738
+US Crime,regression,0.75,LemasSwFTFieldOps,0.235,0.0
+US Crime,regression,0.75,LemasSwFTFieldPerPop,0.535,0.1299842596054077
+US Crime,regression,0.75,LemasTotalReq,0.46,0.0
+US Crime,regression,0.75,LemasTotReqPerPop,0.48,0.99432373046875
+US Crime,regression,0.75,PolicReqPerOffic,0.245,3.445285558700561
+US Crime,regression,0.75,PolicPerPop,0.0,0.0
+US Crime,regression,0.75,RacialMatchCommPol,0.5,0.9962252974510192
+US Crime,regression,0.75,PctPolicWhite,0.71,0.0
+US Crime,regression,0.75,PctPolicBlack,0.525,0.6822229623794556
+US Crime,regression,0.75,PctPolicHisp,0.56,0.0
+US Crime,regression,0.75,PctPolicAsian,0.595,0.0
+US Crime,regression,0.75,PctPolicMinor,0.61,0.0
+US Crime,regression,0.75,OfficAssgnDrugUnits,0.565,0.0
+US Crime,regression,0.75,NumKindsDrugsSeiz,0.69,0.0
+US Crime,regression,0.75,PolicAveOTWorked,0.72,0.590294599533081
+US Crime,regression,0.75,PopDens,0.04,15.437313079833984
+US Crime,regression,0.75,PolicCars,0.6,0.0
+US Crime,regression,0.75,PolicOperBudg,0.43,0.0
+US Crime,regression,0.75,LemasGangUnitDeploy,0.215,0.0
+US Crime,regression,0.75,LemasPctOfficDrugUn,0.365,0.6169915199279785
+US Crime,regression,0.75,PolicBudgPerPop,0.61,0.0
+US Crime,regression,0.5,state,0.02,11.393877983093262
+US Crime,regression,0.5,county,0.22,6.009767055511475
+US Crime,regression,0.5,racepctblack,0.0,31.404541015625
+US Crime,regression,0.5,racePctWhite,0.0,42.93627548217773
+US Crime,regression,0.5,racePctHisp,0.235,3.2037289142608643
+US Crime,regression,0.5,numbUrban,0.145,1.7180109024047852
+US Crime,regression,0.5,pctUrban,0.36,0.0
+US Crime,regression,0.5,pctWInvInc,0.005,15.947360038757324
+US Crime,regression,0.5,whitePerCap,0.44,2.1342320442199707
+US Crime,regression,0.5,PctPopUnderPov,0.05,7.363987445831299
+US Crime,regression,0.5,PctNotHSGrad,0.235,3.83368730545044
+US Crime,regression,0.5,FemalePctDiv,0.0,24.233871459960938
+US Crime,regression,0.5,TotalPctDiv,0.0,27.44188690185547
+US Crime,regression,0.5,PctFam2Par,0.0,19.7436466217041
+US Crime,regression,0.5,PctKids2Par,0.0,239.9512939453125
+US Crime,regression,0.5,NumIlleg,0.0,81.1219482421875
+US Crime,regression,0.5,PctIlleg,0.0,266.3781433105469
+US Crime,regression,0.5,PctPersDenseHous,0.0,18.644079208374023
+US Crime,regression,0.5,PctHousLess3BR,0.08,10.183262825012209
+US Crime,regression,0.5,MedNumBR,0.11,0.0
+US Crime,regression,0.5,HousVacant,0.12,5.295219421386719
+US Crime,regression,0.5,PctHousOccup,0.5,3.5748581886291504
+US Crime,regression,0.5,NumStreet,0.0,21.017108917236328
+US Crime,regression,0.5,LemasSwornFT,0.28,0.0
+US Crime,regression,0.5,LemasSwFTPerPop,0.355,0.650087296962738
+US Crime,regression,0.5,LemasSwFTFieldOps,0.235,0.0
+US Crime,regression,0.5,LemasTotalReq,0.46,0.0
+US Crime,regression,0.5,LemasTotReqPerPop,0.48,0.99432373046875
+US Crime,regression,0.5,PolicReqPerOffic,0.245,3.445285558700561
+US Crime,regression,0.5,PolicPerPop,0.0,0.0
+US Crime,regression,0.5,RacialMatchCommPol,0.5,0.9962252974510192
+US Crime,regression,0.5,PopDens,0.04,15.437313079833984
+US Crime,regression,0.5,PolicOperBudg,0.43,0.0
+US Crime,regression,0.5,LemasGangUnitDeploy,0.215,0.0
+US Crime,regression,0.5,LemasPctOfficDrugUn,0.365,0.6169915199279785
+US Crime,regression,0.25,state,0.02,11.393877983093262
+US Crime,regression,0.25,county,0.22,6.009767055511475
+US Crime,regression,0.25,racepctblack,0.0,31.404541015625
+US Crime,regression,0.25,racePctWhite,0.0,42.93627548217773
+US Crime,regression,0.25,racePctHisp,0.235,3.2037289142608643
+US Crime,regression,0.25,numbUrban,0.145,1.7180109024047852
+US Crime,regression,0.25,pctWInvInc,0.005,15.947360038757324
+US Crime,regression,0.25,PctPopUnderPov,0.05,7.363987445831299
+US Crime,regression,0.25,PctNotHSGrad,0.235,3.83368730545044
+US Crime,regression,0.25,FemalePctDiv,0.0,24.233871459960938
+US Crime,regression,0.25,TotalPctDiv,0.0,27.44188690185547
+US Crime,regression,0.25,PctFam2Par,0.0,19.7436466217041
+US Crime,regression,0.25,PctKids2Par,0.0,239.9512939453125
+US Crime,regression,0.25,NumIlleg,0.0,81.1219482421875
+US Crime,regression,0.25,PctIlleg,0.0,266.3781433105469
+US Crime,regression,0.25,PctPersDenseHous,0.0,18.644079208374023
+US Crime,regression,0.25,PctHousLess3BR,0.08,10.183262825012209
+US Crime,regression,0.25,MedNumBR,0.11,0.0
+US Crime,regression,0.25,HousVacant,0.12,5.295219421386719
+US Crime,regression,0.25,NumStreet,0.0,21.017108917236328
+US Crime,regression,0.25,LemasSwFTFieldOps,0.235,0.0
+US Crime,regression,0.25,PolicReqPerOffic,0.245,3.445285558700561
+US Crime,regression,0.25,PolicPerPop,0.0,0.0
+US Crime,regression,0.25,PopDens,0.04,15.437313079833984
+US Crime,regression,0.25,LemasGangUnitDeploy,0.215,0.0
+US Crime,regression,0.1,state,0.02,11.393877983093262
+US Crime,regression,0.1,racepctblack,0.0,31.404541015625
+US Crime,regression,0.1,racePctWhite,0.0,42.93627548217773
+US Crime,regression,0.1,pctWInvInc,0.005,15.947360038757324
+US Crime,regression,0.1,PctPopUnderPov,0.05,7.363987445831299
+US Crime,regression,0.1,FemalePctDiv,0.0,24.233871459960938
+US Crime,regression,0.1,TotalPctDiv,0.0,27.44188690185547
+US Crime,regression,0.1,PctFam2Par,0.0,19.7436466217041
+US Crime,regression,0.1,PctKids2Par,0.0,239.9512939453125
+US Crime,regression,0.1,NumIlleg,0.0,81.1219482421875
+US Crime,regression,0.1,PctIlleg,0.0,266.3781433105469
+US Crime,regression,0.1,PctPersDenseHous,0.0,18.644079208374023
+US Crime,regression,0.1,PctHousLess3BR,0.08,10.183262825012209
+US Crime,regression,0.1,NumStreet,0.0,21.017108917236328
+US Crime,regression,0.1,PolicPerPop,0.0,0.0
+US Crime,regression,0.1,PopDens,0.04,15.437313079833984

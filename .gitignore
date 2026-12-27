@@ -16,3 +16,10 @@ venv/
 data/
 openml/
 .cache/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/

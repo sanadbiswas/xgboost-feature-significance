@@ -1,0 +1,14 @@
+{
+  "dataset": "Jannis",
+  "task": "classification",
+  "model": "Random Forest",
+  "subset_signature": "3cb5ded8232f",
+  "validation_score": 0.8693442929908533,
+  "best_params": {
+    "n_estimators": 576,
+    "max_depth": 26,
+    "min_samples_split": 3,
+    "min_samples_leaf": 2,
+    "max_features": 0.4620930185212579
+  }
+}

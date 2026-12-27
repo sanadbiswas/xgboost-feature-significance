@@ -1,0 +1,19 @@
+{
+  "dataset": "Credit Default",
+  "task": "classification",
+  "model": "LightGBM",
+  "subset_signature": "1e19e354ee18",
+  "validation_score": 0.7775147311173858,
+  "best_params": {
+    "learning_rate": 0.012773881371944972,
+    "n_estimators": 388,
+    "max_depth": 6,
+    "num_leaves": 16,
+    "subsample": 0.531477153557812,
+    "colsample_bytree": 0.7879272731355436,
+    "min_child_samples": 17,
+    "reg_alpha": 1.1339028765117125,
+    "reg_lambda": 0.2635413221387917,
+    "subsample_freq": 1
+  }
+}

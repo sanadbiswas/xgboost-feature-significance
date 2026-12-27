@@ -1,0 +1,19 @@
+{
+  "dataset": "Higgs",
+  "task": "classification",
+  "model": "LightGBM",
+  "subset_signature": "4990ac5b2237",
+  "validation_score": 0.8183838464105627,
+  "best_params": {
+    "learning_rate": 0.09925511633135956,
+    "n_estimators": 249,
+    "max_depth": 8,
+    "num_leaves": 57,
+    "subsample": 0.6659540247584905,
+    "colsample_bytree": 0.9964955608467109,
+    "min_child_samples": 43,
+    "reg_alpha": 1.2060053703852718,
+    "reg_lambda": 1.3269440403402641,
+    "subsample_freq": 1
+  }
+}

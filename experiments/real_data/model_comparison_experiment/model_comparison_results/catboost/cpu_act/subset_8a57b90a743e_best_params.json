@@ -1,0 +1,15 @@
+{
+  "dataset": "CPU ACT",
+  "task": "regression",
+  "model": "CatBoost",
+  "subset_signature": "8a57b90a743e",
+  "validation_score": 0.97484212420303,
+  "best_params": {
+    "learning_rate": 0.09098494703510439,
+    "iterations": 578,
+    "depth": 4,
+    "l2_leaf_reg": 7.267406437629903,
+    "random_strength": 1.8210679069894589,
+    "border_count": 254
+  }
+}

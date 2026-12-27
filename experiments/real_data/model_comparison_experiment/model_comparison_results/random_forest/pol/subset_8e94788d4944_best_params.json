@@ -1,0 +1,14 @@
+{
+  "dataset": "POL",
+  "task": "regression",
+  "model": "Random Forest",
+  "subset_signature": "8e94788d4944",
+  "validation_score": 0.9876224598015588,
+  "best_params": {
+    "n_estimators": 697,
+    "max_depth": 21,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.5521182328791175
+  }
+}

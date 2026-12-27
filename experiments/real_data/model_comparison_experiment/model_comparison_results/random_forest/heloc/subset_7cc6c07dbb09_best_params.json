@@ -1,0 +1,14 @@
+{
+  "dataset": "HELOC",
+  "task": "classification",
+  "model": "Random Forest",
+  "subset_signature": "7cc6c07dbb09",
+  "validation_score": 0.797518,
+  "best_params": {
+    "n_estimators": 453,
+    "max_depth": 12,
+    "min_samples_split": 6,
+    "min_samples_leaf": 6,
+    "max_features": 0.3437839546897066
+  }
+}

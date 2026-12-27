@@ -1,0 +1,17 @@
+{
+  "dataset": "Road Safety",
+  "task": "classification",
+  "model": "TabTransformer",
+  "subset_signature": "6d79cbb920d7",
+  "validation_score": 0.8927955577043025,
+  "best_params": {
+    "heads": 2,
+    "dim": 64,
+    "lr": 0.0002537394187425168,
+    "depth": 4,
+    "dropout": 0.14303290800689925,
+    "weight_decay": 3.2846032110402347e-06,
+    "batch_size": 1024
+  },
+  "final_epochs": 118
+}

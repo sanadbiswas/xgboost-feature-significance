@@ -1,0 +1,19 @@
+{
+  "dataset": "Covertype",
+  "task": "classification",
+  "model": "LightGBM",
+  "subset_signature": "466edf77afc0",
+  "validation_score": 0.9918807051371276,
+  "best_params": {
+    "learning_rate": 0.07594934621761448,
+    "n_estimators": 245,
+    "max_depth": 8,
+    "num_leaves": 50,
+    "subsample": 0.5085107027146585,
+    "colsample_bytree": 0.9547371826822155,
+    "min_child_samples": 25,
+    "reg_alpha": 1.5865470123024946e-05,
+    "reg_lambda": 2.2934189130208257e-05,
+    "subsample_freq": 1
+  }
+}

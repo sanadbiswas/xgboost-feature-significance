@@ -1,0 +1,15 @@
+{
+  "dataset": "SAT11 HAND",
+  "task": "regression",
+  "model": "CatBoost",
+  "subset_signature": "073afca23d2a",
+  "validation_score": 0.7833935385126246,
+  "best_params": {
+    "learning_rate": 0.09833514004874983,
+    "iterations": 540,
+    "depth": 8,
+    "l2_leaf_reg": 7.270925943439107,
+    "random_strength": 0.3447637593946669,
+    "border_count": 254
+  }
+}

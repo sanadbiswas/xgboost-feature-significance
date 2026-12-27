@@ -1,0 +1,15 @@
+{
+  "dataset": "Jannis",
+  "task": "classification",
+  "model": "CatBoost",
+  "subset_signature": "3cb5ded8232f",
+  "validation_score": 0.8807458001860619,
+  "best_params": {
+    "learning_rate": 0.07903139137251908,
+    "iterations": 549,
+    "depth": 8,
+    "l2_leaf_reg": 3.5380842580104157,
+    "random_strength": 1.3657153588018998,
+    "border_count": 254
+  }
+}

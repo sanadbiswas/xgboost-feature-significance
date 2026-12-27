@@ -1,0 +1,15 @@
+{
+  "dataset": "US Crime",
+  "task": "regression",
+  "model": "CatBoost",
+  "subset_signature": "0f21af7c601e",
+  "validation_score": 0.6568251955538655,
+  "best_params": {
+    "learning_rate": 0.06006234384489074,
+    "iterations": 598,
+    "depth": 6,
+    "l2_leaf_reg": 8.535615356511467,
+    "random_strength": 1.2947338660681722,
+    "border_count": 64
+  }
+}

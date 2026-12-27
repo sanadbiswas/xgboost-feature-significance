@@ -1,0 +1,14 @@
+{
+  "dataset": "Road Safety",
+  "task": "classification",
+  "model": "Random Forest",
+  "subset_signature": "ebb59a00b7c7",
+  "validation_score": 0.8802706918268156,
+  "best_params": {
+    "n_estimators": 692,
+    "max_depth": 28,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.3046450420594901
+  }
+}

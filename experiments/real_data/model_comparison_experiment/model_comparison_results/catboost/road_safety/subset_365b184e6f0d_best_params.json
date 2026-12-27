@@ -1,0 +1,15 @@
+{
+  "dataset": "Road Safety",
+  "task": "classification",
+  "model": "CatBoost",
+  "subset_signature": "365b184e6f0d",
+  "validation_score": 0.8800575534467863,
+  "best_params": {
+    "learning_rate": 0.08884459720632974,
+    "iterations": 600,
+    "depth": 8,
+    "l2_leaf_reg": 4.212294785930646,
+    "random_strength": 1.257934667033672,
+    "border_count": 254
+  }
+}

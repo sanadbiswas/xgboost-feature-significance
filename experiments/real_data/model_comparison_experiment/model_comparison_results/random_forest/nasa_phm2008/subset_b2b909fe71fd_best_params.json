@@ -1,0 +1,14 @@
+{
+  "dataset": "NASA PHM2008",
+  "task": "regression",
+  "model": "Random Forest",
+  "subset_signature": "b2b909fe71fd",
+  "validation_score": 0.6386125724802268,
+  "best_params": {
+    "n_estimators": 491,
+    "max_depth": 29,
+    "min_samples_split": 3,
+    "min_samples_leaf": 6,
+    "max_features": 0.3040787878489477
+  }
+}

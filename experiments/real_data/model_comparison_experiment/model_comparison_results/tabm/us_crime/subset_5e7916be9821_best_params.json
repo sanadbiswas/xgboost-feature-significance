@@ -1,0 +1,15 @@
+{
+  "dataset": "US Crime",
+  "task": "regression",
+  "model": "TabM",
+  "subset_signature": "5e7916be9821",
+  "validation_score": 0.6258909702301025,
+  "best_params": {
+    "n_blocks": 4,
+    "d_block": 720,
+    "lr": 0.0008423061296645252,
+    "weight_decay": 4.685930141883694e-06,
+    "batch_size": 256
+  },
+  "final_epochs": 24
+}

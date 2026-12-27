@@ -1,0 +1,19 @@
+{
+  "dataset": "SAT11 HAND",
+  "task": "regression",
+  "model": "LightGBM",
+  "subset_signature": "473e47959f98",
+  "validation_score": 0.7650925889308775,
+  "best_params": {
+    "learning_rate": 0.08041582007514339,
+    "n_estimators": 365,
+    "max_depth": 7,
+    "num_leaves": 38,
+    "subsample": 0.8224635579673745,
+    "colsample_bytree": 0.6741844353500962,
+    "min_child_samples": 11,
+    "reg_alpha": 0.0011426080995634745,
+    "reg_lambda": 0.12226753865520205,
+    "subsample_freq": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "POL",
+  "task": "regression",
+  "model": "TabM",
+  "subset_signature": "c63b03c664aa",
+  "validation_score": 0.9782719612121582,
+  "best_params": {
+    "n_blocks": 3,
+    "d_block": 768,
+    "lr": 0.004392760950584321,
+    "weight_decay": 6.233155038573846e-06,
+    "batch_size": 256
+  },
+  "final_epochs": 42
+}
