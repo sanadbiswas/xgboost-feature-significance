@@ -1,4 +1,4 @@
-"""Check generated data shapes and deterministic seeds without model fitting."""
+"""Tests for deterministic simulation data generation and output invariants."""
 import numpy as np
 import pandas as pd
 import pytest
