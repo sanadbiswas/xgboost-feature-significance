@@ -1,4 +1,4 @@
-"""Make the existing research scripts importable without changing their layout."""
+"""Configure import paths for the simulation and real-data research modules."""
 from pathlib import Path
 import sys
 
