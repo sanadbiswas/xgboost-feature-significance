@@ -58,13 +58,13 @@ def binary_linear(n: int, seed: int):
 
 def binary_nonlinear(n: int, seed: int):
     """S2 / Table 2: non-linear X-Y association, binary Y, independent
-    features. X2 drawn directly from a positive-support LogNormal
+    distribution so that log(X2) is defined.
     distribution (the corrected approach) instead of abs(normal).
         P(Y=1) = sigmoid(0.8*X1^2 + 0.6*log(X2) + 0.7*sin(X3) + eps)
     """
     rng = np.random.default_rng(seed)
     x1 = rng.normal(0, 1, n)
-    x2 = rng.lognormal(mean=0.0, sigma=1.0, size=n)  # corrected
+    x2 = rng.lognormal(mean=0.0, sigma=1.0, size=n)
     x3 = rng.normal(0, 1, n)
     x4 = rng.normal(0, 1, n)
     x5 = rng.normal(0, 1, n)
