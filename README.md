@@ -6,12 +6,18 @@
 
 **p-values for XGBoost and LightGBM feature importance.**
 
+Code, results and library for the paper
+
+> **A Target-Permutation Significance Test for Feature Importance in Gradient-Boosted Trees:
+> Evidence from XGBoost and LightGBM**
+> Sanad Biswas, Kasun Abeyratne, Ram Kishore Mukherjee, Gihara N. Wickramatunge, Riaj Mahmud
+
 Gradient-boosting models rank features, but a ranking does not say which features carry real
 signal and which are noise that happened to get split on. This library attaches an empirical
 p-value to every feature's Total Gain using a target-permutation test, and ships a
 scikit-learn selector that keeps the features that pass.
 
-The repository also contains the complete experiments behind the accompanying paper:
+The repository also contains the complete experiments behind the paper:
 13 simulation studies and a 12-dataset, 6-model benchmark, with code and results.
 
 ## How it works
@@ -146,7 +152,8 @@ experiments/
     xgb_experiment/             significance test and XGBoost evaluation on 12 datasets
     model_comparison_experiment/  LightGBM, CatBoost, Random Forest, TabM, TabTransformer
 scripts/build_report_tables.py  rebuilds reports/tables from saved outputs
-reports/                        summary tables and results write-up
+scripts/make_paper_figures.py   redraws the paper's figures into reports/figures
+reports/                        summary tables, figures and results write-up
 ```
 
 ## Reproducing the paper
@@ -157,6 +164,7 @@ cd xgboost-feature-significance
 pip install -e ".[dev]"
 make test            # unit tests
 make tables          # rebuild reports/tables from the saved results (seconds, no training)
+make figures         # redraw the paper's figures from the saved results (needs matplotlib)
 ```
 
 Re-running the experiments themselves is described in
@@ -173,9 +181,20 @@ neural models and take hours.
 
 ## Citation
 
-Citation information will be added when the manuscript is publicly available. The method
-extends the target-permutation test introduced for neural networks in
-[Biswas et al., *Electronics* 2025](https://doi.org/10.3390/electronics14030571).
+If you use this code, please cite the paper:
+
+> S. Biswas, K. Abeyratne, R. K. Mukherjee, G. N. Wickramatunge, and R. Mahmud.
+> *A Target-Permutation Significance Test for Feature Importance in Gradient-Boosted Trees:
+> Evidence from XGBoost and LightGBM.* Manuscript, 2026.
+
+The test was introduced for neural networks in two earlier papers:
+
+- S. Biswas, N. Grundlingh, J. Boardman, J. White, and L. Le. Target Permutation for Feature
+  Significance and Applications in Neural Networks. *ICMLA 2024*, pp. 1115-1120.
+  [doi:10.1109/ICMLA61862.2024.00170](https://doi.org/10.1109/ICMLA61862.2024.00170)
+- S. Biswas, N. Grundlingh, J. Boardman, J. White, and L. Le. A Target Permutation Test for
+  Statistical Significance of Feature Importance in Differentiable Models. *Electronics* 14(3), 571, 2025.
+  [doi:10.3390/electronics14030571](https://doi.org/10.3390/electronics14030571)
 
 ## License
 
