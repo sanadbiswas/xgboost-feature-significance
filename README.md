@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-**p-values for XGBoost and LightGBM feature importance.**
+**Separate real signal from noise in XGBoost and LightGBM feature importance.**
 
 Code, results and library for the paper
 
