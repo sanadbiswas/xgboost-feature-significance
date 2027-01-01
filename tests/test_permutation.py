@@ -70,7 +70,11 @@ def test_detects_signal_and_not_noise(task):
     assert {"x1", "x2", "x3"} <= set(res.selected_features(0.05))
     frame = res.to_frame()
     assert list(frame.columns) == [
-        "feature", "observed_total_gain", "null_mean_total_gain", "null_q95_total_gain", "p_value",
+        "feature",
+        "observed_total_gain",
+        "null_mean_total_gain",
+        "null_q95_total_gain",
+        "p_value",
     ]
     assert frame["p_value"].between(0, 1).all()
 
@@ -110,8 +114,9 @@ def test_selector_in_pipeline():
     Xt = sel.fit_transform(X, y)
     assert 3 <= Xt.shape[1] <= 5
     assert {"x1", "x2", "x3"} <= set(sel.get_feature_names_out())
-    pipe = make_pipeline(TargetPermutationSelector(alpha=0.05, params=FAST, n_permutations=20),
-                         LogisticRegression())
+    pipe = make_pipeline(
+        TargetPermutationSelector(alpha=0.05, params=FAST, n_permutations=20), LogisticRegression()
+    )
     assert pipe.fit(X, y).score(X, y) > 0.8
 
 

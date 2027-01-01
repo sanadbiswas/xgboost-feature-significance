@@ -1,7 +1,8 @@
 """Command line: p-values for every feature of a CSV or Parquet file.
 
-    xgb-significance --data train.csv --target churned --out pvalues.csv
+xgb-significance --data train.csv --target churned --out pvalues.csv
 """
+
 from __future__ import annotations
 
 import argparse
@@ -30,8 +31,12 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--permutations", type=int, default=200, help="Number of target permutations B.")
     p.add_argument("--alpha", type=float, default=0.10, help="Threshold for the 'selected' column.")
     p.add_argument("--correction", default="none", choices=["none", "plus_one"])
-    p.add_argument("--preset", default="simulation", choices=["simulation", "real_data"],
-                   help="Significance-model settings from the paper (real_data: XGBoost only).")
+    p.add_argument(
+        "--preset",
+        default="simulation",
+        choices=["simulation", "real_data"],
+        help="Significance-model settings from the paper (real_data: XGBoost only).",
+    )
     p.add_argument("--drop", nargs="*", default=[], help="Columns to exclude (IDs, leakage).")
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--out", type=Path, default=None, help="Write the result table to this CSV.")
@@ -68,8 +73,10 @@ def main(argv: list[str] | None = None) -> int:
     )
     table = result.to_frame()
     table["selected"] = table["p_value"] <= args.alpha
-    print(f"\ntask={result.task}  backend={result.backend}  B={result.n_permutations}  "
-          f"selected {int(table['selected'].sum())}/{len(table)} features at alpha={args.alpha}\n")
+    print(
+        f"\ntask={result.task}  backend={result.backend}  B={result.n_permutations}  "
+        f"selected {int(table['selected'].sum())}/{len(table)} features at alpha={args.alpha}\n"
+    )
     print(table.to_string(index=False))
     if args.out is not None:
         args.out.parent.mkdir(parents=True, exist_ok=True)

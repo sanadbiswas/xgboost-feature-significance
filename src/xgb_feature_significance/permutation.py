@@ -22,6 +22,7 @@ test of a feature's unique contribution given the other features, and it is not
 evidence of a causal effect. A noise feature that is strongly correlated with
 real predictors can be flagged (see the rho = 0.9 simulation in the paper).
 """
+
 from __future__ import annotations
 
 from dataclasses import dataclass, field
@@ -109,9 +110,7 @@ def infer_task(y) -> str:
     return "regression"
 
 
-def empirical_p_values(
-    observed: np.ndarray, null: np.ndarray, correction: Correction = "none"
-) -> np.ndarray:
+def empirical_p_values(observed: np.ndarray, null: np.ndarray, correction: Correction = "none") -> np.ndarray:
     """Compute per-feature p-values from observed statistics and a (B, p) null array.
 
     ``"none"``      p = #{null >= observed} / B
@@ -178,9 +177,7 @@ class TargetPermutationResult:
 
     def recompute_p_values(self, correction: Correction) -> pd.Series:
         """p-values under another correction, from the stored null (no refitting)."""
-        values = empirical_p_values(
-            self.observed_importance.to_numpy(), self.null_importance, correction
-        )
+        values = empirical_p_values(self.observed_importance.to_numpy(), self.null_importance, correction)
         return pd.Series(values, index=self.feature_names, dtype=float)
 
 
@@ -233,9 +230,7 @@ def _total_gain(backend: Backend, model, feature_names: list[str]) -> np.ndarray
     if backend == "xgboost":
         raw = model.get_booster().get_score(importance_type="total_gain")
         # Features that are never used in a split are absent from the dict: gain 0.
-        return np.array(
-            [float(raw.get(f, raw.get(f"f{j}", 0.0))) for j, f in enumerate(feature_names)]
-        )
+        return np.array([float(raw.get(f, raw.get(f"f{j}", 0.0))) for j, f in enumerate(feature_names)])
     values = model.booster_.feature_importance(importance_type="gain")
     return np.asarray(values, dtype=float)
 

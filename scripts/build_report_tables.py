@@ -5,6 +5,7 @@ model's own all-feature (alpha = 1.00) result on the same dataset.
 
     python scripts/build_report_tables.py
 """
+
 from __future__ import annotations
 
 from pathlib import Path
@@ -54,26 +55,39 @@ def main() -> None:
     pruned = df[df["alpha"] < 1.0]
     for alpha, block in pruned.groupby("alpha"):
         wide = block.pivot_table(
-            index=["task", "dataset", "n_total_features", "n_selected_features",
-                   "feature_reduction_percent"],
-            columns="model", values="change_vs_all_features", observed=True,
+            index=["task", "dataset", "n_total_features", "n_selected_features", "feature_reduction_percent"],
+            columns="model",
+            values="change_vs_all_features",
+            observed=True,
         ).reset_index()
         wide.round(4).to_csv(OUT / f"change_by_dataset_alpha_{alpha:.2f}.csv", index=False)
 
     def summarise(group_cols):
         g = pruned.groupby(group_cols, observed=True)["change_vs_all_features"]
-        out = g.agg(mean="mean", median="median", min="min", max="max",
-                    n_within_0p01=lambda v: int((v.abs() <= 0.01).sum()), n_datasets="count")
-        return out.round(4).reset_index().sort_values(
-            group_cols, ascending=[c != "alpha" for c in group_cols])
+        out = g.agg(
+            mean="mean",
+            median="median",
+            min="min",
+            max="max",
+            n_within_0p01=lambda v: int((v.abs() <= 0.01).sum()),
+            n_datasets="count",
+        )
+        return (
+            out.round(4).reset_index().sort_values(group_cols, ascending=[c != "alpha" for c in group_cols])
+        )
 
     summarise(["alpha", "model"]).to_csv(OUT / "change_summary_by_model.csv", index=False)
     summarise(["task", "alpha", "model"]).to_csv(OUT / "change_summary_by_task.csv", index=False)
 
-    counts = (df[df["model"] == "XGBoost"]
-              .pivot_table(index=["task", "dataset", "n_total_features"], columns="alpha",
-                           values="n_selected_features")
-              .sort_index(axis=1, ascending=False).astype(int).reset_index())
+    counts = (
+        df[df["model"] == "XGBoost"]
+        .pivot_table(
+            index=["task", "dataset", "n_total_features"], columns="alpha", values="n_selected_features"
+        )
+        .sort_index(axis=1, ascending=False)
+        .astype(int)
+        .reset_index()
+    )
     counts.columns = [str(c) for c in counts.columns]
     counts.to_csv(OUT / "selected_feature_counts.csv", index=False)
 

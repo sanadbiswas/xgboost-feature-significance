@@ -1,4 +1,5 @@
 """scikit-learn compatible feature selector built on the target-permutation test."""
+
 from __future__ import annotations
 
 import numpy as np
