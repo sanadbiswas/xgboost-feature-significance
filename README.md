@@ -84,6 +84,7 @@ A runnable example is in [`examples/quickstart.py`](examples/quickstart.py).
 | How many permutations? | The smallest non-zero p-value is `1/B`. Use `B >= 100`; the paper uses 100 (simulation) and 200 (real data). |
 | What does it cost? | `B + 1` model fits. Runtime is linear in `B`: about 9 s for `B = 100` at `n = 2,000` on CPU with XGBoost, 6 s with LightGBM. |
 | Which data do I run it on? | Training data only. Keep validation and test rows out of feature selection. |
+| What about missing values? | The test and the selector accept them, as XGBoost and LightGBM do. |
 | Which p-value rule? | `correction="none"` (default) is `#{null >= observed} / B`. Version 1.0.0 used a strict `>`, which gave `p = 0` to features no tree ever used; the saved results in this repository were produced with that rule. `correction="plus_one"` gives `(count + 1) / (B + 1)`, never returns zero, and is the safer choice when p-values feed a multiple-testing procedure. |
 | How small can `n` be? | Weak effects are missed at `n = 200`; power is restored by `n = 500` to `1,000` in the simulations. |
 

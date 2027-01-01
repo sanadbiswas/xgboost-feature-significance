@@ -15,6 +15,8 @@ class TargetPermutationSelector(SelectorMixin, BaseEstimator):
 
     Works inside a :class:`sklearn.pipeline.Pipeline`, so the test is refitted on
     the training part of every cross-validation fold and never sees held-out rows.
+    Missing values are accepted and passed through, because XGBoost and LightGBM
+    handle them; the next step of the pipeline must accept them too.
 
     Parameters
     ----------
@@ -75,6 +77,11 @@ class TargetPermutationSelector(SelectorMixin, BaseEstimator):
         self.n_features_in_ = len(self.feature_names_in_)
         self.p_values_ = self.result_.p_values.to_numpy()
         return self
+
+    def __sklearn_tags__(self):
+        tags = super().__sklearn_tags__()
+        tags.input_tags.allow_nan = True
+        return tags
 
     def _get_support_mask(self):
         check_is_fitted(self, "p_values_")

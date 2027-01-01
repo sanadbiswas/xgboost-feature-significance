@@ -115,6 +115,22 @@ def test_selector_in_pipeline():
     assert pipe.fit(X, y).score(X, y) > 0.8
 
 
+@pytest.mark.parametrize("as_frame", [True, False])
+def test_selector_accepts_missing_values_in_pipeline(as_frame):
+    from sklearn.pipeline import make_pipeline
+    from xgboost import XGBClassifier
+
+    X, y = make_data()
+    X.loc[::7, "x1"] = np.nan
+    X.loc[::5, "noise1"] = np.nan
+    X = X if as_frame else X.to_numpy()
+    sel = TargetPermutationSelector(alpha=0.05, params=FAST, n_permutations=20)
+    pipe = make_pipeline(sel, XGBClassifier(**FAST)).fit(X, y)
+    assert pipe[0].get_support()[:3].all()
+    assert np.isnan(np.asarray(pipe[0].transform(X))).any()  # passed through, not filled
+    assert pipe.score(X, y) > 0.8
+
+
 def test_selector_min_features():
     rng = np.random.default_rng(1)
     X = pd.DataFrame(rng.normal(size=(300, 4)), columns=list("abcd"))
