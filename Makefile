@@ -1,13 +1,19 @@
-.PHONY: install test lint tables figures example
+.PHONY: install test lint format tables figures example
 
 install:
 	pip install -e ".[dev]"
 
 test:
-	pytest -q
+	python -m pytest --cov --cov-report=term-missing
 
 lint:
-	ruff check src tests scripts examples
+	python -m ruff check .
+	python -m ruff format --check .
+	python -m mypy
+
+format:
+	python -m ruff check --fix .
+	python -m ruff format .
 
 tables:
 	python scripts/build_report_tables.py

@@ -184,6 +184,18 @@ neural models and take hours.
 | Replication | 10 Monte Carlo runs, `n = 5,000` | one 60/20/20 split, seed 42 |
 | Downstream tuning | not applicable | Optuna, 50 trials per feature subset |
 
+## Development
+
+```bash
+pip install -e ".[dev]"
+make lint            # Ruff checks, formatting and type hints
+make test            # unit tests with coverage
+```
+
+[CI](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/.github/workflows/ci.yml) runs the same checks on Python 3.10, 3.12 and 3.14 and with the
+oldest supported library versions, and builds the package. The code in `experiments/` is kept as it
+was run for the paper, so these checks leave it out.
+
 ## Citation
 
 If you use this code, please cite the paper:

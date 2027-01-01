@@ -5,24 +5,77 @@ on:
     branches: [main]
   pull_request:
 
+# The jobs only read the code.
+permissions:
+  contents: read
+
 jobs:
+  style:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install
+        run: python -m pip install -e ".[dev]"
+      - name: Check the code for mistakes
+        run: python -m ruff check .
+      - name: Check the formatting
+        run: python -m ruff format --check .
+      - name: Check the type hints
+        run: python -m mypy
+
   test:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.12"]
+        python-version: ["3.10", "3.12", "3.14"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
+          cache-dependency-path: pyproject.toml
       - name: Install
-        run: pip install -e ".[dev]"
-      - name: Lint
-        run: ruff check src tests scripts examples
-      - name: Test
-        run: pytest -q
-      - name: Report tables build from saved results
+        run: python -m pip install -e ".[dev]"
+      - name: Run the tests
+        run: python -m pytest --cov --cov-report=term-missing
+      - name: Check that the report tables build from the saved results
         run: python scripts/build_report_tables.py
+
+  # The oldest library versions that pyproject.toml allows.
+  oldest-versions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.10"
+      - name: Install
+        run: |
+          python -m pip install uv
+          uv pip install --system --resolution lowest-direct -e ".[dev]"
+      - name: Run the tests
+        run: python -m pytest
+
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - name: Build the package and check it for PyPI
+        run: |
+          python -m pip install build twine
+          python -m build
+          python -m twine check --strict dist/*
+      - name: Install the built package and start the command
+        run: |
+          python -m pip install dist/*.whl
+          xgb-significance --help

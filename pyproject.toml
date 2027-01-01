@@ -51,6 +51,13 @@ xgb_feature_significance = ["py.typed"] # tells type checkers that the package h
 testpaths = ["tests"]
 pythonpath = ["tests"] # lets the tests import tests/helpers.py
 
+[tool.coverage.run]
+source = ["xgb_feature_significance"]
+branch = true
+
+[tool.coverage.report]
+fail_under = 95
+
 [tool.ruff]
 line-length = 110
 include = ["src/**/*.py", "tests/**/*.py", "scripts/**/*.py", "examples/**/*.py"]
