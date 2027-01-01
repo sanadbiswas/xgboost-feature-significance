@@ -9,7 +9,7 @@ Procedure
 1. Fit the model on (X, y) and record each feature's Total Gain, T_j.
 2. Shuffle y (X is left untouched), refit the identical model, and record the
    Total Gain again. Repeat B times to obtain a null distribution per feature.
-3. Report the share of null values that exceed the observed one.
+3. Report the share of null values that are at least as large as the observed one.
 
 Only y changes between the observed fit and the permuted fits: the
 hyperparameters and the model random seed are held fixed.
@@ -114,8 +114,13 @@ def empirical_p_values(
 ) -> np.ndarray:
     """Compute per-feature p-values from observed statistics and a (B, p) null array.
 
-    ``"none"``      p = #{null > observed} / B            (rule used in the paper)
-    ``"plus_one"``  p = (#{null > observed} + 1) / (B + 1)
+    ``"none"``      p = #{null >= observed} / B
+    ``"plus_one"``  p = (#{null >= observed} + 1) / (B + 1)
+
+    Ties count against the feature. This matters for a feature that the observed
+    model never splits on: its gain is 0, every null value is at least 0, so p = 1.
+    Version 1.0.0 used a strict ``>``, which gave p = 0 to a feature that was never
+    used in any fit.
 
     The plus-one form can never return exactly zero and is the standard
     finite-sample-valid permutation p-value. Use it when p-values feed a
@@ -125,7 +130,7 @@ def empirical_p_values(
     null = np.asarray(null, dtype=float)
     if null.ndim != 2 or null.shape[1] != observed.shape[0]:
         raise ValueError("null must have shape (n_permutations, n_features)")
-    exceed = (null > observed[None, :]).sum(axis=0)
+    exceed = (null >= observed[None, :]).sum(axis=0)
     b = null.shape[0]
     if correction == "none":
         return exceed / float(b)
@@ -264,7 +269,7 @@ def target_permutation_test(
         Number of target permutations B. The smallest non-zero p-value is 1/B,
         so use at least 100; the paper uses 100 (simulation) and 200 (real data).
     correction : {"none", "plus_one"}
-        p-value rule, see :func:`empirical_p_values`. ``"none"`` reproduces the paper.
+        p-value rule, see :func:`empirical_p_values`. Ties count against the feature.
     random_state : int
         Seeds the model and (with a fixed offset) the permutation draws.
     verbose : bool

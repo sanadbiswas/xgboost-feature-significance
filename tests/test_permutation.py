@@ -26,11 +26,32 @@ def make_data(n=600, seed=0, task="classification"):
 def test_p_value_rules():
     observed = np.array([5.0, 1.0])
     null = np.array([[1.0, 2.0], [2.0, 0.5], [3.0, 1.0], [6.0, 3.0]])
-    # strict '>' : ties do not count as exceedances
-    assert np.allclose(empirical_p_values(observed, null), [0.25, 0.5])
-    assert np.allclose(empirical_p_values(observed, null, "plus_one"), [2 / 5, 3 / 5])
+    # '>=' : ties count, so the null value equal to 1.0 is included for the second feature
+    assert np.allclose(empirical_p_values(observed, null), [0.25, 0.75])
+    assert np.allclose(empirical_p_values(observed, null, "plus_one"), [2 / 5, 4 / 5])
     with pytest.raises(ValueError):
         empirical_p_values(observed, null, "other")
+
+
+def test_zero_gain_feature_has_p_value_one():
+    # column 0: never used in any fit; column 1: unused in the observed fit, used in one shuffle
+    observed = np.array([0.0, 0.0, 5.0])
+    null = np.array([[0.0, 0.0, 1.0], [0.0, 2.0, 1.0], [0.0, 0.0, 1.0]])
+    assert np.allclose(empirical_p_values(observed, null), [1.0, 1.0, 0.0])
+    assert np.allclose(empirical_p_values(observed, null, "plus_one"), [1.0, 1.0, 0.25])
+
+
+@pytest.mark.parametrize("backend", ["xgboost", "lightgbm"])
+def test_constant_column_is_not_selected(backend):
+    pytest.importorskip(backend)
+    X, y = make_data()
+    X["constant"] = 1.0  # no tree can split on it, so its gain is 0 in every fit
+    params = FAST if backend == "xgboost" else {**FAST, "verbosity": -1}
+    res = target_permutation_test(X, y, backend=backend, params=params, n_permutations=20)
+    assert res.observed_importance["constant"] == 0
+    assert res.p_values["constant"] == 1.0
+    assert "constant" not in res.selected_features(0.10)
+    assert {"x1", "x2", "x3"} <= set(res.selected_features(0.10))
 
 
 def test_infer_task():
