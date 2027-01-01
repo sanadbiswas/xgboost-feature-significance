@@ -27,7 +27,7 @@ dependencies = [
 
 [project.optional-dependencies]
 lightgbm = ["lightgbm>=4.3"]
-dev = ["pytest>=8", "ruff>=0.5", "mypy>=1.11", "pandas-stubs>=2.2", "lightgbm>=4.3"]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.5", "mypy>=1.11", "pandas-stubs>=2.2", "lightgbm>=4.3"]
 simulation = ["lightgbm>=4.3", "scipy>=1.11", "statsmodels>=0.14", "matplotlib>=3.8"]
 real-data = ["lightgbm>=4.3", "catboost>=1.2", "optuna>=4.0", "openml>=0.15", "matplotlib>=3.8", "torch>=2.3", "tabm>=0.0.3"]
 
@@ -46,6 +46,7 @@ xgb_feature_significance = ["py.typed"] # tells type checkers that the package h
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["tests"] # lets the tests import tests/helpers.py
 
 [tool.ruff]
 line-length = 110
