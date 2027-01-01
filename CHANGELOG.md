@@ -1,0 +1,20 @@
+# Changelog
+
+## 1.1.0 (unreleased)
+
+### Changed
+
+- The p-value counts ties: `#{null >= observed} / B` instead of `#{null > observed} / B`, and
+  likewise for `plus_one`. With the strict rule, a feature that no tree ever used (gain 0 in the
+  observed fit and in every shuffle) got `p = 0` and was selected. It now gets `p = 1`. In the
+  saved real-data results only features with zero observed gain change.
+- scikit-learn 1.6 or newer is required.
+
+### Fixed
+
+- `TargetPermutationSelector` accepts missing values inside a pipeline. `transform` used to raise
+  "Input X contains NaN".
+
+## 1.0.0
+
+- Version used for the paper (commit `3816be7`).

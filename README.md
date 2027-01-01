@@ -99,6 +99,9 @@ A runnable example is in [`examples/quickstart.py`](https://github.com/sanadbisw
 
 ## Results
 
+The results below are the paper's and were produced with version 1.0.0 (commit `3816be7`).
+See [`CHANGELOG.md`](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/CHANGELOG.md) for what the corrected rule in 1.1.0 changes.
+
 Full tables are in [`reports/tables`](https://github.com/sanadbiswas/xgboost-feature-significance/tree/main/reports/tables) and the write-up is in
 [`reports/RESULTS.md`](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/reports/RESULTS.md).
 
