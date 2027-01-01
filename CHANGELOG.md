@@ -9,6 +9,10 @@
   observed fit and in every shuffle) got `p = 0` and was selected. It now gets `p = 1`. In the
   saved real-data results only features with zero observed gain change.
 - scikit-learn 1.6 or newer is required.
+- `TargetPermutationSelector` follows scikit-learn's input rules. Empty, one-dimensional, sparse or
+  complex input gives a clear error. After fitting on an array there is no `feature_names_in_`, and
+  `get_feature_names_out()` returns `x0`, `x1`, ... instead of `f0`, `f1`, ...; this removes the
+  "X does not have valid feature names" warning.
 
 ### Fixed
 

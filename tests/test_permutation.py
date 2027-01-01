@@ -3,6 +3,7 @@
 import numpy as np
 import pandas as pd
 import pytest
+from sklearn.utils.estimator_checks import parametrize_with_checks
 
 from xgb_feature_significance import (
     TargetPermutationSelector,
@@ -136,6 +137,13 @@ def test_selector_accepts_missing_values_in_pipeline(as_frame):
     assert pipe[0].get_support()[:3].all()
     assert np.isnan(np.asarray(pipe[0].transform(X))).any()  # passed through, not filled
     assert pipe.score(X, y) > 0.8
+
+
+@parametrize_with_checks(
+    [TargetPermutationSelector(n_permutations=3, params=dict(n_estimators=5, n_jobs=1, verbosity=0))]
+)
+def test_selector_follows_scikit_learn_rules(estimator, check):
+    check(estimator)
 
 
 def test_selector_min_features():
