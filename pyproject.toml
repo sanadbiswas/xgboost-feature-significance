@@ -35,7 +35,7 @@ real-data = ["lightgbm>=4.3", "catboost>=1.2", "optuna>=4.0", "openml>=0.15", "m
 xgb-significance = "xgb_feature_significance.cli:main"
 
 [project.urls]
-Changelog = "https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/CHANGELOG.md"
+Changelog = "https://github.com/sanadbiswas/xgboost-feature-significance/blob/v1.1.0/CHANGELOG.md"
 Repository = "https://github.com/sanadbiswas/xgboost-feature-significance"
 
 [tool.setuptools.dynamic]

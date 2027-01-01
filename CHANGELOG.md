@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0 (unreleased)
+## 1.1.0 (2027-01-01)
 
 ### Changed
 
@@ -22,4 +22,4 @@
 
 ## 1.0.0
 
-- Version used for the paper (commit `3816be7`).
+- Version used for the paper (tag `v1.0.0`, commit `3816be7`).

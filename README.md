@@ -34,9 +34,14 @@ contribution here is the calibrated reference distribution around it.
 ## Install
 
 ```bash
-pip install git+https://github.com/sanadbiswas/xgboost-feature-significance.git
-# with LightGBM support
-pip install "xgb-feature-significance[lightgbm] @ git+https://github.com/sanadbiswas/xgboost-feature-significance.git"
+pip install xgb-feature-significance
+pip install "xgb-feature-significance[lightgbm]"    # with LightGBM support
+```
+
+To get the exact version used for the paper:
+
+```bash
+pip install git+https://github.com/sanadbiswas/xgboost-feature-significance.git@v1.0.0
 ```
 
 ## Quickstart
@@ -100,7 +105,7 @@ A runnable example is in [`examples/quickstart.py`](https://github.com/sanadbisw
 ## Results
 
 The results below are the paper's and were produced with version 1.0.0 (commit `3816be7`).
-See [`CHANGELOG.md`](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/CHANGELOG.md) for what the corrected rule in 1.1.0 changes.
+See [`CHANGELOG.md`](https://github.com/sanadbiswas/xgboost-feature-significance/blob/v1.1.0/CHANGELOG.md) for what the corrected rule in 1.1.0 changes.
 
 Full tables are in [`reports/tables`](https://github.com/sanadbiswas/xgboost-feature-significance/tree/main/reports/tables) and the write-up is in
 [`reports/RESULTS.md`](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/reports/RESULTS.md).
@@ -192,7 +197,7 @@ make lint            # Ruff checks, formatting and type hints
 make test            # unit tests with coverage
 ```
 
-[CI](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/.github/workflows/ci.yml) runs the same checks on Python 3.10, 3.12 and 3.14 and with the
+[CI](https://github.com/sanadbiswas/xgboost-feature-significance/blob/v1.1.0/.github/workflows/ci.yml) runs the same checks on Python 3.10, 3.12 and 3.14 and with the
 oldest supported library versions, and builds the package. The code in `experiments/` is kept as it
 was run for the paper, so these checks leave it out.
 
