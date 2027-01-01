@@ -75,7 +75,7 @@ cross_val_score(pipe, X, y, cv=5, scoring="roc_auc")   # selection is refit insi
 xgb-significance --data train.csv --target churned --alpha 0.10 --out pvalues.csv
 ```
 
-A runnable example is in [`examples/quickstart.py`](examples/quickstart.py).
+A runnable example is in [`examples/quickstart.py`](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/examples/quickstart.py).
 
 ## Practical guidance
 
@@ -99,8 +99,8 @@ A runnable example is in [`examples/quickstart.py`](examples/quickstart.py).
 
 ## Results
 
-Full tables are in [`reports/tables`](reports/tables) and the write-up is in
-[`reports/RESULTS.md`](reports/RESULTS.md).
+Full tables are in [`reports/tables`](https://github.com/sanadbiswas/xgboost-feature-significance/tree/main/reports/tables) and the write-up is in
+[`reports/RESULTS.md`](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/reports/RESULTS.md).
 
 ### Simulation (13 studies, XGBoost and LightGBM)
 
@@ -113,8 +113,8 @@ Full tables are in [`reports/tables`](reports/tables) and the write-up is in
 | Limit under strong correlation | S8: a correlated noise feature is flagged only at correlation 0.9 |
 
 <p>
-<img src="experiments/simulation/results/xgboost/S10_cardinality_bias_sweep.png" width="49%" alt="Cardinality sweep">
-<img src="experiments/simulation/results/xgboost/S11_calibration.png" width="49%" alt="Null calibration">
+<img src="https://raw.githubusercontent.com/sanadbiswas/xgboost-feature-significance/main/experiments/simulation/results/xgboost/S10_cardinality_bias_sweep.png" width="49%" alt="Cardinality sweep">
+<img src="https://raw.githubusercontent.com/sanadbiswas/xgboost-feature-significance/main/experiments/simulation/results/xgboost/S11_calibration.png" width="49%" alt="Null calibration">
 </p>
 
 ### Real data (12 OpenML datasets, 6 models)
@@ -170,8 +170,8 @@ make figures         # redraw the paper's figures from the saved results (needs 
 ```
 
 Re-running the experiments themselves is described in
-[`experiments/simulation`](experiments/simulation/README.md) and
-[`experiments/real_data`](experiments/real_data/README.md). The real-data runs use a GPU for the
+[`experiments/simulation`](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/experiments/simulation/README.md) and
+[`experiments/real_data`](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/experiments/real_data/README.md). The real-data runs use a GPU for the
 neural models and take hours.
 
 | | Simulation | Real data |
@@ -200,4 +200,4 @@ The test was introduced for neural networks in two earlier papers:
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](https://github.com/sanadbiswas/xgboost-feature-significance/blob/main/LICENSE).
