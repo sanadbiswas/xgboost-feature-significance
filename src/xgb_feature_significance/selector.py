@@ -4,11 +4,13 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
+from numpy.typing import ArrayLike
 from sklearn.base import BaseEstimator
 from sklearn.feature_selection import SelectorMixin
+from sklearn.utils import Tags
 from sklearn.utils.validation import check_is_fitted
 
-from .permutation import target_permutation_test
+from .permutation import Backend, Correction, Task, target_permutation_test
 
 
 class TargetPermutationSelector(SelectorMixin, BaseEstimator):
@@ -37,20 +39,21 @@ class TargetPermutationSelector(SelectorMixin, BaseEstimator):
     result_ : TargetPermutationResult
     p_values_ : ndarray of shape (n_features,)
     feature_names_in_ : ndarray of str
+
     """
 
     def __init__(
         self,
         alpha: float = 0.10,
         *,
-        task: str = "auto",
-        backend: str = "xgboost",
+        task: Task = "auto",
+        backend: Backend = "xgboost",
         params: dict | None = None,
         n_permutations: int = 200,
-        correction: str = "none",
+        correction: Correction = "none",
         random_state: int = 42,
         min_features: int = 1,
-    ):
+    ) -> None:
         self.alpha = alpha
         self.task = task
         self.backend = backend
@@ -60,7 +63,8 @@ class TargetPermutationSelector(SelectorMixin, BaseEstimator):
         self.random_state = random_state
         self.min_features = min_features
 
-    def fit(self, X, y):
+    def fit(self, X: pd.DataFrame | ArrayLike, y: ArrayLike) -> TargetPermutationSelector:
+        """Run the permutation test on ``X`` and ``y`` and store the p-values."""
         if not isinstance(X, pd.DataFrame):
             X = pd.DataFrame(np.asarray(X))
             X.columns = [f"f{j}" for j in range(X.shape[1])]
@@ -79,12 +83,14 @@ class TargetPermutationSelector(SelectorMixin, BaseEstimator):
         self.p_values_ = self.result_.p_values.to_numpy()
         return self
 
-    def __sklearn_tags__(self):
+    def __sklearn_tags__(self) -> Tags:
+        """Tell scikit-learn that missing values are allowed."""
         tags = super().__sklearn_tags__()
         tags.input_tags.allow_nan = True
         return tags
 
-    def _get_support_mask(self):
+    def _get_support_mask(self) -> np.ndarray:
+        """Return True for every feature that is kept."""
         check_is_fitted(self, "p_values_")
         mask = self.p_values_ <= self.alpha
         k = min(int(self.min_features), len(mask))

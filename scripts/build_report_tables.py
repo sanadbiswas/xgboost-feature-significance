@@ -21,6 +21,7 @@ METRICS = ["test_roc_auc", "test_pr_auc", "test_accuracy", "test_f1", "test_r2",
 
 
 def load_results() -> pd.DataFrame:
+    """Combine the saved results of all six models and add the change against all features."""
     xgb = pd.read_csv(REAL / "xgb_experiment" / "real_data_results" / "all_alpha_results.csv")
     xgb["model"] = "XGBoost"
     other = pd.read_csv(
@@ -46,6 +47,7 @@ def load_results() -> pd.DataFrame:
 
 
 def main() -> None:
+    """Write every summary table to reports/tables."""
     OUT.mkdir(parents=True, exist_ok=True)
     df = load_results()
     assert len(df) == 12 * 6 * 5, f"expected 360 rows, found {len(df)}"
@@ -62,7 +64,8 @@ def main() -> None:
         ).reset_index()
         wide.round(4).to_csv(OUT / f"change_by_dataset_alpha_{alpha:.2f}.csv", index=False)
 
-    def summarise(group_cols):
+    def summarise(group_cols: list[str]) -> pd.DataFrame:
+        """Summarise the performance change for each group."""
         g = pruned.groupby(group_cols, observed=True)["change_vs_all_features"]
         out = g.agg(
             mean="mean",

@@ -27,7 +27,7 @@ dependencies = [
 
 [project.optional-dependencies]
 lightgbm = ["lightgbm>=4.3"]
-dev = ["pytest>=8", "ruff>=0.5", "lightgbm>=4.3"]
+dev = ["pytest>=8", "ruff>=0.5", "mypy>=1.11", "pandas-stubs>=2.2", "lightgbm>=4.3"]
 simulation = ["lightgbm>=4.3", "scipy>=1.11", "statsmodels>=0.14", "matplotlib>=3.8"]
 real-data = ["lightgbm>=4.3", "catboost>=1.2", "optuna>=4.0", "openml>=0.15", "matplotlib>=3.8", "torch>=2.3", "tabm>=0.0.3"]
 
@@ -41,6 +41,9 @@ Repository = "https://github.com/sanadbiswas/xgboost-feature-significance"
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+xgb_feature_significance = ["py.typed"] # tells type checkers that the package has type hints
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 
@@ -49,4 +52,15 @@ line-length = 110
 include = ["src/**/*.py", "tests/**/*.py", "scripts/**/*.py", "examples/**/*.py"]
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "W"]
+select = ["E", "F", "I", "W", "UP", "B", "D", "ANN", "SIM"]
+ignore = ["D107", "D203", "D213"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["ANN", "D103"] # test names say what they check
+
+[tool.mypy]
+files = ["src"]
+
+[[tool.mypy.overrides]]
+module = ["sklearn.*", "lightgbm.*"]
+ignore_missing_imports = true

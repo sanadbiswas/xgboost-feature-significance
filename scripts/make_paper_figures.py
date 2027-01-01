@@ -6,14 +6,16 @@ No model is trained. Requires matplotlib (pip install -e ".[simulation]").
     python scripts/make_paper_figures.py --format eps
 """
 
-# ruff: noqa: E401, E501, E701, E702, I001
 import argparse
 from pathlib import Path
-import numpy as np, pandas as pd
+
 import matplotlib
+import numpy as np
+import pandas as pd
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.axes import Axes
 from matplotlib.colors import LinearSegmentedColormap
 
 _ROOT = Path(__file__).resolve().parents[1]
@@ -49,9 +51,10 @@ plt.rcParams.update(
 B = {"xgboost": ("XGBoost", BLUE, "o", "-"), "lightgbm": ("LightGBM", ORANGE, "s", "--")}
 
 
-def line(ax, x, y, m, **k):
+def line(ax: Axes, x: pd.Series, y: pd.Series, m: str) -> None:
+    """Draw one backend's line in its own colour and marker."""
     n, c, mk, ls = B[m]
-    ax.plot(x, y, color=c, marker=mk, ls=ls, lw=1.6, ms=4.5, label=n, **k)
+    ax.plot(x, y, color=c, marker=mk, ls=ls, lw=1.6, ms=4.5, label=n)
 
 
 # Figure 1: correlation sweep and effect-size sweep
@@ -120,6 +123,7 @@ for ax, (task, lab) in zip(
         ("classification", r"(a) Classification, $\Delta$ROC-AUC"),
         ("regression", r"(b) Regression, $\Delta R^2$"),
     ],
+    strict=True,
 ):
     b = t[t.task == task]
     v = b[models].to_numpy()
@@ -130,7 +134,7 @@ for ax, (task, lab) in zip(
     ax.set_yticklabels(
         [
             f"{d}  ({int(k)}/{int(n)})"
-            for d, k, n in zip(b.dataset, b.n_selected_features, b.n_total_features)
+            for d, k, n in zip(b.dataset, b.n_selected_features, b.n_total_features, strict=True)
         ],
         color=INK,
     )
@@ -180,7 +184,7 @@ for task, ylab, fname in [
     sub = full[full.task == task]
     names = sorted(sub.dataset.unique())
     fig, axes = plt.subplots(2, 3, figsize=(7.4, 4.9))
-    for k, (ax, ds) in enumerate(zip(axes.ravel(), names)):
+    for k, (ax, ds) in enumerate(zip(axes.ravel(), names, strict=True)):
         b = sub[sub.dataset == ds]
         for m, (c, mk, ls) in STYLE.items():
             r = b[b.model == m].set_index("alpha").loc[ALPHAS]

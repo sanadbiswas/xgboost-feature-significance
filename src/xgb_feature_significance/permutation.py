@@ -26,10 +26,11 @@ real predictors can be flagged (see the rho = 0.9 simulation in the paper).
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Literal
+from typing import Any, Literal
 
 import numpy as np
 import pandas as pd
+from numpy.typing import ArrayLike
 
 Backend = Literal["xgboost", "lightgbm"]
 Task = Literal["auto", "classification", "regression"]
@@ -97,7 +98,7 @@ def default_params(backend: Backend) -> dict:
     raise ValueError("backend must be 'xgboost' or 'lightgbm'")
 
 
-def infer_task(y) -> str:
+def infer_task(y: ArrayLike) -> str:
     """Guess the task from the target: few distinct or non-numeric values -> classification."""
     s = pd.Series(np.asarray(y).ravel())
     if s.dtype == bool or not pd.api.types.is_numeric_dtype(s):
@@ -153,7 +154,7 @@ class TargetPermutationResult:
     params: dict = field(default_factory=dict, repr=False)
 
     def to_frame(self) -> pd.DataFrame:
-        """One row per feature, most significant first."""
+        """Return one row per feature, most significant first."""
         null_mean = self.null_importance.mean(axis=0)
         frame = pd.DataFrame(
             {
@@ -169,19 +170,22 @@ class TargetPermutationResult:
         ).reset_index(drop=True)
 
     def selected_features(self, alpha: float = 0.05) -> list[str]:
-        """Features with p <= alpha, in their original column order."""
+        """Return the features with p <= alpha, in their original column order."""
         return [f for f in self.feature_names if self.p_values[f] <= alpha]
 
     # Backwards-compatible name used by the experiment scripts.
     significant_features = selected_features
 
     def recompute_p_values(self, correction: Correction) -> pd.Series:
-        """p-values under another correction, from the stored null (no refitting)."""
+        """Return p-values under another correction, from the stored null (no refitting)."""
         values = empirical_p_values(self.observed_importance.to_numpy(), self.null_importance, correction)
         return pd.Series(values, index=self.feature_names, dtype=float)
 
 
-def _prepare_xy(X, y, task: Task):
+def _prepare_xy(
+    X: pd.DataFrame | ArrayLike, y: ArrayLike, task: Task
+) -> tuple[pd.DataFrame, np.ndarray, str]:
+    """Return X as a DataFrame with text column names, the encoded target and the task."""
     if not isinstance(X, pd.DataFrame):
         X = pd.DataFrame(np.asarray(X))
         X.columns = [f"f{j}" for j in range(X.shape[1])]
@@ -208,7 +212,8 @@ def _prepare_xy(X, y, task: Task):
     return X, y_arr, resolved
 
 
-def _make_model(backend: Backend, task: str, params: dict, seed: int, X: pd.DataFrame):
+def _make_model(backend: Backend, task: str, params: dict, seed: int, X: pd.DataFrame) -> Any:  # noqa: ANN401
+    """Build an unfitted scikit-learn style model for the chosen backend and task."""
     p = dict(params)
     p["random_state"] = seed
     if backend == "xgboost":
@@ -226,7 +231,8 @@ def _make_model(backend: Backend, task: str, params: dict, seed: int, X: pd.Data
     raise ValueError("backend must be 'xgboost' or 'lightgbm'")
 
 
-def _total_gain(backend: Backend, model, feature_names: list[str]) -> np.ndarray:
+def _total_gain(backend: Backend, model: Any, feature_names: list[str]) -> np.ndarray:  # noqa: ANN401
+    """Read the Total Gain of every feature from a fitted model."""
     if backend == "xgboost":
         raw = model.get_booster().get_score(importance_type="total_gain")
         # Features that are never used in a split are absent from the dict: gain 0.
@@ -236,8 +242,8 @@ def _total_gain(backend: Backend, model, feature_names: list[str]) -> np.ndarray
 
 
 def target_permutation_test(
-    X,
-    y,
+    X: pd.DataFrame | ArrayLike,
+    y: ArrayLike,
     *,
     task: Task = "auto",
     backend: Backend = "xgboost",
@@ -247,7 +253,7 @@ def target_permutation_test(
     random_state: int = 42,
     verbose: bool = False,
 ) -> TargetPermutationResult:
-    """Empirical p-values for Total Gain feature importance.
+    """Compute empirical p-values for Total Gain feature importance.
 
     Parameters
     ----------
@@ -256,7 +262,9 @@ def target_permutation_test(
     y : array-like of shape (n_samples,)
         Target. Class labels of any type, or a numeric response.
     task : {"auto", "classification", "regression"}
+        "auto" infers the task from ``y``, see :func:`infer_task`.
     backend : {"xgboost", "lightgbm"}
+        Library that fits the significance model.
     params : dict, optional
         Significance-model hyperparameters. Defaults to the paper's simulation
         settings. They are used unchanged for the observed and all permuted fits.
@@ -277,6 +285,7 @@ def target_permutation_test(
     Notes
     -----
     Cost is (B + 1) model fits. Runtime grows linearly in B.
+
     """
     if n_permutations < 1:
         raise ValueError("n_permutations must be >= 1")

@@ -1,4 +1,7 @@
-"""Quickstart: which features carry real signal?  Run:  python examples/quickstart.py"""
+"""Quickstart: find the features that carry real signal.
+
+Run it with: python examples/quickstart.py
+"""
 
 import pandas as pd
 from sklearn.datasets import make_classification

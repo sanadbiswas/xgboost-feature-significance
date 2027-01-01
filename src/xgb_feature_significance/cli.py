@@ -14,12 +14,14 @@ from .permutation import REAL_DATA_XGB_PARAMS, target_permutation_test
 
 
 def _read(path: Path) -> pd.DataFrame:
+    """Read a CSV or Parquet file."""
     if path.suffix.lower() in (".parquet", ".pq"):
         return pd.read_parquet(path)
     return pd.read_csv(path)
 
 
 def build_parser() -> argparse.ArgumentParser:
+    """Define the command-line options."""
     p = argparse.ArgumentParser(
         prog="xgb-significance",
         description="Target-permutation p-values for XGBoost / LightGBM feature importance.",
@@ -44,6 +46,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Run the test on a data file and print or save the table of p-values."""
     args = build_parser().parse_args(argv)
     df = _read(args.data)
     if args.target not in df.columns:
